@@ -1,0 +1,6 @@
+.env
+models.pkl
+data/fpl
+data/*.txt
+data/of_*.json
+__pycache__/

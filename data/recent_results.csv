@@ -1,0 +1,400 @@
+date,league,home,away,hg,ag,source
+4/9/2026,deutschland,VfB Stuttgart,1 FC Köln,4,1,fbwp
+5/9/2026,deutschland,Bayer Leverkusen,Union Berlin,4,0,fbwp
+5/9/2026,deutschland,Borussia Mönchengladbach,SV Elversberg,3,4,fbwp
+5/9/2026,deutschland,FC Schalke 04,Bayern Munich,0,0,fbwp
+5/9/2026,deutschland,SC Paderborn 07,SC Freiburg,0,1,fbwp
+5/9/2026,deutschland,TSG Hoffenheim,Borussia Dortmund,2,3,fbwp
+5/9/2026,deutschland,Werder Bremen,RB Leipzig,3,1,fbwp
+6/9/2026,deutschland,Eintracht Frankfurt,FC Augsburg,1,4,fbwp
+6/9/2026,deutschland,Hamburger SV,Mainz 05,0,5,fbwp
+11/9/2026,deutschland,Union Berlin,FC Schalke 04,1,3,fbwp
+12/9/2026,deutschland,1 FC Köln,Werder Bremen,1,1,fbwp
+12/9/2026,deutschland,Borussia Dortmund,SC Paderborn 07,3,0,fbwp
+12/9/2026,deutschland,FC Augsburg,Bayer Leverkusen,2,2,fbwp
+12/9/2026,deutschland,Mainz 05,Eintracht Frankfurt,1,3,fbwp
+12/9/2026,deutschland,SC Freiburg,Borussia Mönchengladbach,5,0,fbwp
+12/9/2026,deutschland,TSG Hoffenheim,VfB Stuttgart,2,1,fbwp
+13/9/2026,deutschland,RB Leipzig,Hamburger SV,5,0,fbwp
+13/9/2026,deutschland,SV Elversberg,Bayern Munich,1,2,fbwp
+18/9/2026,deutschland,Bayern Munich,Union Berlin,7,0,fbwp
+19/9/2026,deutschland,Borussia Mönchengladbach,Mainz 05,3,4,fbwp
+19/9/2026,deutschland,Eintracht Frankfurt,SC Freiburg,2,2,fbwp
+19/9/2026,deutschland,Hamburger SV,1 FC Köln,2,1,fbwp
+19/9/2026,deutschland,VfB Stuttgart,Borussia Dortmund,0,1,fbwp
+19/9/2026,deutschland,Werder Bremen,FC Augsburg,3,2,fbwp
+20/9/2026,deutschland,Bayer Leverkusen,RB Leipzig,2,0,fbwp
+20/9/2026,deutschland,FC Schalke 04,SV Elversberg,0,0,fbwp
+20/9/2026,deutschland,SC Paderborn 07,TSG Hoffenheim,3,1,fbwp
+9/10/2026,deutschland,Borussia Dortmund,Werder Bremen,2,2,fbwp
+10/10/2026,deutschland,FC Augsburg,Bayern Munich,2,2,fbwp
+10/10/2026,deutschland,Mainz 05,Bayer Leverkusen,3,4,fbwp
+10/10/2026,deutschland,RB Leipzig,Eintracht Frankfurt,6,0,fbwp
+10/10/2026,deutschland,SC Paderborn 07,VfB Stuttgart,0,2,fbwp
+10/10/2026,deutschland,TSG Hoffenheim,Hamburger SV,2,3,fbwp
+10/10/2026,deutschland,Union Berlin,SV Elversberg,1,0,fbwp
+11/10/2026,deutschland,1 FC Köln,Borussia Mönchengladbach,2,1,fbwp
+11/10/2026,deutschland,SC Freiburg,FC Schalke 04,2,1,fbwp
+16/10/2026,deutschland,Eintracht Frankfurt,1 FC Köln,1,0,fbwp
+17/10/2026,deutschland,Bayern Munich,RB Leipzig,6,1,fbwp
+17/10/2026,deutschland,FC Schalke 04,Mainz 05,0,1,fbwp
+17/10/2026,deutschland,Hamburger SV,VfB Stuttgart,1,0,fbwp
+17/10/2026,deutschland,SV Elversberg,FC Augsburg,4,3,fbwp
+17/10/2026,deutschland,Union Berlin,Borussia Dortmund,0,0,fbwp
+17/10/2026,deutschland,Werder Bremen,SC Paderborn 07,2,2,fbwp
+18/10/2026,deutschland,Bayer Leverkusen,SC Freiburg,2,1,fbwp
+18/10/2026,deutschland,Borussia Mönchengladbach,TSG Hoffenheim,1,2,fbwp
+23/10/2026,deutschland,VfB Stuttgart,Borussia Mönchengladbach,2,3,fbwp
+24/10/2026,deutschland,1 FC Köln,FC Schalke 04,0,0,fbwp
+24/10/2026,deutschland,Borussia Dortmund,Eintracht Frankfurt,1,0,fbwp
+24/10/2026,deutschland,FC Augsburg,Union Berlin,1,1,fbwp
+24/10/2026,deutschland,Mainz 05,Werder Bremen,2,3,fbwp
+24/10/2026,deutschland,RB Leipzig,SV Elversberg,4,0,fbwp
+24/10/2026,deutschland,SC Paderborn 07,Hamburger SV,1,0,fbwp
+25/10/2026,deutschland,SC Freiburg,Bayern Munich,1,3,fbwp
+25/10/2026,deutschland,TSG Hoffenheim,Bayer Leverkusen,3,0,fbwp
+30/10/2026,deutschland,SV Elversberg,Mainz 05,4,1,fbwp
+31/10/2026,deutschland,Bayer Leverkusen,VfB Stuttgart,2,4,fbwp
+31/10/2026,deutschland,Bayern Munich,Borussia Dortmund,2,2,fbwp
+31/10/2026,deutschland,Borussia Mönchengladbach,SC Paderborn 07,0,0,fbwp
+31/10/2026,deutschland,FC Augsburg,SC Freiburg,1,2,fbwp
+31/10/2026,deutschland,FC Schalke 04,RB Leipzig,0,2,fbwp
+31/10/2026,deutschland,Werder Bremen,TSG Hoffenheim,2,0,fbwp
+1/11/2026,deutschland,Eintracht Frankfurt,Hamburger SV,3,1,fbwp
+1/11/2026,deutschland,Union Berlin,1 FC Köln,1,1,fbwp
+4/12/2026,deutschland,Bayern Munich,SC Paderborn 07,1,0,fbwp
+5/12/2026,deutschland,Bayer Leverkusen,Borussia Mönchengladbach,3,1,fbwp
+5/12/2026,deutschland,Eintracht Frankfurt,Werder Bremen,2,1,fbwp
+5/12/2026,deutschland,FC Augsburg,1 FC Köln,2,0,fbwp
+5/12/2026,deutschland,RB Leipzig,Mainz 05,1,3,fbwp
+5/12/2026,deutschland,SC Freiburg,TSG Hoffenheim,1,1,fbwp
+5/12/2026,deutschland,Union Berlin,Hamburger SV,1,2,fbwp
+6/12/2026,deutschland,FC Schalke 04,Borussia Dortmund,0,1,fbwp
+6/12/2026,deutschland,SV Elversberg,VfB Stuttgart,5,2,fbwp
+11/12/2026,deutschland,Hamburger SV,FC Schalke 04,1,3,fbwp
+12/12/2026,deutschland,1 FC Köln,RB Leipzig,4,1,fbwp
+12/12/2026,deutschland,Borussia Dortmund,FC Augsburg,4,2,fbwp
+12/12/2026,deutschland,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,fbwp
+12/12/2026,deutschland,SC Paderborn 07,SV Elversberg,1,4,fbwp
+12/12/2026,deutschland,VfB Stuttgart,Union Berlin,2,1,fbwp
+13/12/2026,deutschland,Mainz 05,SC Freiburg,1,4,fbwp
+13/12/2026,deutschland,TSG Hoffenheim,Bayern Munich,3,1,fbwp
+13/12/2026,deutschland,Werder Bremen,Bayer Leverkusen,0,3,fbwp
+18/12/2026,deutschland,Bayern Munich,Werder Bremen,2,0,fbwp
+19/12/2026,deutschland,Bayer Leverkusen,Eintracht Frankfurt,4,1,fbwp
+19/12/2026,deutschland,FC Augsburg,SC Paderborn 07,3,2,fbwp
+19/12/2026,deutschland,Mainz 05,1 FC Köln,2,2,fbwp
+19/12/2026,deutschland,RB Leipzig,Borussia Dortmund,2,0,fbwp
+19/12/2026,deutschland,SV Elversberg,Hamburger SV,1,1,fbwp
+20/12/2026,deutschland,FC Schalke 04,Borussia Mönchengladbach,2,1,fbwp
+20/12/2026,deutschland,SC Freiburg,VfB Stuttgart,2,1,fbwp
+20/12/2026,deutschland,Union Berlin,TSG Hoffenheim,1,5,fbwp
+4/9/2026,italy,Genoa,Como 1907,1,4,fbwp
+5/9/2026,italy,Fiorentina,Torino,1,2,fbwp
+5/9/2026,italy,Inter Milan,Napoli,3,2,fbwp
+5/9/2026,italy,Roma,Atalanta,2,1,fbwp
+6/9/2026,italy,Bologna,Sassuolo,2,2,fbwp
+6/9/2026,italy,Frosinone,Venezia,3,2,fbwp
+6/9/2026,italy,Juventus,AC Milan,1,1,fbwp
+6/9/2026,italy,Parma,Monza,1,1,fbwp
+7/9/2026,italy,Cagliari,Lecce,1,0,fbwp
+7/9/2026,italy,Udinese,Lazio,1,2,fbwp
+11/9/2026,italy,Venezia,Fiorentina,2,4,fbwp
+12/9/2026,italy,Atalanta,Cagliari,1,2,fbwp
+12/9/2026,italy,Genoa,Frosinone,1,1,fbwp
+12/9/2026,italy,Lazio,AC Milan,2,2,fbwp
+13/9/2026,italy,Lecce,Monza,3,2,fbwp
+13/9/2026,italy,Napoli,Bologna,1,0,fbwp
+13/9/2026,italy,Sassuolo,Juventus,3,2,fbwp
+14/9/2026,italy,Como 1907,Parma,2,1,fbwp
+14/9/2026,italy,Inter Milan,Udinese,5,3,fbwp
+14/9/2026,italy,Torino,Roma,0,2,fbwp
+18/9/2026,italy,Monza,Sassuolo,2,1,fbwp
+19/9/2026,italy,Bologna,Torino,1,1,fbwp
+19/9/2026,italy,Roma,Inter Milan,2,2,fbwp
+19/9/2026,italy,Udinese,Cagliari,0,1,fbwp
+19/9/2026,italy,Venezia,Lazio,0,2,fbwp
+20/9/2026,italy,AC Milan,Lecce,3,0,fbwp
+20/9/2026,italy,Fiorentina,Napoli,1,1,fbwp
+20/9/2026,italy,Frosinone,Como 1907,2,0,fbwp
+20/9/2026,italy,Juventus,Atalanta,2,0,fbwp
+20/9/2026,italy,Parma,Genoa,2,1,fbwp
+10/10/2026,italy,Genoa,Fiorentina,2,1,fbwp
+10/10/2026,italy,Inter Milan,Parma,3,0,fbwp
+10/10/2026,italy,Napoli,Frosinone,3,0,fbwp
+11/10/2026,italy,Cagliari,Juventus,1,1,fbwp
+11/10/2026,italy,Como 1907,Roma,0,0,fbwp
+11/10/2026,italy,Lazio,Monza,3,1,fbwp
+11/10/2026,italy,Lecce,Bologna,1,2,fbwp
+11/10/2026,italy,Sassuolo,AC Milan,1,1,fbwp
+12/10/2026,italy,Atalanta,Venezia,3,1,fbwp
+12/10/2026,italy,Torino,Udinese,2,1,fbwp
+16/10/2026,italy,Frosinone,Sassuolo,4,2,fbwp
+17/10/2026,italy,Bologna,Inter Milan,1,3,fbwp
+17/10/2026,italy,Roma,Genoa,2,0,fbwp
+17/10/2026,italy,Venezia,Napoli,1,0,fbwp
+18/10/2026,italy,AC Milan,Atalanta,3,2,fbwp
+18/10/2026,italy,Fiorentina,Como 1907,1,3,fbwp
+18/10/2026,italy,Juventus,Lazio,0,3,fbwp
+18/10/2026,italy,Udinese,Lecce,0,3,fbwp
+19/10/2026,italy,Monza,Cagliari,4,0,fbwp
+19/10/2026,italy,Parma,Torino,0,3,fbwp
+23/10/2026,italy,Torino,Monza,3,2,fbwp
+24/10/2026,italy,Cagliari,Bologna,0,2,fbwp
+24/10/2026,italy,Como 1907,Sassuolo,2,0,fbwp
+24/10/2026,italy,Lazio,Parma,2,1,fbwp
+24/10/2026,italy,Napoli,Roma,3,3,fbwp
+25/10/2026,italy,Atalanta,Frosinone,4,4,fbwp
+25/10/2026,italy,Genoa,Venezia,1,0,fbwp
+25/10/2026,italy,Inter Milan,Fiorentina,2,1,fbwp
+25/10/2026,italy,Lecce,Juventus,0,2,fbwp
+25/10/2026,italy,Udinese,AC Milan,0,2,fbwp
+27/10/2026,italy,Roma,Cagliari,4,2,fbwp
+27/10/2026,italy,Sassuolo,Lazio,2,6,fbwp
+27/10/2026,italy,Torino,Como 1907,1,3,fbwp
+28/10/2026,italy,AC Milan,Bologna,2,4,fbwp
+28/10/2026,italy,Genoa,Juventus,2,0,fbwp
+28/10/2026,italy,Monza,Napoli,1,4,fbwp
+28/10/2026,italy,Parma,Udinese,0,0,fbwp
+28/10/2026,italy,Venezia,Inter Milan,0,2,fbwp
+29/10/2026,italy,Fiorentina,Atalanta,2,2,fbwp
+29/10/2026,italy,Frosinone,Lecce,5,1,fbwp
+31/10/2026,italy,AC Milan,Inter Milan,3,1,fbwp
+31/10/2026,italy,Bologna,Monza,2,1,fbwp
+31/10/2026,italy,Udinese,Roma,2,5,fbwp
+1/11/2026,italy,Como 1907,Venezia,1,0,fbwp
+1/11/2026,italy,Frosinone,Torino,2,0,fbwp
+1/11/2026,italy,Juventus,Napoli,2,0,fbwp
+1/11/2026,italy,Lazio,Cagliari,2,1,fbwp
+1/11/2026,italy,Lecce,Genoa,1,2,fbwp
+2/11/2026,italy,Atalanta,Parma,0,3,fbwp
+8/11/2026,italy,Genoa,AC Milan,1,2,fbwp
+8/11/2026,italy,Inter Milan,Como 1907,2,0,fbwp
+8/11/2026,italy,Monza,Atalanta,0,1,fbwp
+8/11/2026,italy,Napoli,Lazio,1,1,fbwp
+4/12/2026,italy,Bologna,Roma,1,0,fbwp
+5/12/2026,italy,Frosinone,Inter Milan,4,4,fbwp
+5/12/2026,italy,Monza,Como 1907,2,0,fbwp
+5/12/2026,italy,Napoli,Lecce,0,1,fbwp
+6/12/2026,italy,AC Milan,Parma,1,0,fbwp
+6/12/2026,italy,Genoa,Torino,2,2,fbwp
+6/12/2026,italy,Juventus,Udinese,4,0,fbwp
+6/12/2026,italy,Lazio,Atalanta,2,2,fbwp
+7/12/2026,italy,Fiorentina,Cagliari,3,1,fbwp
+7/12/2026,italy,Venezia,Sassuolo,2,1,fbwp
+11/12/2026,italy,Udinese,Frosinone,2,3,fbwp
+12/12/2026,italy,Cagliari,Venezia,0,0,fbwp
+12/12/2026,italy,Como 1907,Bologna,2,1,fbwp
+12/12/2026,italy,Lecce,Sassuolo,0,1,fbwp
+13/12/2026,italy,Inter Milan,Torino,3,3,fbwp
+13/12/2026,italy,Lazio,Roma,2,1,fbwp
+13/12/2026,italy,Napoli,AC Milan,1,1,fbwp
+13/12/2026,italy,Parma,Fiorentina,1,0,fbwp
+14/12/2026,italy,Atalanta,Genoa,3,0,fbwp
+14/12/2026,italy,Juventus,Monza,1,2,fbwp
+19/12/2026,italy,AC Milan,Como 1907,1,1,fbwp
+19/12/2026,italy,Roma,Juventus,0,3,fbwp
+19/12/2026,italy,Sassuolo,Parma,4,1,fbwp
+9/10/2026,espana,Malaga,Espanyol,1,1,fbwp
+10/10/2026,espana,Alavés,Atlético Madrid,1,2,fbwp
+10/10/2026,espana,Barcelona,Getafe,3,0,fbwp
+10/10/2026,espana,Real Madrid,Villarreal,1,0,fbwp
+11/10/2026,espana,Elche,Celta Vigo,0,0,fbwp
+11/10/2026,espana,Racing de Santander,Valencia,2,2,fbwp
+11/10/2026,espana,Real Betis,Osasuna,5,2,fbwp
+11/10/2026,espana,Real Sociedad,Deportivo de A Coruña,3,2,fbwp
+12/10/2026,espana,Levante,Sevilla,3,3,fbwp
+16/10/2026,espana,Deportivo de A Coruña,Levante,1,1,fbwp
+17/10/2026,espana,Espanyol,Atlético Madrid,0,1,fbwp
+17/10/2026,espana,Real Betis,Barcelona,2,5,fbwp
+17/10/2026,espana,Valencia,Athletic Bilbao,0,0,fbwp
+17/10/2026,espana,Villarreal,Elche,0,0,fbwp
+18/10/2026,espana,Celta Vigo,Alavés,2,1,fbwp
+18/10/2026,espana,Malaga,Real Sociedad,2,5,fbwp
+18/10/2026,espana,Osasuna,Racing de Santander,2,0,fbwp
+18/10/2026,espana,Real Madrid,Sevilla,4,1,fbwp
+19/10/2026,espana,Getafe,Rayo Vallecano,1,1,fbwp
+21/10/2026,espana,Levante,Athletic Bilbao,3,1,fbwp
+23/10/2026,espana,Alavés,Malaga,1,1,fbwp
+24/10/2026,espana,Atlético Madrid,Deportivo de A Coruña,1,0,fbwp
+24/10/2026,espana,Racing de Santander,Espanyol,2,1,fbwp
+24/10/2026,espana,Rayo Vallecano,Elche,0,3,fbwp
+24/10/2026,espana,Valencia,Villarreal,1,2,fbwp
+25/10/2026,espana,Athletic Bilbao,Getafe,4,0,fbwp
+25/10/2026,espana,Barcelona,Real Madrid,1,2,fbwp
+25/10/2026,espana,Celta Vigo,Real Betis,0,0,fbwp
+25/10/2026,espana,Real Sociedad,Levante,2,1,fbwp
+26/10/2026,espana,Sevilla,Osasuna,2,0,fbwp
+30/10/2026,espana,Villarreal,Espanyol,0,1,fbwp
+31/10/2026,espana,Barcelona,Alavés,6,1,fbwp
+31/10/2026,espana,Levante,Atlético Madrid,0,2,fbwp
+31/10/2026,espana,Rayo Vallecano,Celta Vigo,3,0,fbwp
+31/10/2026,espana,Real Betis,Malaga,2,1,fbwp
+1/11/2026,espana,Athletic Bilbao,Real Sociedad,2,1,fbwp
+1/11/2026,espana,Elche,Valencia,0,1,fbwp
+1/11/2026,espana,Getafe,Sevilla,3,1,fbwp
+1/11/2026,espana,Racing de Santander,Real Madrid,0,3,fbwp
+2/11/2026,espana,Deportivo de A Coruña,Osasuna,2,1,fbwp
+6/11/2026,espana,Sevilla,Alavés,0,0,fbwp
+7/11/2026,espana,Espanyol,Deportivo de A Coruña,0,0,fbwp
+7/11/2026,espana,Malaga,Racing de Santander,1,2,fbwp
+7/11/2026,espana,Osasuna,Athletic Bilbao,1,1,fbwp
+7/11/2026,espana,Valencia,Real Madrid,0,3,fbwp
+8/11/2026,espana,Atlético Madrid,Barcelona,1,2,fbwp
+8/11/2026,espana,Celta Vigo,Levante,0,0,fbwp
+8/11/2026,espana,Elche,Real Betis,0,2,fbwp
+8/11/2026,espana,Real Sociedad,Rayo Vallecano,1,0,fbwp
+8/11/2026,espana,Villarreal,Getafe,2,0,fbwp
+20/11/2026,espana,Athletic Bilbao,Espanyol,0,1,fbwp
+21/11/2026,espana,Alavés,Deportivo de A Coruña,3,1,fbwp
+21/11/2026,espana,Rayo Vallecano,Valencia,0,1,fbwp
+21/11/2026,espana,Real Madrid,Celta Vigo,2,1,fbwp
+21/11/2026,espana,Sevilla,Real Betis,1,1,fbwp
+22/11/2026,espana,Barcelona,Villarreal,3,2,fbwp
+22/11/2026,espana,Getafe,Atlético Madrid,0,3,fbwp
+22/11/2026,espana,Osasuna,Malaga,1,0,fbwp
+22/11/2026,espana,Racing de Santander,Real Sociedad,3,2,fbwp
+23/11/2026,espana,Levante,Elche,1,1,fbwp
+27/11/2026,espana,Levante,Racing de Santander,1,3,fbwp
+28/11/2026,espana,Elche,Atlético Madrid,2,3,fbwp
+28/11/2026,espana,Malaga,Athletic Bilbao,3,4,fbwp
+28/11/2026,espana,Real Betis,Rayo Vallecano,0,1,fbwp
+28/11/2026,espana,Real Madrid,Alavés,1,2,fbwp
+29/11/2026,espana,Celta Vigo,Villarreal,1,2,fbwp
+29/11/2026,espana,Deportivo de A Coruña,Barcelona,1,5,fbwp
+29/11/2026,espana,Real Sociedad,Sevilla,2,4,fbwp
+29/11/2026,espana,Valencia,Osasuna,1,1,fbwp
+30/11/2026,espana,Espanyol,Getafe,0,0,fbwp
+2/12/2026,espana,Barcelona,Atlético Madrid,2,1,fbwp
+2/12/2026,espana,Real Sociedad,Real Madrid,0,4,fbwp
+4/12/2026,espana,Alavés,Espanyol,2,2,fbwp
+5/12/2026,espana,Barcelona,Celta Vigo,4,1,fbwp
+5/12/2026,espana,Racing de Santander,Deportivo de A Coruña,1,2,fbwp
+5/12/2026,espana,Rayo Vallecano,Levante,2,1,fbwp
+5/12/2026,espana,Villarreal,Real Sociedad,3,1,fbwp
+6/12/2026,espana,Athletic Bilbao,Real Madrid,1,1,fbwp
+6/12/2026,espana,Atlético Madrid,Real Betis,5,6,fbwp
+6/12/2026,espana,Getafe,Valencia,0,3,fbwp
+6/12/2026,espana,Osasuna,Elche,2,0,fbwp
+7/12/2026,espana,Sevilla,Malaga,6,1,fbwp
+9/12/2026,espana,Rayo Vallecano,Athletic Bilbao,0,5,fbwp
+11/12/2026,espana,Elche,Sevilla,0,0,fbwp
+12/12/2026,espana,Levante,Alavés,3,3,fbwp
+12/12/2026,espana,Malaga,Barcelona,0,6,fbwp
+12/12/2026,espana,Real Betis,Racing de Santander,1,1,fbwp
+12/12/2026,espana,Villarreal,Rayo Vallecano,2,0,fbwp
+13/12/2026,espana,Atlético Madrid,Valencia,2,2,fbwp
+13/12/2026,espana,Deportivo de A Coruña,Athletic Bilbao,1,1,fbwp
+13/12/2026,espana,Real Madrid,Osasuna,5,0,fbwp
+13/12/2026,espana,Real Sociedad,Getafe,2,0,fbwp
+14/12/2026,espana,Espanyol,Celta Vigo,1,1,fbwp
+19/12/2026,espana,Barcelona,Real Sociedad,3,0,fbwp
+19/12/2026,espana,Osasuna,Villarreal,1,3,fbwp
+19/12/2026,espana,Sevilla,Racing de Santander,4,0,fbwp
+19/12/2026,espana,Valencia,Espanyol,0,2,fbwp
+10/10/2026,england,Arsenal,Leeds United,2,1,fbwp
+10/10/2026,england,Aston Villa,Brentford,2,2,fbwp
+10/10/2026,england,Chelsea,AFC Bournemouth,5,1,fbwp
+10/10/2026,england,Ipswich Town,Fulham,2,1,fbwp
+10/10/2026,england,Manchester United,Tottenham Hotspur,1,1,fbwp
+10/10/2026,england,Sunderland,Brighton & Hove Albion,0,2,fbwp
+11/10/2026,england,Crystal Palace,Nottingham Forest,3,1,fbwp
+11/10/2026,england,Hull City,Everton,2,2,fbwp
+11/10/2026,england,Liverpool,Manchester City,0,3,fbwp
+12/10/2026,england,Coventry City,Newcastle United,4,1,fbwp
+17/10/2026,england,Brentford,Liverpool,1,2,fbwp
+17/10/2026,england,Everton,Chelsea,0,2,fbwp
+17/10/2026,england,Fulham,Hull City,1,0,fbwp
+17/10/2026,england,Manchester City,Ipswich Town,3,2,fbwp
+17/10/2026,england,Newcastle United,Aston Villa,0,1,fbwp
+18/10/2026,england,AFC Bournemouth,Sunderland,2,0,fbwp
+18/10/2026,england,Brighton & Hove Albion,Crystal Palace,5,0,fbwp
+18/10/2026,england,Leeds United,Manchester United,1,1,fbwp
+18/10/2026,england,Nottingham Forest,Arsenal,0,1,fbwp
+19/10/2026,england,Tottenham Hotspur,Coventry City,3,1,fbwp
+23/10/2026,england,Ipswich Town,Nottingham Forest,1,1,fbwp
+24/10/2026,england,Arsenal,Everton,2,0,fbwp
+24/10/2026,england,Aston Villa,Manchester City,2,1,fbwp
+24/10/2026,england,Chelsea,Tottenham Hotspur,0,2,fbwp
+24/10/2026,england,Coventry City,Fulham,0,1,fbwp
+25/10/2026,england,Crystal Palace,Newcastle United,0,2,fbwp
+25/10/2026,england,Hull City,Brentford,1,1,fbwp
+25/10/2026,england,Liverpool,Brighton & Hove Albion,2,0,fbwp
+25/10/2026,england,Manchester United,AFC Bournemouth,0,3,fbwp
+25/10/2026,england,Sunderland,Leeds United,0,0,fbwp
+31/10/2026,england,AFC Bournemouth,Leeds United,2,0,fbwp
+31/10/2026,england,Aston Villa,Fulham,1,1,fbwp
+31/10/2026,england,Brentford,Nottingham Forest,2,0,fbwp
+31/10/2026,england,Chelsea,Manchester United,2,0,fbwp
+31/10/2026,england,Coventry City,Sunderland,3,1,fbwp
+31/10/2026,england,Hull City,Ipswich Town,2,2,fbwp
+31/10/2026,england,Manchester City,Brighton & Hove Albion,0,1,fbwp
+31/10/2026,england,Tottenham Hotspur,Crystal Palace,2,0,fbwp
+1/11/2026,england,Liverpool,Arsenal,0,1,fbwp
+2/11/2026,england,Newcastle United,Everton,0,1,fbwp
+6/11/2026,england,Everton,Coventry City,3,1,fbwp
+7/11/2026,england,Arsenal,Hull City,1,0,fbwp
+7/11/2026,england,Fulham,Newcastle United,1,1,fbwp
+7/11/2026,england,Leeds United,Tottenham Hotspur,1,0,fbwp
+7/11/2026,england,Nottingham Forest,Manchester City,3,1,fbwp
+8/11/2026,england,Brighton & Hove Albion,Brentford,2,0,fbwp
+8/11/2026,england,Crystal Palace,Liverpool,1,3,fbwp
+8/11/2026,england,Ipswich Town,AFC Bournemouth,1,2,fbwp
+8/11/2026,england,Manchester United,Aston Villa,4,4,fbwp
+8/11/2026,england,Sunderland,Chelsea,1,0,fbwp
+21/11/2026,england,AFC Bournemouth,Nottingham Forest,2,0,fbwp
+21/11/2026,england,Aston Villa,Sunderland,0,0,fbwp
+21/11/2026,england,Chelsea,Leeds United,1,4,fbwp
+21/11/2026,england,Coventry City,Crystal Palace,3,2,fbwp
+21/11/2026,england,Manchester City,Fulham,1,1,fbwp
+21/11/2026,england,Newcastle United,Arsenal,2,2,fbwp
+21/11/2026,england,Tottenham Hotspur,Ipswich Town,2,0,fbwp
+22/11/2026,england,Hull City,Brighton & Hove Albion,2,0,fbwp
+22/11/2026,england,Liverpool,Manchester United,4,0,fbwp
+23/11/2026,england,Brentford,Everton,4,0,fbwp
+27/11/2026,england,Nottingham Forest,Chelsea,3,2,fbwp
+28/11/2026,england,Ipswich Town,Aston Villa,2,2,fbwp
+28/11/2026,england,Leeds United,Coventry City,3,0,fbwp
+28/11/2026,england,Manchester United,Brentford,0,4,fbwp
+29/11/2026,england,Arsenal,Manchester City,2,2,fbwp
+29/11/2026,england,Brighton & Hove Albion,Newcastle United,0,1,fbwp
+29/11/2026,england,Crystal Palace,Hull City,2,3,fbwp
+29/11/2026,england,Everton,Liverpool,1,1,fbwp
+29/11/2026,england,Fulham,AFC Bournemouth,1,2,fbwp
+29/11/2026,england,Sunderland,Tottenham Hotspur,0,2,fbwp
+1/12/2026,england,Coventry City,Ipswich Town,2,0,fbwp
+2/12/2026,england,AFC Bournemouth,Brighton & Hove Albion,0,0,fbwp
+2/12/2026,england,Aston Villa,Everton,2,1,fbwp
+2/12/2026,england,Brentford,Arsenal,1,1,fbwp
+2/12/2026,england,Chelsea,Crystal Palace,2,1,fbwp
+2/12/2026,england,Hull City,Nottingham Forest,1,1,fbwp
+2/12/2026,england,Liverpool,Sunderland,2,1,fbwp
+2/12/2026,england,Manchester City,Leeds United,2,0,fbwp
+2/12/2026,england,Newcastle United,Manchester United,2,1,fbwp
+3/12/2026,england,Tottenham Hotspur,Fulham,1,1,fbwp
+5/12/2026,england,AFC Bournemouth,Hull City,0,2,fbwp
+5/12/2026,england,Aston Villa,Crystal Palace,3,3,fbwp
+5/12/2026,england,Brentford,Manchester City,1,1,fbwp
+5/12/2026,england,Chelsea,Liverpool,3,0,fbwp
+5/12/2026,england,Leeds United,Ipswich Town,2,1,fbwp
+5/12/2026,england,Manchester United,Coventry City,3,1,fbwp
+5/12/2026,england,Nottingham Forest,Brighton & Hove Albion,0,0,fbwp
+6/12/2026,england,Everton,Fulham,2,2,fbwp
+6/12/2026,england,Newcastle United,Sunderland,0,1,fbwp
+6/12/2026,england,Tottenham Hotspur,Arsenal,1,1,fbwp
+12/12/2026,england,Fulham,Brentford,0,2,fbwp
+12/12/2026,england,Ipswich Town,Newcastle United,0,3,fbwp
+12/12/2026,england,Liverpool,Leeds United,0,0,fbwp
+12/12/2026,england,Manchester City,Chelsea,3,3,fbwp
+13/12/2026,england,Arsenal,AFC Bournemouth,4,1,fbwp
+13/12/2026,england,Brighton & Hove Albion,Everton,2,1,fbwp
+13/12/2026,england,Coventry City,Aston Villa,0,6,fbwp
+13/12/2026,england,Crystal Palace,Manchester United,2,1,fbwp
+13/12/2026,england,Sunderland,Nottingham Forest,2,2,fbwp
+14/12/2026,england,Hull City,Tottenham Hotspur,2,0,fbwp
+19/12/2026,england,AFC Bournemouth,Coventry City,1,1,fbwp
+19/12/2026,england,Brentford,Newcastle United,1,4,fbwp
+19/12/2026,england,Leeds United,Fulham,3,0,fbwp
+19/12/2026,england,Liverpool,Tottenham Hotspur,2,1,fbwp
+19/12/2026,england,Manchester City,Hull City,2,1,fbwp
+18/12/2026,italy,Lecce,Inter Milan,1,5,fbwp
