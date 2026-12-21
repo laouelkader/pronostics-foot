@@ -27,7 +27,7 @@ Variante retenue : **buts + 30 % xG/tirs**.
 
 ## 3. Mélange modèle + marché
 
-Poids du modèle choisi sur la 1re moitié : 0.00. Sur la 2e moitié (2092 matchs) : marché seul 0.9780, mélange 0.9780 (+0.0000 ± 0.0000).
+Poids du modèle choisi sur la 1re moitié : 0.00. Sur la 2e moitié (2092 matchs) : marché seul 0.9785, mélange 0.9785 (+0.0000 ± 0.0000).
 Un poids proche de 0 signifie que le modèle n'apporte rien que les cotes ne savent déjà.
 
 ## 4. Paris « value » simulés (mise fixe, meilleure cote du marché)
