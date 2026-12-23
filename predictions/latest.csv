@@ -50,60 +50,60 @@ date,league,home,away,p_home,p_draw,p_away,p_over25,p_btts,xg_home,xg_away,top_s
 2027-01-03,france,Lille,Strasbourg,0.49,0.255,0.255,0.496,0.525,1.58,1.07,1-1
 2027-01-03,france,Paris FC,Le Havre,0.583,0.237,0.18,0.487,0.481,1.76,0.86,1-0
 2027-01-03,france,Lens,Paris Saint-Germain,0.289,0.241,0.47,0.581,0.599,1.3,1.72,1-1
-2027-01-03,espana,Celta Vigo,Deportivo A Coruña,0.487,0.27,0.243,0.459,0.498,1.52,1.0,1-1
-2027-01-03,espana,Villarreal,Sevilla,0.57,0.223,0.207,0.611,0.596,2.01,1.15,1-1
-2027-01-03,espana,Real Madrid,Getafe,0.731,0.19,0.08,0.481,0.364,2.06,0.53,2-0
 2027-01-03,england,Chelsea,Newcastle United,0.376,0.253,0.371,0.621,0.647,1.61,1.6,1-1
 2027-01-03,england,Manchester City,Tottenham Hotspur,0.582,0.236,0.182,0.567,0.555,1.95,1.01,1-1
-2027-01-03,espana,Málaga,Elche,0.301,0.254,0.446,0.561,0.59,1.3,1.63,1-1
+2027-01-03,espana,Villarreal,Sevilla,0.57,0.223,0.207,0.611,0.596,2.01,1.15,1-1
+2027-01-03,espana,Real Madrid,Getafe,0.731,0.19,0.08,0.481,0.364,2.06,0.53,2-0
+2027-01-03,espana,Celta Vigo,Deportivo A Coruña,0.487,0.27,0.243,0.459,0.498,1.52,1.0,1-1
 2027-01-03,espana,Racing Santander,Athletic Club,0.291,0.24,0.469,0.613,0.628,1.38,1.79,1-1
+2027-01-03,espana,Málaga,Elche,0.301,0.254,0.446,0.561,0.59,1.3,1.63,1-1
 2027-01-04,espana,Real Betis,Deportivo Alavés,0.516,0.248,0.235,0.538,0.554,1.73,1.1,1-1
 2027-01-05,italy,Milan,Fiorentina,0.575,0.222,0.203,0.542,0.531,1.85,1.0,1-0
-2027-01-05,england,Everton,Aston Villa,0.344,0.276,0.379,0.523,0.572,1.35,1.42,1-1
-2027-01-05,england,Brighton & Hove Albion,AFC Bournemouth,0.477,0.263,0.26,0.542,0.572,1.67,1.18,1-1
-2027-01-05,england,Arsenal,Brentford,0.534,0.258,0.207,0.513,0.53,1.73,1.0,1-1
 2027-01-05,england,Sunderland,Liverpool,0.259,0.274,0.466,0.498,0.54,1.11,1.56,1-1
-2027-01-05,england,Nottingham Forest,Hull City,0.373,0.301,0.325,0.426,0.496,1.24,1.14,1-1
 2027-01-05,italy,Venezia,Roma,0.146,0.211,0.643,0.499,0.455,0.77,1.9,0-1
 2027-01-05,italy,Genoa,Monza,0.412,0.254,0.334,0.504,0.543,1.43,1.26,1-1
+2027-01-05,england,Nottingham Forest,Hull City,0.373,0.301,0.325,0.426,0.496,1.24,1.14,1-1
+2027-01-05,england,Brighton & Hove Albion,AFC Bournemouth,0.477,0.263,0.26,0.542,0.572,1.67,1.18,1-1
+2027-01-05,england,Everton,Aston Villa,0.344,0.276,0.379,0.523,0.572,1.35,1.42,1-1
+2027-01-05,england,Arsenal,Brentford,0.534,0.258,0.207,0.513,0.53,1.73,1.0,1-1
 2027-01-06,italy,Lazio,Inter,0.318,0.222,0.46,0.65,0.653,1.5,1.85,1-1
 2027-01-06,italy,Atalanta,Como,0.352,0.255,0.393,0.5,0.541,1.29,1.38,1-1
 2027-01-06,italy,Lecce,Parma,0.362,0.302,0.337,0.329,0.402,1.03,0.99,1-0
-2027-01-06,italy,Frosinone,Bologna,0.398,0.219,0.383,0.681,0.683,1.77,1.74,1-1
 2027-01-06,italy,Juventus,Torino,0.577,0.231,0.192,0.489,0.484,1.74,0.89,1-0
+2027-01-06,italy,Frosinone,Bologna,0.398,0.219,0.383,0.681,0.683,1.77,1.74,1-1
+2027-01-06,england,Crystal Palace,Chelsea,0.397,0.246,0.357,0.649,0.668,1.72,1.62,1-1
 2027-01-06,england,Fulham,Tottenham Hotspur,0.388,0.293,0.319,0.455,0.518,1.32,1.18,1-1
 2027-01-06,england,Leeds United,Manchester City,0.309,0.274,0.417,0.526,0.571,1.27,1.51,1-1
-2027-01-06,england,Crystal Palace,Chelsea,0.397,0.246,0.357,0.649,0.668,1.72,1.62,1-1
 2027-01-06,england,Ipswich Town,Coventry City,0.414,0.256,0.329,0.601,0.63,1.65,1.46,1-1
 2027-01-07,england,Manchester United,Newcastle United,0.36,0.253,0.387,0.62,0.646,1.57,1.63,1-1
 2027-01-07,italy,Sassuolo,Udinese,0.42,0.244,0.335,0.546,0.575,1.53,1.34,1-1
 2027-01-07,italy,Napoli,Cagliari,0.583,0.245,0.172,0.413,0.413,1.6,0.73,1-0
 2027-01-08,deutschland,Borussia Dortmund,Mainz 05,0.633,0.209,0.158,0.613,0.566,2.16,1.0,2-1
 2027-01-08,espana,Elche,Getafe,0.43,0.316,0.254,0.322,0.394,1.17,0.83,1-0
-2027-01-09,deutschland,1. FC Köln,Freiburg,0.375,0.261,0.364,0.562,0.599,1.48,1.45,1-1
+2027-01-09,deutschland,VfB Stuttgart,Augsburg,0.559,0.214,0.227,0.689,0.666,2.2,1.36,2-1
 2027-01-09,deutschland,Borussia Mönchengladbach,Bayern München,0.137,0.168,0.695,0.749,0.652,1.18,2.73,1-2
 2027-01-09,deutschland,Eintracht Frankfurt,Schalke 04,0.567,0.234,0.199,0.574,0.566,1.92,1.06,1-1
-2027-01-09,deutschland,Hoffenheim,Elversberg,0.498,0.212,0.29,0.752,0.734,2.24,1.7,2-1
+2027-01-09,deutschland,1. FC Köln,Freiburg,0.375,0.261,0.364,0.562,0.599,1.48,1.45,1-1
 2027-01-09,espana,Atlético Madrid,Racing Santander,0.758,0.142,0.099,0.758,0.613,2.94,1.03,2-1
 2027-01-09,italy,Roma,Milan,0.463,0.247,0.29,0.516,0.545,1.56,1.18,1-1
 2027-01-09,italy,Monza,Frosinone,0.343,0.201,0.456,0.771,0.751,1.88,2.18,1-2
-2027-01-09,deutschland,Paderborn,RB Leipzig,0.315,0.238,0.447,0.65,0.662,1.51,1.83,1-1
+2027-01-09,deutschland,Hoffenheim,Elversberg,0.498,0.212,0.29,0.752,0.734,2.24,1.7,2-1
 2027-01-09,espana,Real Madrid,Levante,0.784,0.14,0.077,0.69,0.514,2.77,0.79,2-0
-2027-01-09,espana,Valencia,Málaga,0.621,0.217,0.162,0.571,0.535,2.03,0.94,2-0
 2027-01-09,espana,Deportivo A Coruña,Rayo Vallecano,0.415,0.284,0.302,0.442,0.5,1.34,1.1,1-1
 2027-01-09,italy,Bologna,Genoa,0.509,0.258,0.233,0.429,0.46,1.49,0.91,1-0
-2027-01-09,deutschland,VfB Stuttgart,Augsburg,0.559,0.214,0.227,0.689,0.666,2.2,1.36,2-1
+2027-01-09,deutschland,Paderborn,RB Leipzig,0.315,0.238,0.447,0.65,0.662,1.51,1.83,1-1
 2027-01-10,deutschland,Hamburger SV,Bayer Leverkusen,0.219,0.232,0.549,0.606,0.6,1.18,1.96,1-1
 2027-01-10,deutschland,Werder Bremen,Union Berlin,0.543,0.243,0.215,0.556,0.561,1.83,1.08,1-1
 2027-01-10,italy,Como,Lazio,0.435,0.262,0.303,0.459,0.504,1.39,1.12,1-1
 2027-01-10,espana,Athletic Club,Villarreal,0.385,0.264,0.351,0.533,0.575,1.44,1.37,1-1
 2027-01-10,italy,Inter,Juventus,0.524,0.219,0.257,0.619,0.614,1.91,1.28,1-1
+2027-01-10,italy,Torino,Atalanta,0.289,0.24,0.472,0.547,0.568,1.23,1.64,1-1
 2027-01-10,espana,Deportivo Alavés,Real Sociedad,0.452,0.254,0.294,0.557,0.587,1.63,1.28,1-1
 2027-01-10,espana,Espanyol,Real Betis,0.352,0.281,0.367,0.46,0.519,1.24,1.27,1-1
+2027-01-10,espana,Valencia,Málaga,0.621,0.217,0.162,0.571,0.535,2.03,0.94,2-0
 2027-01-10,espana,Osasuna,Barcelona,0.121,0.168,0.711,0.699,0.592,1.01,2.6,1-2
 2027-01-10,italy,Fiorentina,Lecce,0.519,0.251,0.23,0.453,0.477,1.55,0.94,1-0
 2027-01-10,italy,Parma,Venezia,0.401,0.298,0.301,0.334,0.403,1.12,0.92,1-0
-2027-01-10,italy,Torino,Atalanta,0.289,0.24,0.472,0.547,0.568,1.23,1.64,1-1
 2027-01-11,espana,Sevilla,Celta Vigo,0.446,0.271,0.283,0.483,0.528,1.48,1.13,1-1
 2027-01-11,italy,Cagliari,Sassuolo,0.381,0.262,0.358,0.473,0.52,1.31,1.26,1-1
 2027-01-11,italy,Udinese,Napoli,0.241,0.254,0.505,0.451,0.48,0.96,1.52,0-1
@@ -111,7 +111,7 @@ date,league,home,away,p_home,p_draw,p_away,p_over25,p_btts,xg_home,xg_away,top_s
 2027-01-12,deutschland,Augsburg,Borussia Mönchengladbach,0.532,0.225,0.242,0.657,0.649,2.05,1.34,1-1
 2027-01-12,deutschland,1. FC Köln,Borussia Dortmund,0.267,0.257,0.476,0.545,0.573,1.2,1.67,1-1
 2027-01-12,deutschland,RB Leipzig,VfB Stuttgart,0.532,0.215,0.254,0.713,0.695,2.2,1.49,2-1
-2027-01-13,deutschland,Freiburg,Hamburger SV,0.59,0.23,0.179,0.559,0.542,1.94,0.98,1-1
 2027-01-13,deutschland,Bayern München,Bayer Leverkusen,0.639,0.183,0.178,0.758,0.694,2.61,1.36,2-1
 2027-01-13,deutschland,Elversberg,Eintracht Frankfurt,0.49,0.213,0.297,0.752,0.736,2.22,1.72,2-1
 2027-01-13,deutschland,Union Berlin,Paderborn,0.348,0.266,0.385,0.538,0.581,1.37,1.46,1-1
+2027-01-13,deutschland,Freiburg,Hamburger SV,0.59,0.23,0.179,0.559,0.542,1.94,0.98,1-1
