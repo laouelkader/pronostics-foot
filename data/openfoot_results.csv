@@ -19,10 +19,10 @@ date,league,home,away,hg,ag,hn,an
 2019-08-18,france,Saint-Étienne,Brest,1,1,saint-etienne,brest
 2019-08-18,france,Reims,Strasbourg,0,0,reims,strasbourg
 2019-08-18,france,Rennes,Paris Saint-Germain,2,1,rennes,paris saint-germain
-2019-08-24,france,Dijon,Bordeaux,0,2,dijon,bordeaux
-2019-08-24,france,Brest,Reims,1,0,brest,reims
-2019-08-24,france,Angers,Metz,3,0,angers,metz
 2019-08-24,france,Amiens,Nantes,1,2,amiens,nantes
+2019-08-24,france,Angers,Metz,3,0,angers,metz
+2019-08-24,france,Brest,Reims,1,0,brest,reims
+2019-08-24,france,Dijon,Bordeaux,0,2,dijon,bordeaux
 2019-08-25,france,Monaco,Nîmes,2,2,monaco,nimes
 2019-08-25,france,Strasbourg,Rennes,0,2,strasbourg,rennes
 2019-08-25,france,Paris Saint-Germain,Toulouse,4,0,paris saint-germain,toulouse
@@ -30,45 +30,45 @@ date,league,home,away,hg,ag,hn,an
 2019-08-28,france,Lille,Saint-Étienne,3,0,lille,saint-etienne
 2019-08-28,france,Nice,Marseille,1,2,nice,marseille
 2019-08-30,france,Metz,Paris Saint-Germain,0,2,metz,paris saint-germain
-2019-08-31,france,Toulouse,Amiens,2,0,toulouse,amiens
-2019-08-31,france,Nîmes,Brest,3,0,nimes,brest
-2019-08-31,france,Nantes,Montpellier,1,0,nantes,montpellier
-2019-08-31,france,Angers,Dijon,2,0,angers,dijon
 2019-08-31,france,Lyon,Bordeaux,1,1,lyon,bordeaux
+2019-08-31,france,Angers,Dijon,2,0,angers,dijon
+2019-08-31,france,Nantes,Montpellier,1,0,nantes,montpellier
+2019-08-31,france,Nîmes,Brest,3,0,nimes,brest
+2019-08-31,france,Toulouse,Amiens,2,0,toulouse,amiens
 2019-09-01,france,Reims,Lille,2,0,reims,lille
 2019-09-01,france,Rennes,Nice,1,2,rennes,nice
 2019-09-01,france,Strasbourg,Monaco,2,2,strasbourg,monaco
 2019-09-01,france,Marseille,Saint-Étienne,1,0,marseille,saint-etienne
 2019-09-13,france,Lille,Angers,2,1,lille,angers
 2019-09-13,france,Amiens,Lyon,2,2,amiens,lyon
+2019-09-14,france,Paris Saint-Germain,Strasbourg,1,0,paris saint-germain,strasbourg
+2019-09-14,france,Montpellier,Nice,2,1,montpellier,nice
+2019-09-14,france,Bordeaux,Metz,2,0,bordeaux,metz
 2019-09-14,france,Dijon,Nîmes,0,0,dijon,nimes
 2019-09-14,france,Brest,Rennes,0,0,brest,rennes
-2019-09-14,france,Montpellier,Nice,2,1,montpellier,nice
-2019-09-14,france,Paris Saint-Germain,Strasbourg,1,0,paris saint-germain,strasbourg
-2019-09-14,france,Bordeaux,Metz,2,0,bordeaux,metz
 2019-09-15,france,Nantes,Reims,1,0,nantes,reims
 2019-09-15,france,Saint-Étienne,Toulouse,2,2,saint-etienne,toulouse
 2019-09-15,france,Monaco,Marseille,3,4,monaco,marseille
 2019-09-20,france,Strasbourg,Nantes,2,1,strasbourg,nantes
-2019-09-21,france,Reims,Monaco,0,0,reims,monaco
-2019-09-21,france,Nîmes,Toulouse,1,0,nimes,toulouse
-2019-09-21,france,Nice,Dijon,2,1,nice,dijon
-2019-09-21,france,Bordeaux,Brest,2,2,bordeaux,brest
-2019-09-21,france,Marseille,Montpellier,1,1,marseille,montpellier
 2019-09-21,france,Metz,Amiens,1,2,metz,amiens
+2019-09-21,france,Marseille,Montpellier,1,1,marseille,montpellier
+2019-09-21,france,Bordeaux,Brest,2,2,bordeaux,brest
+2019-09-21,france,Nîmes,Toulouse,1,0,nimes,toulouse
+2019-09-21,france,Reims,Monaco,0,0,reims,monaco
+2019-09-21,france,Nice,Dijon,2,1,nice,dijon
 2019-09-22,france,Rennes,Lille,1,1,rennes,lille
 2019-09-22,france,Angers,Saint-Étienne,4,1,angers,saint-etienne
 2019-09-22,france,Lyon,Paris Saint-Germain,0,1,lyon,paris saint-germain
 2019-09-24,france,Dijon,Marseille,0,0,dijon,marseille
 2019-09-24,france,Monaco,Nice,3,1,monaco,nice
-2019-09-25,france,Saint-Étienne,Metz,0,1,saint-etienne,metz
-2019-09-25,france,Paris Saint-Germain,Reims,0,2,paris saint-germain,reims
-2019-09-25,france,Nantes,Rennes,1,0,nantes,rennes
-2019-09-25,france,Toulouse,Angers,0,2,toulouse,angers
-2019-09-25,france,Lille,Strasbourg,2,0,lille,strasbourg
 2019-09-25,france,Brest,Lyon,2,2,brest,lyon
-2019-09-25,france,Amiens,Bordeaux,1,3,amiens,bordeaux
 2019-09-25,france,Montpellier,Nîmes,1,0,montpellier,nimes
+2019-09-25,france,Lille,Strasbourg,2,0,lille,strasbourg
+2019-09-25,france,Amiens,Bordeaux,1,3,amiens,bordeaux
+2019-09-25,france,Nantes,Rennes,1,0,nantes,rennes
+2019-09-25,france,Paris Saint-Germain,Reims,0,2,paris saint-germain,reims
+2019-09-25,france,Saint-Étienne,Metz,0,1,saint-etienne,metz
+2019-09-25,france,Toulouse,Angers,0,2,toulouse,angers
 2019-09-28,france,Lyon,Nantes,0,1,lyon,nantes
 2019-09-28,france,Bordeaux,Paris Saint-Germain,0,1,bordeaux,paris saint-germain
 2019-09-28,france,Angers,Amiens,1,1,angers,amiens
@@ -76,9 +76,9 @@ date,league,home,away,hg,ag,hn,an
 2019-09-28,france,Monaco,Brest,4,1,monaco,brest
 2019-09-28,france,Nice,Lille,1,1,nice,lille
 2019-09-28,france,Reims,Dijon,1,2,reims,dijon
-2019-09-29,france,Nîmes,Saint-Étienne,0,1,nimes,saint-etienne
 2019-09-29,france,Marseille,Rennes,1,1,marseille,rennes
 2019-09-29,france,Strasbourg,Montpellier,1,0,strasbourg,montpellier
+2019-09-29,france,Nîmes,Saint-Étienne,0,1,nimes,saint-etienne
 2019-10-04,france,Amiens,Marseille,3,1,amiens,marseille
 2019-10-05,france,Paris Saint-Germain,Angers,4,0,paris saint-germain,angers
 2019-10-05,france,Brest,Metz,2,0,brest,metz
@@ -90,34 +90,34 @@ date,league,home,away,hg,ag,hn,an
 2019-10-06,france,Rennes,Reims,0,1,rennes,reims
 2019-10-06,france,Saint-Étienne,Lyon,1,0,saint-etienne,lyon
 2019-10-18,france,Nice,Paris Saint-Germain,1,4,nice,paris saint-germain
-2019-10-19,france,Reims,Montpellier,1,0,reims,montpellier
-2019-10-19,france,Nîmes,Amiens,1,1,nimes,amiens
-2019-10-19,france,Toulouse,Lille,2,1,toulouse,lille
+2019-10-19,france,Lyon,Dijon,0,0,lyon,dijon
 2019-10-19,france,Angers,Brest,0,1,angers,brest
 2019-10-19,france,Metz,Nantes,1,0,metz,nantes
-2019-10-19,france,Lyon,Dijon,0,0,lyon,dijon
+2019-10-19,france,Nîmes,Amiens,1,1,nimes,amiens
+2019-10-19,france,Reims,Montpellier,1,0,reims,montpellier
+2019-10-19,france,Toulouse,Lille,2,1,toulouse,lille
 2019-10-20,france,Bordeaux,Saint-Étienne,0,1,bordeaux,saint-etienne
 2019-10-20,france,Monaco,Rennes,3,2,monaco,rennes
 2019-10-20,france,Marseille,Strasbourg,2,0,marseille,strasbourg
 2019-10-25,france,Nantes,Monaco,0,1,nantes,monaco
-2019-10-26,france,Reims,Nîmes,0,0,reims,nimes
-2019-10-26,france,Montpellier,Angers,0,0,montpellier,angers
-2019-10-26,france,Strasbourg,Nice,1,0,strasbourg,nice
-2019-10-26,france,Brest,Dijon,2,0,brest,dijon
 2019-10-26,france,Lille,Bordeaux,3,0,lille,bordeaux
+2019-10-26,france,Brest,Dijon,2,0,brest,dijon
 2019-10-26,france,Lyon,Metz,2,0,lyon,metz
+2019-10-26,france,Montpellier,Angers,0,0,montpellier,angers
+2019-10-26,france,Reims,Nîmes,0,0,reims,nimes
+2019-10-26,france,Strasbourg,Nice,1,0,strasbourg,nice
 2019-10-27,france,Rennes,Toulouse,3,2,rennes,toulouse
 2019-10-27,france,Saint-Étienne,Amiens,2,2,saint-etienne,amiens
 2019-10-27,france,Paris Saint-Germain,Marseille,4,0,paris saint-germain,marseille
 2019-11-01,france,Dijon,Paris Saint-Germain,2,1,dijon,paris saint-germain
+2019-11-02,france,Angers,Strasbourg,1,0,angers,strasbourg
 2019-11-02,france,Metz,Montpellier,2,2,metz,montpellier
 2019-11-02,france,Toulouse,Lyon,2,3,toulouse,lyon
 2019-11-02,france,Marseille,Lille,2,1,marseille,lille
 2019-11-02,france,Amiens,Brest,1,0,amiens,brest
-2019-11-02,france,Angers,Strasbourg,1,0,angers,strasbourg
-2019-11-03,france,Nice,Reims,2,0,nice,reims
 2019-11-03,france,Saint-Étienne,Monaco,1,0,saint-etienne,monaco
 2019-11-03,france,Bordeaux,Nantes,2,0,bordeaux,nantes
+2019-11-03,france,Nice,Reims,2,0,nice,reims
 2019-11-08,france,Nice,Bordeaux,1,1,nice,bordeaux
 2019-11-09,france,Brest,Paris Saint-Germain,1,2,brest,paris saint-germain
 2019-11-09,france,Lille,Metz,0,0,lille,metz
@@ -129,33 +129,33 @@ date,league,home,away,hg,ag,hn,an
 2019-11-10,france,Montpellier,Toulouse,3,0,montpellier,toulouse
 2019-11-10,france,Marseille,Lyon,2,1,marseille,lyon
 2019-11-22,france,Paris Saint-Germain,Lille,2,0,paris saint-germain,lille
+2019-11-23,france,Lyon,Nice,2,1,lyon,nice
+2019-11-23,france,Amiens,Strasbourg,0,4,amiens,strasbourg
+2019-11-23,france,Angers,Nîmes,1,0,angers,nimes
 2019-11-23,france,Brest,Nantes,1,1,brest,nantes
 2019-11-23,france,Dijon,Rennes,2,1,dijon,rennes
 2019-11-23,france,Metz,Reims,1,1,metz,reims
-2019-11-23,france,Angers,Nîmes,1,0,angers,nimes
-2019-11-23,france,Amiens,Strasbourg,0,4,amiens,strasbourg
-2019-11-23,france,Lyon,Nice,2,1,lyon,nice
 2019-11-24,france,Bordeaux,Monaco,2,1,bordeaux,monaco
 2019-11-24,france,Saint-Étienne,Montpellier,0,0,saint-etienne,montpellier
 2019-11-24,france,Toulouse,Marseille,0,2,toulouse,marseille
 2019-11-29,france,Marseille,Brest,2,1,marseille,brest
+2019-11-30,france,Strasbourg,Lyon,1,2,strasbourg,lyon
+2019-11-30,france,Lille,Dijon,1,0,lille,dijon
+2019-11-30,france,Montpellier,Amiens,4,2,montpellier,amiens
+2019-11-30,france,Nice,Angers,3,1,nice,angers
 2019-11-30,france,Nîmes,Metz,1,1,nimes,metz
 2019-11-30,france,Reims,Bordeaux,1,1,reims,bordeaux
-2019-11-30,france,Nice,Angers,3,1,nice,angers
-2019-11-30,france,Montpellier,Amiens,4,2,montpellier,amiens
-2019-11-30,france,Lille,Dijon,1,0,lille,dijon
-2019-11-30,france,Strasbourg,Lyon,1,2,strasbourg,lyon
 2019-12-01,france,Nantes,Toulouse,2,1,nantes,toulouse
 2019-12-01,france,Rennes,Saint-Étienne,2,1,rennes,saint-etienne
 2019-12-03,france,Angers,Marseille,0,2,angers,marseille
 2019-12-03,france,Bordeaux,Nîmes,6,0,bordeaux,nimes
 2019-12-03,france,Brest,Strasbourg,5,0,brest,strasbourg
 2019-12-03,france,Lyon,Lille,0,1,lyon,lille
-2019-12-04,france,Metz,Rennes,0,1,metz,rennes
-2019-12-04,france,Toulouse,Monaco,1,2,toulouse,monaco
+2019-12-04,france,Saint-Étienne,Nice,4,1,saint-etienne,nice
 2019-12-04,france,Dijon,Montpellier,2,2,dijon,montpellier
 2019-12-04,france,Paris Saint-Germain,Nantes,2,0,paris saint-germain,nantes
-2019-12-04,france,Saint-Étienne,Nice,4,1,saint-etienne,nice
+2019-12-04,france,Metz,Rennes,0,1,metz,rennes
+2019-12-04,france,Toulouse,Monaco,1,2,toulouse,monaco
 2019-12-06,france,Lille,Brest,1,0,lille,brest
 2019-12-06,france,Nîmes,Lyon,0,4,nimes,lyon
 2019-12-07,france,Montpellier,Paris Saint-Germain,1,3,montpellier,paris saint-germain
@@ -163,8 +163,8 @@ date,league,home,away,hg,ag,hn,an
 2019-12-07,france,Nice,Metz,4,1,nice,metz
 2019-12-07,france,Rennes,Angers,2,1,rennes,angers
 2019-12-07,france,Strasbourg,Toulouse,4,2,strasbourg,toulouse
-2019-12-08,france,Nantes,Dijon,1,0,nantes,dijon
 2019-12-08,france,Reims,Saint-Étienne,3,1,reims,saint-etienne
+2019-12-08,france,Nantes,Dijon,1,0,nantes,dijon
 2019-12-08,france,Marseille,Bordeaux,3,1,marseille,bordeaux
 2019-12-13,france,Lille,Montpellier,2,1,lille,montpellier
 2019-12-14,france,Metz,Marseille,1,1,metz,marseille
@@ -176,23 +176,23 @@ date,league,home,away,hg,ag,hn,an
 2019-12-15,france,Bordeaux,Strasbourg,0,1,bordeaux,strasbourg
 2019-12-15,france,Lyon,Rennes,0,1,lyon,rennes
 2019-12-15,france,Saint-Étienne,Paris Saint-Germain,0,4,saint-etienne,paris saint-germain
-2019-12-21,france,Rennes,Bordeaux,1,0,rennes,bordeaux
-2019-12-21,france,Reims,Lyon,1,1,reims,lyon
+2019-12-21,france,Dijon,Metz,2,2,dijon,metz
+2019-12-21,france,Marseille,Nîmes,3,1,marseille,nimes
+2019-12-21,france,Monaco,Lille,5,1,monaco,lille
+2019-12-21,france,Montpellier,Brest,4,0,montpellier,brest
+2019-12-21,france,Nantes,Angers,1,2,nantes,angers
 2019-12-21,france,Nice,Toulouse,3,0,nice,toulouse
 2019-12-21,france,Paris Saint-Germain,Amiens,4,1,paris saint-germain,amiens
+2019-12-21,france,Reims,Lyon,1,1,reims,lyon
+2019-12-21,france,Rennes,Bordeaux,1,0,rennes,bordeaux
 2019-12-21,france,Strasbourg,Saint-Étienne,2,1,strasbourg,saint-etienne
-2019-12-21,france,Nantes,Angers,1,2,nantes,angers
-2019-12-21,france,Montpellier,Brest,4,0,montpellier,brest
-2019-12-21,france,Monaco,Lille,5,1,monaco,lille
-2019-12-21,france,Marseille,Nîmes,3,1,marseille,nimes
-2019-12-21,france,Dijon,Metz,2,2,dijon,metz
 2020-01-10,france,Rennes,Marseille,0,1,rennes,marseille
-2020-01-11,france,Toulouse,Brest,2,5,toulouse,brest
-2020-01-11,france,Nîmes,Reims,2,0,nimes,reims
-2020-01-11,france,Metz,Strasbourg,1,0,metz,strasbourg
-2020-01-11,france,Angers,Nice,1,1,angers,nice
 2020-01-11,france,Bordeaux,Lyon,1,2,bordeaux,lyon
 2020-01-11,france,Amiens,Montpellier,1,2,amiens,montpellier
+2020-01-11,france,Angers,Nice,1,1,angers,nice
+2020-01-11,france,Metz,Strasbourg,1,0,metz,strasbourg
+2020-01-11,france,Nîmes,Reims,2,0,nimes,reims
+2020-01-11,france,Toulouse,Brest,2,5,toulouse,brest
 2020-01-12,france,Saint-Étienne,Nantes,0,2,saint-etienne,nantes
 2020-01-12,france,Dijon,Lille,1,0,dijon,lille
 2020-01-12,france,Paris Saint-Germain,Monaco,3,3,paris saint-germain,monaco
@@ -200,45 +200,45 @@ date,league,home,away,hg,ag,hn,an
 2020-01-15,france,Nîmes,Rennes,0,1,nimes,rennes
 2020-01-15,france,Monaco,Paris Saint-Germain,1,4,monaco,paris saint-germain
 2020-01-24,france,Nice,Rennes,1,1,nice,rennes
-2020-01-25,france,Saint-Étienne,Nîmes,2,1,saint-etienne,nimes
-2020-01-25,france,Reims,Metz,0,1,reims,metz
-2020-01-25,france,Montpellier,Dijon,2,1,montpellier,dijon
-2020-01-25,france,Brest,Amiens,2,1,brest,amiens
-2020-01-25,france,Marseille,Angers,0,0,marseille,angers
 2020-01-25,france,Monaco,Strasbourg,1,3,monaco,strasbourg
+2020-01-25,france,Marseille,Angers,0,0,marseille,angers
+2020-01-25,france,Brest,Amiens,2,1,brest,amiens
+2020-01-25,france,Reims,Metz,0,1,reims,metz
+2020-01-25,france,Saint-Étienne,Nîmes,2,1,saint-etienne,nimes
+2020-01-25,france,Montpellier,Dijon,2,1,montpellier,dijon
 2020-01-26,france,Lyon,Toulouse,3,0,lyon,toulouse
 2020-01-26,france,Nantes,Bordeaux,0,1,nantes,bordeaux
 2020-01-26,france,Lille,Paris Saint-Germain,0,2,lille,paris saint-germain
 2020-01-31,france,Rennes,Nantes,3,2,rennes,nantes
-2020-02-01,france,Strasbourg,Lille,1,2,strasbourg,lille
-2020-02-01,france,Nîmes,Monaco,3,1,nimes,monaco
-2020-02-01,france,Dijon,Brest,3,0,dijon,brest
-2020-02-01,france,Amiens,Toulouse,0,0,amiens,toulouse
-2020-02-01,france,Paris Saint-Germain,Montpellier,5,0,paris saint-germain,montpellier
 2020-02-01,france,Angers,Reims,1,4,angers,reims
+2020-02-01,france,Paris Saint-Germain,Montpellier,5,0,paris saint-germain,montpellier
+2020-02-01,france,Amiens,Toulouse,0,0,amiens,toulouse
+2020-02-01,france,Nîmes,Monaco,3,1,nimes,monaco
+2020-02-01,france,Strasbourg,Lille,1,2,strasbourg,lille
+2020-02-01,france,Dijon,Brest,3,0,dijon,brest
 2020-02-02,france,Nice,Lyon,2,1,nice,lyon
 2020-02-02,france,Metz,Saint-Étienne,3,1,metz,saint-etienne
 2020-02-02,france,Bordeaux,Marseille,0,0,bordeaux,marseille
 2020-02-04,france,Lille,Rennes,1,0,lille,rennes
 2020-02-04,france,Monaco,Angers,1,0,monaco,angers
 2020-02-04,france,Nantes,Paris Saint-Germain,1,2,nantes,paris saint-germain
+2020-02-05,france,Montpellier,Metz,1,1,montpellier,metz
+2020-02-05,france,Saint-Étienne,Marseille,0,2,saint-etienne,marseille
+2020-02-05,france,Toulouse,Strasbourg,0,1,toulouse,strasbourg
+2020-02-05,france,Reims,Nice,1,1,reims,nice
 2020-02-05,france,Brest,Bordeaux,1,1,brest,bordeaux
 2020-02-05,france,Lyon,Amiens,0,0,lyon,amiens
-2020-02-05,france,Montpellier,Metz,1,1,montpellier,metz
 2020-02-05,france,Nîmes,Dijon,2,0,nimes,dijon
-2020-02-05,france,Reims,Nice,1,1,reims,nice
-2020-02-05,france,Toulouse,Strasbourg,0,1,toulouse,strasbourg
-2020-02-05,france,Saint-Étienne,Marseille,0,2,saint-etienne,marseille
 2020-02-07,france,Angers,Lille,0,2,angers,lille
-2020-02-08,france,Nice,Nîmes,1,3,nice,nimes
-2020-02-08,france,Metz,Bordeaux,1,2,metz,bordeaux
-2020-02-08,france,Rennes,Brest,0,0,rennes,brest
-2020-02-08,france,Amiens,Monaco,1,2,amiens,monaco
 2020-02-08,france,Marseille,Toulouse,1,0,marseille,toulouse
+2020-02-08,france,Amiens,Monaco,1,2,amiens,monaco
 2020-02-08,france,Dijon,Nantes,3,3,dijon,nantes
-2020-02-09,france,Paris Saint-Germain,Lyon,4,2,paris saint-germain,lyon
-2020-02-09,france,Strasbourg,Reims,3,0,strasbourg,reims
+2020-02-08,france,Metz,Bordeaux,1,2,metz,bordeaux
+2020-02-08,france,Nice,Nîmes,1,3,nice,nimes
+2020-02-08,france,Rennes,Brest,0,0,rennes,brest
 2020-02-09,france,Montpellier,Saint-Étienne,1,0,montpellier,saint-etienne
+2020-02-09,france,Strasbourg,Reims,3,0,strasbourg,reims
+2020-02-09,france,Paris Saint-Germain,Lyon,4,2,paris saint-germain,lyon
 2020-02-14,france,Monaco,Montpellier,1,0,monaco,montpellier
 2020-02-15,france,Amiens,Paris Saint-Germain,4,4,amiens,paris saint-germain
 2020-02-15,france,Bordeaux,Dijon,2,2,bordeaux,dijon
@@ -249,8 +249,8 @@ date,league,home,away,hg,ag,hn,an
 2020-02-16,france,Brest,Saint-Étienne,3,2,brest,saint-etienne
 2020-02-16,france,Reims,Rennes,1,0,reims,rennes
 2020-02-16,france,Lille,Marseille,1,2,lille,marseille
-2020-02-21,france,Metz,Lyon,0,2,metz,lyon
 2020-02-21,france,Nice,Brest,2,2,nice,brest
+2020-02-21,france,Metz,Lyon,0,2,metz,lyon
 2020-02-22,france,Marseille,Nantes,1,3,marseille,nantes
 2020-02-22,france,Angers,Montpellier,1,0,angers,montpellier
 2020-02-22,france,Dijon,Monaco,1,1,dijon,monaco
@@ -260,30 +260,30 @@ date,league,home,away,hg,ag,hn,an
 2020-02-23,france,Rennes,Nîmes,2,1,rennes,nimes
 2020-02-23,france,Paris Saint-Germain,Bordeaux,4,3,paris saint-germain,bordeaux
 2020-02-28,france,Nîmes,Marseille,2,3,nimes,marseille
-2020-02-29,france,Montpellier,Strasbourg,3,0,montpellier,strasbourg
-2020-02-29,france,Monaco,Reims,1,1,monaco,reims
-2020-02-29,france,Toulouse,Rennes,0,2,toulouse,rennes
-2020-02-29,france,Brest,Angers,0,1,brest,angers
 2020-02-29,france,Paris Saint-Germain,Dijon,4,0,paris saint-germain,dijon
 2020-02-29,france,Amiens,Metz,0,1,amiens,metz
+2020-02-29,france,Brest,Angers,0,1,brest,angers
+2020-02-29,france,Monaco,Reims,1,1,monaco,reims
+2020-02-29,france,Montpellier,Strasbourg,3,0,montpellier,strasbourg
+2020-02-29,france,Toulouse,Rennes,0,2,toulouse,rennes
 2020-03-01,france,Nantes,Lille,0,1,nantes,lille
 2020-03-01,france,Bordeaux,Nice,1,1,bordeaux,nice
 2020-03-01,france,Lyon,Saint-Étienne,2,0,lyon,saint-etienne
 2020-03-06,france,Marseille,Amiens,2,2,marseille,amiens
-2020-03-07,france,Reims,Brest,1,0,reims,brest
-2020-03-07,france,Nice,Monaco,2,1,nice,monaco
-2020-03-07,france,Metz,Nîmes,2,1,metz,nimes
-2020-03-07,france,Dijon,Toulouse,2,1,dijon,toulouse
 2020-03-07,france,Angers,Nantes,2,0,angers,nantes
+2020-03-07,france,Dijon,Toulouse,2,1,dijon,toulouse
+2020-03-07,france,Metz,Nîmes,2,1,metz,nimes
+2020-03-07,france,Nice,Monaco,2,1,nice,monaco
+2020-03-07,france,Reims,Brest,1,0,reims,brest
 2020-03-08,france,Saint-Étienne,Bordeaux,1,1,saint-etienne,bordeaux
 2020-03-08,france,Rennes,Montpellier,5,0,rennes,montpellier
 2020-03-08,france,Lille,Lyon,1,0,lille,lyon
 2020-08-21,france,Bordeaux,Nantes,0,0,bordeaux,nantes
 2020-08-22,france,Dijon,Angers,0,1,dijon,angers
 2020-08-22,france,Lille,Rennes,1,1,lille,rennes
-2020-08-23,france,Lorient,Strasbourg,3,1,lorient,strasbourg
 2020-08-23,france,Nîmes,Brest,4,0,nimes,brest
 2020-08-23,france,Monaco,Reims,2,2,monaco,reims
+2020-08-23,france,Lorient,Strasbourg,3,1,lorient,strasbourg
 2020-08-23,france,Nice,Lens,2,1,nice,lens
 2020-08-28,france,Lyon,Dijon,4,1,lyon,dijon
 2020-08-29,france,Rennes,Montpellier,2,1,rennes,montpellier
@@ -296,8 +296,8 @@ date,league,home,away,hg,ag,hn,an
 2020-08-30,france,Brest,Marseille,2,3,brest,marseille
 2020-09-10,france,Lens,Paris Saint-Germain,1,0,lens,paris saint-germain
 2020-09-11,france,Bordeaux,Lyon,0,0,bordeaux,lyon
-2020-09-12,france,Saint-Étienne,Strasbourg,2,0,saint-etienne,strasbourg
 2020-09-12,france,Montpellier,Nice,3,1,montpellier,nice
+2020-09-12,france,Saint-Étienne,Strasbourg,2,0,saint-etienne,strasbourg
 2020-09-13,france,Lille,Metz,1,0,lille,metz
 2020-09-13,france,Angers,Reims,1,0,angers,reims
 2020-09-13,france,Dijon,Brest,0,2,dijon,brest
@@ -309,8 +309,8 @@ date,league,home,away,hg,ag,hn,an
 2020-09-16,france,Paris Saint-Germain,Metz,1,0,paris saint-germain,metz
 2020-09-17,france,Marseille,Saint-Étienne,0,2,marseille,saint-etienne
 2020-09-18,france,Lyon,Nîmes,0,0,lyon,nimes
-2020-09-19,france,Rennes,Monaco,2,1,rennes,monaco
 2020-09-19,france,Lens,Bordeaux,2,1,lens,bordeaux
+2020-09-19,france,Rennes,Monaco,2,1,rennes,monaco
 2020-09-20,france,Nice,Paris Saint-Germain,0,3,nice,paris saint-germain
 2020-09-20,france,Brest,Lorient,3,2,brest,lorient
 2020-09-20,france,Metz,Reims,2,1,metz,reims
@@ -321,33 +321,33 @@ date,league,home,away,hg,ag,hn,an
 2020-09-25,france,Lille,Nantes,2,0,lille,nantes
 2020-09-26,france,Saint-Étienne,Rennes,0,3,saint-etienne,rennes
 2020-09-26,france,Marseille,Metz,1,1,marseille,metz
-2020-09-27,france,Monaco,Strasbourg,3,2,monaco,strasbourg
+2020-09-27,france,Angers,Brest,3,2,angers,brest
+2020-09-27,france,Reims,Paris Saint-Germain,0,2,reims,paris saint-germain
+2020-09-27,france,Dijon,Montpellier,2,2,dijon,montpellier
 2020-09-27,france,Bordeaux,Nice,0,0,bordeaux,nice
 2020-09-27,france,Nîmes,Lens,1,1,nimes,lens
+2020-09-27,france,Monaco,Strasbourg,3,2,monaco,strasbourg
 2020-09-27,france,Lorient,Lyon,1,1,lorient,lyon
-2020-09-27,france,Dijon,Montpellier,2,2,dijon,montpellier
-2020-09-27,france,Reims,Paris Saint-Germain,0,2,reims,paris saint-germain
-2020-09-27,france,Angers,Brest,3,2,angers,brest
 2020-10-02,france,Paris Saint-Germain,Angers,6,1,paris saint-germain,angers
 2020-10-03,france,Lens,Saint-Étienne,2,0,lens,saint-etienne
 2020-10-03,france,Nice,Nantes,2,1,nice,nantes
-2020-10-04,france,Lyon,Marseille,1,1,lyon,marseille
-2020-10-04,france,Rennes,Reims,2,2,rennes,reims
-2020-10-04,france,Strasbourg,Lille,0,3,strasbourg,lille
-2020-10-04,france,Brest,Monaco,1,0,brest,monaco
-2020-10-04,france,Metz,Lorient,3,1,metz,lorient
 2020-10-04,france,Montpellier,Nîmes,0,1,montpellier,nimes
 2020-10-04,france,Bordeaux,Dijon,3,0,bordeaux,dijon
+2020-10-04,france,Metz,Lorient,3,1,metz,lorient
+2020-10-04,france,Strasbourg,Lille,0,3,strasbourg,lille
+2020-10-04,france,Brest,Monaco,1,0,brest,monaco
+2020-10-04,france,Rennes,Reims,2,2,rennes,reims
+2020-10-04,france,Lyon,Marseille,1,1,lyon,marseille
 2020-10-16,france,Dijon,Rennes,1,1,dijon,rennes
 2020-10-16,france,Nîmes,Paris Saint-Germain,0,4,nimes,paris saint-germain
 2020-10-17,france,Reims,Lorient,1,3,reims,lorient
 2020-10-17,france,Marseille,Bordeaux,3,1,marseille,bordeaux
-2020-10-18,france,Saint-Étienne,Nice,1,3,saint-etienne,nice
-2020-10-18,france,Nantes,Brest,3,1,nantes,brest
-2020-10-18,france,Lille,Lens,4,0,lille,lens
+2020-10-18,france,Strasbourg,Lyon,2,3,strasbourg,lyon
 2020-10-18,france,Angers,Metz,1,1,angers,metz
 2020-10-18,france,Monaco,Montpellier,1,1,monaco,montpellier
-2020-10-18,france,Strasbourg,Lyon,2,3,strasbourg,lyon
+2020-10-18,france,Nantes,Brest,3,1,nantes,brest
+2020-10-18,france,Saint-Étienne,Nice,1,3,saint-etienne,nice
+2020-10-18,france,Lille,Lens,4,0,lille,lens
 2020-10-23,france,Rennes,Angers,1,2,rennes,angers
 2020-10-24,france,Lorient,Marseille,0,1,lorient,marseille
 2020-10-24,france,Paris Saint-Germain,Dijon,4,0,paris saint-germain,dijon
@@ -357,8 +357,8 @@ date,league,home,away,hg,ag,hn,an
 2020-10-25,france,Montpellier,Reims,0,4,montpellier,reims
 2020-10-25,france,Nice,Lille,1,1,nice,lille
 2020-10-25,france,Lyon,Monaco,4,1,lyon,monaco
-2020-10-31,france,Nantes,Paris Saint-Germain,0,3,nantes,paris saint-germain
 2020-10-31,france,Rennes,Brest,2,1,rennes,brest
+2020-10-31,france,Nantes,Paris Saint-Germain,0,3,nantes,paris saint-germain
 2020-11-01,france,Saint-Étienne,Montpellier,0,1,saint-etienne,montpellier
 2020-11-01,france,Angers,Nice,0,3,angers,nice
 2020-11-01,france,Dijon,Lorient,0,0,dijon,lorient
@@ -367,8 +367,8 @@ date,league,home,away,hg,ag,hn,an
 2020-11-01,france,Monaco,Bordeaux,4,0,monaco,bordeaux
 2020-11-01,france,Lille,Lyon,1,1,lille,lyon
 2020-11-06,france,Strasbourg,Marseille,0,1,strasbourg,marseille
-2020-11-07,france,Paris Saint-Germain,Rennes,3,0,paris saint-germain,rennes
 2020-11-07,france,Bordeaux,Montpellier,0,2,bordeaux,montpellier
+2020-11-07,france,Paris Saint-Germain,Rennes,3,0,paris saint-germain,rennes
 2020-11-08,france,Brest,Lille,3,2,brest,lille
 2020-11-08,france,Lens,Reims,4,4,lens,reims
 2020-11-08,france,Lorient,Nantes,0,2,lorient,nantes
@@ -376,39 +376,39 @@ date,league,home,away,hg,ag,hn,an
 2020-11-08,france,Nîmes,Angers,1,5,nimes,angers
 2020-11-08,france,Nice,Monaco,1,2,nice,monaco
 2020-11-08,france,Lyon,Saint-Étienne,2,1,lyon,saint-etienne
-2020-11-20,france,Monaco,Paris Saint-Germain,3,2,monaco,paris saint-germain
 2020-11-20,france,Rennes,Bordeaux,0,1,rennes,bordeaux
+2020-11-20,france,Monaco,Paris Saint-Germain,3,2,monaco,paris saint-germain
 2020-11-21,france,Brest,Saint-Étienne,4,1,brest,saint-etienne
-2020-11-22,france,Angers,Lyon,0,1,angers,lyon
-2020-11-22,france,Reims,Nîmes,0,1,reims,nimes
-2020-11-22,france,Lille,Lorient,4,0,lille,lorient
+2020-11-22,france,Nantes,Metz,1,1,nantes,metz
 2020-11-22,france,Dijon,Lens,0,1,dijon,lens
 2020-11-22,france,Montpellier,Strasbourg,4,3,montpellier,strasbourg
-2020-11-22,france,Nantes,Metz,1,1,nantes,metz
+2020-11-22,france,Reims,Nîmes,0,1,reims,nimes
+2020-11-22,france,Angers,Lyon,0,1,angers,lyon
+2020-11-22,france,Lille,Lorient,4,0,lille,lorient
 2020-11-25,france,Lens,Nantes,1,1,lens,nantes
 2020-11-27,france,Strasbourg,Rennes,1,1,strasbourg,rennes
 2020-11-28,france,Marseille,Nantes,3,1,marseille,nantes
 2020-11-28,france,Paris Saint-Germain,Bordeaux,2,2,paris saint-germain,bordeaux
-2020-11-29,france,Nice,Dijon,1,3,nice,dijon
-2020-11-29,france,Monaco,Nîmes,3,0,monaco,nimes
-2020-11-29,france,Metz,Brest,0,2,metz,brest
-2020-11-29,france,Saint-Étienne,Lille,1,1,saint-etienne,lille
-2020-11-29,france,Lens,Angers,1,3,lens,angers
 2020-11-29,france,Lyon,Reims,3,0,lyon,reims
+2020-11-29,france,Lens,Angers,1,3,lens,angers
+2020-11-29,france,Saint-Étienne,Lille,1,1,saint-etienne,lille
 2020-11-29,france,Lorient,Montpellier,0,1,lorient,montpellier
+2020-11-29,france,Monaco,Nîmes,3,0,monaco,nimes
+2020-11-29,france,Nice,Dijon,1,3,nice,dijon
+2020-11-29,france,Metz,Brest,0,2,metz,brest
 2020-12-04,france,Nîmes,Marseille,0,2,nimes,marseille
 2020-12-05,france,Rennes,Lens,0,2,rennes,lens
 2020-12-05,france,Montpellier,Paris Saint-Germain,1,3,montpellier,paris saint-germain
+2020-12-06,france,Metz,Lyon,1,3,metz,lyon
 2020-12-06,france,Lille,Monaco,2,1,lille,monaco
 2020-12-06,france,Angers,Lorient,2,0,angers,lorient
 2020-12-06,france,Bordeaux,Brest,1,0,bordeaux,brest
 2020-12-06,france,Dijon,Saint-Étienne,0,0,dijon,saint-etienne
 2020-12-06,france,Nantes,Strasbourg,0,4,nantes,strasbourg
 2020-12-06,france,Reims,Nice,0,0,reims,nice
-2020-12-06,france,Metz,Lyon,1,3,metz,lyon
 2020-12-11,france,Saint-Étienne,Angers,0,0,saint-etienne,angers
-2020-12-12,france,Lens,Montpellier,2,3,lens,montpellier
 2020-12-12,france,Marseille,Monaco,2,1,marseille,monaco
+2020-12-12,france,Lens,Montpellier,2,3,lens,montpellier
 2020-12-13,france,Nice,Rennes,0,1,nice,rennes
 2020-12-13,france,Brest,Reims,2,1,brest,reims
 2020-12-13,france,Lorient,Nîmes,3,0,lorient,nimes
@@ -416,69 +416,69 @@ date,league,home,away,hg,ag,hn,an
 2020-12-13,france,Strasbourg,Metz,2,2,strasbourg,metz
 2020-12-13,france,Lille,Bordeaux,2,1,lille,bordeaux
 2020-12-13,france,Paris Saint-Germain,Lyon,0,1,paris saint-germain,lyon
-2020-12-16,france,Paris Saint-Germain,Lorient,2,0,paris saint-germain,lorient
-2020-12-16,france,Monaco,Lens,0,3,monaco,lens
-2020-12-16,france,Bordeaux,Saint-Étienne,1,2,bordeaux,saint-etienne
 2020-12-16,france,Angers,Strasbourg,0,2,angers,strasbourg
-2020-12-16,france,Lyon,Brest,2,2,lyon,brest
-2020-12-16,france,Rennes,Marseille,2,1,rennes,marseille
-2020-12-16,france,Reims,Nantes,3,2,reims,nantes
-2020-12-16,france,Nîmes,Nice,0,2,nimes,nice
-2020-12-16,france,Montpellier,Metz,0,2,montpellier,metz
 2020-12-16,france,Dijon,Lille,0,2,dijon,lille
-2020-12-19,france,Marseille,Reims,1,1,marseille,reims
+2020-12-16,france,Montpellier,Metz,0,2,montpellier,metz
+2020-12-16,france,Nîmes,Nice,0,2,nimes,nice
+2020-12-16,france,Reims,Nantes,3,2,reims,nantes
+2020-12-16,france,Bordeaux,Saint-Étienne,1,2,bordeaux,saint-etienne
+2020-12-16,france,Lyon,Brest,2,2,lyon,brest
+2020-12-16,france,Monaco,Lens,0,3,monaco,lens
+2020-12-16,france,Paris Saint-Germain,Lorient,2,0,paris saint-germain,lorient
+2020-12-16,france,Rennes,Marseille,2,1,rennes,marseille
 2020-12-19,france,Metz,Lens,2,0,metz,lens
+2020-12-19,france,Marseille,Reims,1,1,marseille,reims
 2020-12-19,france,Nice,Lyon,1,4,nice,lyon
-2020-12-20,france,Lorient,Rennes,0,3,lorient,rennes
-2020-12-20,france,Saint-Étienne,Nîmes,2,2,saint-etienne,nimes
-2020-12-20,france,Dijon,Monaco,0,1,dijon,monaco
-2020-12-20,france,Strasbourg,Bordeaux,0,2,strasbourg,bordeaux
-2020-12-20,france,Lille,Paris Saint-Germain,0,0,lille,paris saint-germain
 2020-12-20,france,Brest,Montpellier,2,2,brest,montpellier
 2020-12-20,france,Nantes,Angers,1,1,nantes,angers
+2020-12-20,france,Lille,Paris Saint-Germain,0,0,lille,paris saint-germain
+2020-12-20,france,Dijon,Monaco,0,1,dijon,monaco
+2020-12-20,france,Saint-Étienne,Nîmes,2,2,saint-etienne,nimes
+2020-12-20,france,Lorient,Rennes,0,3,lorient,rennes
+2020-12-20,france,Strasbourg,Bordeaux,0,2,strasbourg,bordeaux
+2020-12-23,france,Rennes,Metz,1,0,rennes,metz
 2020-12-23,france,Angers,Marseille,2,1,angers,marseille
 2020-12-23,france,Bordeaux,Reims,1,3,bordeaux,reims
 2020-12-23,france,Lens,Brest,2,1,lens,brest
 2020-12-23,france,Nice,Lorient,2,2,nice,lorient
 2020-12-23,france,Nîmes,Dijon,1,3,nimes,dijon
-2020-12-23,france,Rennes,Metz,1,0,rennes,metz
 2020-12-23,france,Lyon,Nantes,3,0,lyon,nantes
 2020-12-23,france,Monaco,Saint-Étienne,2,2,monaco,saint-etienne
 2020-12-23,france,Montpellier,Lille,2,3,montpellier,lille
 2020-12-23,france,Paris Saint-Germain,Strasbourg,4,0,paris saint-germain,strasbourg
-2021-01-06,france,Marseille,Montpellier,3,1,marseille,montpellier
-2021-01-06,france,Saint-Étienne,Paris Saint-Germain,1,1,saint-etienne,paris saint-germain
-2021-01-06,france,Lyon,Lens,3,2,lyon,lens
-2021-01-06,france,Lille,Angers,1,2,lille,angers
-2021-01-06,france,Reims,Dijon,0,0,reims,dijon
-2021-01-06,france,Nantes,Rennes,0,0,nantes,rennes
-2021-01-06,france,Metz,Bordeaux,0,0,metz,bordeaux
 2021-01-06,france,Lorient,Monaco,2,5,lorient,monaco
-2021-01-06,france,Brest,Nice,2,0,brest,nice
 2021-01-06,france,Strasbourg,Nîmes,5,0,strasbourg,nimes
-2021-01-09,france,Rennes,Lyon,2,2,rennes,lyon
-2021-01-09,france,Reims,Saint-Étienne,3,1,reims,saint-etienne
-2021-01-09,france,Nîmes,Lille,0,1,nimes,lille
-2021-01-09,france,Montpellier,Nantes,1,1,montpellier,nantes
-2021-01-09,france,Paris Saint-Germain,Brest,3,0,paris saint-germain,brest
-2021-01-09,france,Metz,Nice,1,1,metz,nice
-2021-01-09,france,Lens,Strasbourg,0,1,lens,strasbourg
-2021-01-09,france,Dijon,Marseille,0,0,dijon,marseille
-2021-01-09,france,Bordeaux,Lorient,2,1,bordeaux,lorient
+2021-01-06,france,Metz,Bordeaux,0,0,metz,bordeaux
+2021-01-06,france,Nantes,Rennes,0,0,nantes,rennes
+2021-01-06,france,Brest,Nice,2,0,brest,nice
+2021-01-06,france,Lille,Angers,1,2,lille,angers
+2021-01-06,france,Lyon,Lens,3,2,lyon,lens
+2021-01-06,france,Saint-Étienne,Paris Saint-Germain,1,1,saint-etienne,paris saint-germain
+2021-01-06,france,Marseille,Montpellier,3,1,marseille,montpellier
+2021-01-06,france,Reims,Dijon,0,0,reims,dijon
 2021-01-09,france,Monaco,Angers,3,0,monaco,angers
+2021-01-09,france,Bordeaux,Lorient,2,1,bordeaux,lorient
+2021-01-09,france,Lens,Strasbourg,0,1,lens,strasbourg
+2021-01-09,france,Metz,Nice,1,1,metz,nice
+2021-01-09,france,Dijon,Marseille,0,0,dijon,marseille
+2021-01-09,france,Montpellier,Nantes,1,1,montpellier,nantes
+2021-01-09,france,Nîmes,Lille,0,1,nimes,lille
+2021-01-09,france,Reims,Saint-Étienne,3,1,reims,saint-etienne
+2021-01-09,france,Rennes,Lyon,2,2,rennes,lyon
+2021-01-09,france,Paris Saint-Germain,Brest,3,0,paris saint-germain,brest
 2021-01-15,france,Montpellier,Monaco,2,3,montpellier,monaco
 2021-01-16,france,Marseille,Nîmes,1,2,marseille,nimes
 2021-01-16,france,Angers,Paris Saint-Germain,0,1,angers,paris saint-germain
+2021-01-17,france,Lille,Reims,2,1,lille,reims
 2021-01-17,france,Lyon,Metz,0,1,lyon,metz
 2021-01-17,france,Brest,Rennes,1,2,brest,rennes
 2021-01-17,france,Nantes,Lens,1,1,nantes,lens
 2021-01-17,france,Nice,Bordeaux,0,3,nice,bordeaux
 2021-01-17,france,Strasbourg,Saint-Étienne,1,0,strasbourg,saint-etienne
-2021-01-17,france,Lille,Reims,2,1,lille,reims
 2021-01-20,france,Marseille,Lens,0,1,marseille,lens
 2021-01-22,france,Paris Saint-Germain,Montpellier,4,0,paris saint-germain,montpellier
-2021-01-23,france,Monaco,Marseille,3,1,monaco,marseille
 2021-01-23,france,Lens,Nice,0,1,lens,nice
+2021-01-23,france,Monaco,Marseille,3,1,monaco,marseille
 2021-01-24,france,Bordeaux,Angers,2,1,bordeaux,angers
 2021-01-24,france,Dijon,Strasbourg,1,1,dijon,strasbourg
 2021-01-24,france,Metz,Nantes,2,0,metz,nantes
@@ -488,43 +488,43 @@ date,league,home,away,hg,ag,hn,an
 2021-01-27,france,Lorient,Dijon,3,2,lorient,dijon
 2021-01-29,france,Lyon,Bordeaux,2,1,lyon,bordeaux
 2021-01-30,france,Montpellier,Lens,1,2,montpellier,lens
-2021-01-31,france,Nantes,Monaco,1,2,nantes,monaco
-2021-01-31,france,Lille,Dijon,1,0,lille,dijon
-2021-01-31,france,Strasbourg,Reims,0,1,strasbourg,reims
-2021-01-31,france,Nice,Saint-Étienne,0,1,nice,saint-etienne
-2021-01-31,france,Brest,Metz,2,4,brest,metz
-2021-01-31,france,Angers,Nîmes,3,1,angers,nimes
 2021-01-31,france,Lorient,Paris Saint-Germain,3,2,lorient,paris saint-germain
-2021-02-03,france,Paris Saint-Germain,Nîmes,3,0,paris saint-germain,nimes
-2021-02-03,france,Monaco,Nice,2,1,monaco,nice
-2021-02-03,france,Lens,Marseille,2,2,lens,marseille
-2021-02-03,france,Dijon,Lyon,0,1,dijon,lyon
-2021-02-03,france,Saint-Étienne,Nantes,1,1,saint-etienne,nantes
-2021-02-03,france,Rennes,Lorient,1,1,rennes,lorient
+2021-01-31,france,Angers,Nîmes,3,1,angers,nimes
+2021-01-31,france,Brest,Metz,2,4,brest,metz
+2021-01-31,france,Nantes,Monaco,1,2,nantes,monaco
+2021-01-31,france,Strasbourg,Reims,0,1,strasbourg,reims
+2021-01-31,france,Lille,Dijon,1,0,lille,dijon
+2021-01-31,france,Nice,Saint-Étienne,0,1,nice,saint-etienne
 2021-02-03,france,Bordeaux,Lille,0,3,bordeaux,lille
-2021-02-03,france,Strasbourg,Brest,2,2,strasbourg,brest
-2021-02-03,france,Reims,Angers,0,0,reims,angers
 2021-02-03,france,Metz,Montpellier,1,1,metz,montpellier
+2021-02-03,france,Reims,Angers,0,0,reims,angers
+2021-02-03,france,Rennes,Lorient,1,1,rennes,lorient
+2021-02-03,france,Strasbourg,Brest,2,2,strasbourg,brest
+2021-02-03,france,Dijon,Lyon,0,1,dijon,lyon
+2021-02-03,france,Lens,Marseille,2,2,lens,marseille
+2021-02-03,france,Monaco,Nice,2,1,monaco,nice
+2021-02-03,france,Paris Saint-Germain,Nîmes,3,0,paris saint-germain,nimes
+2021-02-03,france,Saint-Étienne,Nantes,1,1,saint-etienne,nantes
 2021-02-06,france,Lorient,Reims,1,0,lorient,reims
 2021-02-06,france,Lyon,Strasbourg,3,0,lyon,strasbourg
 2021-02-06,france,Lens,Rennes,0,0,lens,rennes
-2021-02-07,france,Brest,Bordeaux,2,1,brest,bordeaux
-2021-02-07,france,Montpellier,Dijon,4,2,montpellier,dijon
-2021-02-07,france,Nice,Angers,3,0,nice,angers
+2021-02-07,france,Marseille,Paris Saint-Germain,0,2,marseille,paris saint-germain
+2021-02-07,france,Nantes,Lille,0,2,nantes,lille
 2021-02-07,france,Nîmes,Monaco,3,4,nimes,monaco
 2021-02-07,france,Saint-Étienne,Metz,1,0,saint-etienne,metz
-2021-02-07,france,Nantes,Lille,0,2,nantes,lille
-2021-02-07,france,Marseille,Paris Saint-Germain,0,2,marseille,paris saint-germain
+2021-02-07,france,Montpellier,Dijon,4,2,montpellier,dijon
+2021-02-07,france,Brest,Bordeaux,2,1,brest,bordeaux
+2021-02-07,france,Nice,Angers,3,0,nice,angers
 2021-02-13,france,Paris Saint-Germain,Nice,2,1,paris saint-germain,nice
 2021-02-13,france,Reims,Lens,1,1,reims,lens
 2021-02-13,france,Lyon,Montpellier,1,2,lyon,montpellier
+2021-02-14,france,Bordeaux,Marseille,0,0,bordeaux,marseille
 2021-02-14,france,Monaco,Lorient,2,2,monaco,lorient
 2021-02-14,france,Angers,Nantes,1,3,angers,nantes
 2021-02-14,france,Dijon,Nîmes,0,2,dijon,nimes
 2021-02-14,france,Metz,Strasbourg,1,2,metz,strasbourg
 2021-02-14,france,Rennes,Saint-Étienne,0,2,rennes,saint-etienne
 2021-02-14,france,Lille,Brest,0,0,lille,brest
-2021-02-14,france,Bordeaux,Marseille,0,0,bordeaux,marseille
 2021-02-17,france,Marseille,Nice,3,2,marseille,nice
 2021-02-19,france,Brest,Lyon,2,3,brest,lyon
 2021-02-20,france,Saint-Étienne,Reims,1,1,saint-etienne,reims
@@ -538,8 +538,8 @@ date,league,home,away,hg,ag,hn,an
 2021-02-21,france,Paris Saint-Germain,Monaco,0,2,paris saint-germain,monaco
 2021-02-24,france,Nîmes,Lorient,1,0,nimes,lorient
 2021-02-26,france,Rennes,Nice,1,2,rennes,nice
-2021-02-27,france,Dijon,Paris Saint-Germain,0,4,dijon,paris saint-germain
 2021-02-27,france,Bordeaux,Metz,1,2,bordeaux,metz
+2021-02-27,france,Dijon,Paris Saint-Germain,0,4,dijon,paris saint-germain
 2021-02-28,france,Monaco,Brest,2,0,monaco,brest
 2021-02-28,france,Angers,Lens,2,2,angers,lens
 2021-02-28,france,Lorient,Saint-Étienne,2,1,lorient,saint-etienne
@@ -547,47 +547,47 @@ date,league,home,away,hg,ag,hn,an
 2021-02-28,france,Reims,Montpellier,0,0,reims,montpellier
 2021-02-28,france,Lille,Strasbourg,1,1,lille,strasbourg
 2021-02-28,france,Marseille,Lyon,1,1,marseille,lyon
-2021-03-03,france,Nantes,Reims,1,2,nantes,reims
-2021-03-03,france,Strasbourg,Monaco,1,0,strasbourg,monaco
-2021-03-03,france,Lille,Marseille,2,0,lille,marseille
-2021-03-03,france,Montpellier,Lorient,1,1,montpellier,lorient
-2021-03-03,france,Bordeaux,Paris Saint-Germain,0,1,bordeaux,paris saint-germain
-2021-03-03,france,Nice,Nîmes,2,1,nice,nimes
 2021-03-03,france,Brest,Dijon,3,1,brest,dijon
-2021-03-03,france,Lyon,Rennes,1,0,lyon,rennes
-2021-03-03,france,Metz,Angers,0,1,metz,angers
 2021-03-03,france,Saint-Étienne,Lens,2,3,saint-etienne,lens
+2021-03-03,france,Metz,Angers,0,1,metz,angers
+2021-03-03,france,Lyon,Rennes,1,0,lyon,rennes
+2021-03-03,france,Nice,Nîmes,2,1,nice,nimes
+2021-03-03,france,Montpellier,Lorient,1,1,montpellier,lorient
+2021-03-03,france,Lille,Marseille,2,0,lille,marseille
+2021-03-03,france,Strasbourg,Monaco,1,0,strasbourg,monaco
+2021-03-03,france,Nantes,Reims,1,2,nantes,reims
+2021-03-03,france,Bordeaux,Paris Saint-Germain,0,1,bordeaux,paris saint-germain
 2021-03-10,france,Marseille,Rennes,1,0,marseille,rennes
 2021-03-12,france,Reims,Lyon,1,1,reims,lyon
 2021-03-13,france,Angers,Saint-Étienne,0,1,angers,saint-etienne
 2021-03-13,france,Marseille,Brest,3,1,marseille,brest
+2021-03-14,france,Lens,Metz,2,2,lens,metz
+2021-03-14,france,Paris Saint-Germain,Nantes,1,2,paris saint-germain,nantes
+2021-03-14,france,Monaco,Lille,0,0,monaco,lille
+2021-03-14,france,Rennes,Strasbourg,1,0,rennes,strasbourg
 2021-03-14,france,Nîmes,Montpellier,1,1,nimes,montpellier
 2021-03-14,france,Dijon,Bordeaux,1,3,dijon,bordeaux
-2021-03-14,france,Lens,Metz,2,2,lens,metz
 2021-03-14,france,Lorient,Nice,1,1,lorient,nice
-2021-03-14,france,Rennes,Strasbourg,1,0,rennes,strasbourg
-2021-03-14,france,Monaco,Lille,0,0,monaco,lille
-2021-03-14,france,Paris Saint-Germain,Nantes,1,2,paris saint-germain,nantes
 2021-03-19,france,Saint-Étienne,Monaco,0,4,saint-etienne,monaco
 2021-03-20,france,Metz,Rennes,1,3,metz,rennes
 2021-03-20,france,Nice,Marseille,3,0,nice,marseille
-2021-03-21,france,Lille,Nîmes,1,2,lille,nimes
-2021-03-21,france,Nantes,Lorient,1,1,nantes,lorient
-2021-03-21,france,Lyon,Paris Saint-Germain,2,4,lyon,paris saint-germain
-2021-03-21,france,Montpellier,Bordeaux,3,1,montpellier,bordeaux
 2021-03-21,france,Strasbourg,Lens,1,2,strasbourg,lens
 2021-03-21,france,Brest,Angers,0,0,brest,angers
 2021-03-21,france,Dijon,Reims,0,1,dijon,reims
+2021-03-21,france,Montpellier,Bordeaux,3,1,montpellier,bordeaux
+2021-03-21,france,Nantes,Lorient,1,1,nantes,lorient
+2021-03-21,france,Lille,Nîmes,1,2,lille,nimes
+2021-03-21,france,Lyon,Paris Saint-Germain,2,4,lyon,paris saint-germain
 2021-04-03,france,Monaco,Metz,4,0,monaco,metz
 2021-04-03,france,Paris Saint-Germain,Lille,0,1,paris saint-germain,lille
 2021-04-03,france,Lens,Lyon,1,1,lens,lyon
-2021-04-04,france,Nîmes,Saint-Étienne,0,2,nimes,saint-etienne
-2021-04-04,france,Reims,Rennes,2,2,reims,rennes
-2021-04-04,france,Nantes,Nice,1,2,nantes,nice
-2021-04-04,france,Marseille,Dijon,2,0,marseille,dijon
-2021-04-04,france,Bordeaux,Strasbourg,2,3,bordeaux,strasbourg
 2021-04-04,france,Angers,Montpellier,1,1,angers,montpellier
+2021-04-04,france,Bordeaux,Strasbourg,2,3,bordeaux,strasbourg
+2021-04-04,france,Marseille,Dijon,2,0,marseille,dijon
 2021-04-04,france,Lorient,Brest,1,0,lorient,brest
+2021-04-04,france,Reims,Rennes,2,2,reims,rennes
+2021-04-04,france,Nîmes,Saint-Étienne,0,2,nimes,saint-etienne
+2021-04-04,france,Nantes,Nice,1,2,nantes,nice
 2021-04-09,france,Metz,Lille,0,2,metz,lille
 2021-04-10,france,Strasbourg,Paris Saint-Germain,1,4,strasbourg,paris saint-germain
 2021-04-10,france,Montpellier,Marseille,3,3,montpellier,marseille
@@ -599,8 +599,8 @@ date,league,home,away,hg,ag,hn,an
 2021-04-11,france,Monaco,Dijon,3,0,monaco,dijon
 2021-04-11,france,Lyon,Angers,3,0,lyon,angers
 2021-04-16,france,Lille,Montpellier,1,1,lille,montpellier
-2021-04-17,france,Marseille,Lorient,3,2,marseille,lorient
 2021-04-17,france,Angers,Rennes,0,3,angers,rennes
+2021-04-17,france,Marseille,Lorient,3,2,marseille,lorient
 2021-04-18,france,Paris Saint-Germain,Saint-Étienne,3,2,paris saint-germain,saint-etienne
 2021-04-18,france,Brest,Lens,1,1,brest,lens
 2021-04-18,france,Dijon,Nice,2,0,dijon,nice
@@ -611,73 +611,73 @@ date,league,home,away,hg,ag,hn,an
 2021-04-23,france,Reims,Marseille,1,3,reims,marseille
 2021-04-24,france,Saint-Étienne,Brest,1,2,saint-etienne,brest
 2021-04-24,france,Metz,Paris Saint-Germain,1,3,metz,paris saint-germain
-2021-04-25,france,Rennes,Dijon,5,1,rennes,dijon
+2021-04-25,france,Lens,Nîmes,2,1,lens,nimes
+2021-04-25,france,Lyon,Lille,2,3,lyon,lille
+2021-04-25,france,Lorient,Bordeaux,4,1,lorient,bordeaux
 2021-04-25,france,Nice,Montpellier,3,1,nice,montpellier
 2021-04-25,france,Strasbourg,Nantes,1,2,strasbourg,nantes
+2021-04-25,france,Rennes,Dijon,5,1,rennes,dijon
 2021-04-25,france,Angers,Monaco,0,1,angers,monaco
-2021-04-25,france,Lorient,Bordeaux,4,1,lorient,bordeaux
-2021-04-25,france,Lyon,Lille,2,3,lyon,lille
-2021-04-25,france,Lens,Nîmes,2,1,lens,nimes
 2021-04-30,france,Marseille,Strasbourg,1,1,marseille,strasbourg
 2021-05-01,france,Paris Saint-Germain,Lens,2,1,paris saint-germain,lens
 2021-05-01,france,Lille,Nice,2,0,lille,nice
-2021-05-02,france,Monaco,Lyon,2,3,monaco,lyon
-2021-05-02,france,Montpellier,Saint-Étienne,1,2,montpellier,saint-etienne
-2021-05-02,france,Nîmes,Reims,2,2,nimes,reims
-2021-05-02,france,Lorient,Angers,2,0,lorient,angers
-2021-05-02,france,Dijon,Metz,1,5,dijon,metz
 2021-05-02,france,Bordeaux,Rennes,1,0,bordeaux,rennes
 2021-05-02,france,Brest,Nantes,1,4,brest,nantes
+2021-05-02,france,Dijon,Metz,1,5,dijon,metz
+2021-05-02,france,Lorient,Angers,2,0,lorient,angers
+2021-05-02,france,Nîmes,Reims,2,2,nimes,reims
+2021-05-02,france,Montpellier,Saint-Étienne,1,2,montpellier,saint-etienne
+2021-05-02,france,Monaco,Lyon,2,3,monaco,lyon
 2021-05-07,france,Lens,Lille,0,3,lens,lille
 2021-05-08,france,Nantes,Bordeaux,3,0,nantes,bordeaux
 2021-05-08,france,Lyon,Lorient,4,1,lyon,lorient
-2021-05-09,france,Saint-Étienne,Marseille,1,0,saint-etienne,marseille
-2021-05-09,france,Angers,Dijon,3,0,angers,dijon
-2021-05-09,france,Metz,Nîmes,0,3,metz,nimes
-2021-05-09,france,Nice,Brest,3,2,nice,brest
-2021-05-09,france,Strasbourg,Montpellier,2,3,strasbourg,montpellier
-2021-05-09,france,Reims,Monaco,0,1,reims,monaco
 2021-05-09,france,Rennes,Paris Saint-Germain,1,1,rennes,paris saint-germain
-2021-05-16,france,Paris Saint-Germain,Reims,4,0,paris saint-germain,reims
-2021-05-16,france,Nice,Strasbourg,0,2,nice,strasbourg
-2021-05-16,france,Montpellier,Brest,0,0,montpellier,brest
-2021-05-16,france,Monaco,Rennes,2,1,monaco,rennes
-2021-05-16,france,Nîmes,Lyon,2,5,nimes,lyon
-2021-05-16,france,Dijon,Nantes,0,4,dijon,nantes
+2021-05-09,france,Reims,Monaco,0,1,reims,monaco
+2021-05-09,france,Strasbourg,Montpellier,2,3,strasbourg,montpellier
+2021-05-09,france,Metz,Nîmes,0,3,metz,nimes
+2021-05-09,france,Angers,Dijon,3,0,angers,dijon
+2021-05-09,france,Saint-Étienne,Marseille,1,0,saint-etienne,marseille
+2021-05-09,france,Nice,Brest,3,2,nice,brest
 2021-05-16,france,Marseille,Angers,3,2,marseille,angers
-2021-05-16,france,Bordeaux,Lens,3,0,bordeaux,lens
-2021-05-16,france,Lorient,Metz,2,1,lorient,metz
 2021-05-16,france,Lille,Saint-Étienne,0,0,lille,saint-etienne
-2021-05-23,france,Reims,Bordeaux,1,2,reims,bordeaux
-2021-05-23,france,Nantes,Montpellier,1,2,nantes,montpellier
-2021-05-23,france,Saint-Étienne,Dijon,0,1,saint-etienne,dijon
-2021-05-23,france,Rennes,Nîmes,2,0,rennes,nimes
-2021-05-23,france,Strasbourg,Lorient,1,1,strasbourg,lorient
-2021-05-23,france,Metz,Marseille,1,1,metz,marseille
+2021-05-16,france,Lorient,Metz,2,1,lorient,metz
+2021-05-16,france,Bordeaux,Lens,3,0,bordeaux,lens
+2021-05-16,france,Dijon,Nantes,0,4,dijon,nantes
+2021-05-16,france,Paris Saint-Germain,Reims,4,0,paris saint-germain,reims
+2021-05-16,france,Monaco,Rennes,2,1,monaco,rennes
+2021-05-16,france,Montpellier,Brest,0,0,montpellier,brest
+2021-05-16,france,Nice,Strasbourg,0,2,nice,strasbourg
+2021-05-16,france,Nîmes,Lyon,2,5,nimes,lyon
 2021-05-23,france,Lyon,Nice,2,3,lyon,nice
-2021-05-23,france,Lens,Monaco,0,0,lens,monaco
-2021-05-23,france,Angers,Lille,1,2,angers,lille
 2021-05-23,france,Brest,Paris Saint-Germain,0,2,brest,paris saint-germain
+2021-05-23,france,Angers,Lille,1,2,angers,lille
+2021-05-23,france,Lens,Monaco,0,0,lens,monaco
+2021-05-23,france,Metz,Marseille,1,1,metz,marseille
+2021-05-23,france,Nantes,Montpellier,1,2,nantes,montpellier
+2021-05-23,france,Rennes,Nîmes,2,0,rennes,nimes
+2021-05-23,france,Saint-Étienne,Dijon,0,1,saint-etienne,dijon
+2021-05-23,france,Reims,Bordeaux,1,2,reims,bordeaux
+2021-05-23,france,Strasbourg,Lorient,1,1,strasbourg,lorient
 2021-08-06,france,Monaco,Nantes,1,1,monaco,nantes
 2021-08-07,france,Lyon,Brest,1,1,lyon,brest
 2021-08-07,france,Troyes,Paris Saint-Germain,1,2,troyes,paris saint-germain
-2021-08-08,france,Rennes,Lens,1,1,rennes,lens
-2021-08-08,france,Bordeaux,Clermont Foot,0,2,bordeaux,clermont foot
-2021-08-08,france,Nice,Reims,0,0,nice,reims
-2021-08-08,france,Saint-Étienne,Lorient,1,1,saint-etienne,lorient
-2021-08-08,france,Strasbourg,Angers,0,2,strasbourg,angers
-2021-08-08,france,Metz,Lille,3,3,metz,lille
 2021-08-08,france,Montpellier,Marseille,2,3,montpellier,marseille
+2021-08-08,france,Metz,Lille,3,3,metz,lille
+2021-08-08,france,Strasbourg,Angers,0,2,strasbourg,angers
+2021-08-08,france,Nice,Reims,0,0,nice,reims
+2021-08-08,france,Bordeaux,Clermont Foot,0,2,bordeaux,clermont foot
+2021-08-08,france,Rennes,Lens,1,1,rennes,lens
+2021-08-08,france,Saint-Étienne,Lorient,1,1,saint-etienne,lorient
 2021-08-13,france,Lorient,Monaco,1,0,lorient,monaco
 2021-08-14,france,Lille,Nice,0,4,lille,nice
 2021-08-14,france,Paris Saint-Germain,Strasbourg,4,2,paris saint-germain,strasbourg
-2021-08-15,france,Lens,Saint-Étienne,2,2,lens,saint-etienne
-2021-08-15,france,Marseille,Bordeaux,2,2,marseille,bordeaux
-2021-08-15,france,Reims,Montpellier,3,3,reims,montpellier
-2021-08-15,france,Angers,Lyon,3,0,angers,lyon
-2021-08-15,france,Clermont Foot,Troyes,2,0,clermont foot,troyes
 2021-08-15,france,Nantes,Metz,2,0,nantes,metz
 2021-08-15,france,Brest,Rennes,1,1,brest,rennes
+2021-08-15,france,Clermont Foot,Troyes,2,0,clermont foot,troyes
+2021-08-15,france,Lens,Saint-Étienne,2,2,lens,saint-etienne
+2021-08-15,france,Reims,Montpellier,3,3,reims,montpellier
+2021-08-15,france,Angers,Lyon,3,0,angers,lyon
+2021-08-15,france,Marseille,Bordeaux,2,2,marseille,bordeaux
 2021-08-20,france,Brest,Paris Saint-Germain,2,4,brest,paris saint-germain
 2021-08-21,france,Monaco,Lens,0,2,monaco,lens
 2021-08-21,france,Saint-Étienne,Lille,1,1,saint-etienne,lille
@@ -698,8 +698,8 @@ date,league,home,away,hg,ag,hn,an
 2021-08-29,france,Lille,Montpellier,2,1,lille,montpellier
 2021-08-29,france,Reims,Paris Saint-Germain,0,2,reims,paris saint-germain
 2021-09-10,france,Lorient,Lille,2,1,lorient,lille
-2021-09-11,france,Monaco,Marseille,0,2,monaco,marseille
 2021-09-11,france,Paris Saint-Germain,Clermont Foot,4,0,paris saint-germain,clermont foot
+2021-09-11,france,Monaco,Marseille,0,2,monaco,marseille
 2021-09-12,france,Montpellier,Saint-Étienne,2,0,montpellier,saint-etienne
 2021-09-12,france,Bordeaux,Lens,2,3,bordeaux,lens
 2021-09-12,france,Brest,Angers,1,1,brest,angers
@@ -710,63 +710,63 @@ date,league,home,away,hg,ag,hn,an
 2021-09-17,france,Strasbourg,Metz,3,0,strasbourg,metz
 2021-09-18,france,Lens,Lille,1,0,lens,lille
 2021-09-18,france,Saint-Étienne,Bordeaux,1,2,saint-etienne,bordeaux
-2021-09-19,france,Paris Saint-Germain,Lyon,2,1,paris saint-germain,lyon
-2021-09-19,france,Marseille,Rennes,2,0,marseille,rennes
-2021-09-19,france,Troyes,Montpellier,1,1,troyes,montpellier
-2021-09-19,france,Nice,Monaco,2,2,nice,monaco
-2021-09-19,france,Clermont Foot,Brest,1,1,clermont foot,brest
-2021-09-19,france,Angers,Nantes,1,4,angers,nantes
 2021-09-19,france,Reims,Lorient,0,0,reims,lorient
-2021-09-22,france,Lorient,Nice,1,0,lorient,nice
-2021-09-22,france,Lens,Strasbourg,0,1,lens,strasbourg
-2021-09-22,france,Metz,Paris Saint-Germain,1,2,metz,paris saint-germain
-2021-09-22,france,Angers,Marseille,0,0,angers,marseille
-2021-09-22,france,Lyon,Troyes,3,1,lyon,troyes
+2021-09-19,france,Angers,Nantes,1,4,angers,nantes
+2021-09-19,france,Clermont Foot,Brest,1,1,clermont foot,brest
+2021-09-19,france,Paris Saint-Germain,Lyon,2,1,paris saint-germain,lyon
+2021-09-19,france,Troyes,Montpellier,1,1,troyes,montpellier
+2021-09-19,france,Marseille,Rennes,2,0,marseille,rennes
+2021-09-19,france,Nice,Monaco,2,2,nice,monaco
 2021-09-22,france,Monaco,Saint-Étienne,3,1,monaco,saint-etienne
-2021-09-22,france,Rennes,Clermont Foot,6,0,rennes,clermont foot
-2021-09-22,france,Nantes,Brest,3,1,nantes,brest
 2021-09-22,france,Montpellier,Bordeaux,3,3,montpellier,bordeaux
+2021-09-22,france,Nantes,Brest,3,1,nantes,brest
+2021-09-22,france,Rennes,Clermont Foot,6,0,rennes,clermont foot
 2021-09-22,france,Lille,Reims,2,1,lille,reims
+2021-09-22,france,Lyon,Troyes,3,1,lyon,troyes
+2021-09-22,france,Metz,Paris Saint-Germain,1,2,metz,paris saint-germain
+2021-09-22,france,Lens,Strasbourg,0,1,lens,strasbourg
+2021-09-22,france,Lorient,Nice,1,0,lorient,nice
+2021-09-22,france,Angers,Marseille,0,0,angers,marseille
 2021-09-25,france,Saint-Étienne,Nice,0,3,saint-etienne,nice
 2021-09-25,france,Strasbourg,Lille,1,2,strasbourg,lille
 2021-09-25,france,Lyon,Lorient,1,1,lyon,lorient
 2021-09-25,france,Paris Saint-Germain,Montpellier,2,0,paris saint-germain,montpellier
-2021-09-26,france,Marseille,Lens,2,3,marseille,lens
-2021-09-26,france,Clermont Foot,Monaco,1,3,clermont foot,monaco
-2021-09-26,france,Troyes,Angers,1,1,troyes,angers
-2021-09-26,france,Brest,Metz,1,2,brest,metz
-2021-09-26,france,Bordeaux,Rennes,1,1,bordeaux,rennes
 2021-09-26,france,Reims,Nantes,3,1,reims,nantes
+2021-09-26,france,Bordeaux,Rennes,1,1,bordeaux,rennes
+2021-09-26,france,Brest,Metz,1,2,brest,metz
+2021-09-26,france,Clermont Foot,Monaco,1,3,clermont foot,monaco
+2021-09-26,france,Marseille,Lens,2,3,marseille,lens
+2021-09-26,france,Troyes,Angers,1,1,troyes,angers
 2021-10-01,france,Lens,Reims,2,0,lens,reims
 2021-10-02,france,Montpellier,Strasbourg,1,1,montpellier,strasbourg
 2021-10-02,france,Nice,Brest,2,1,nice,brest
-2021-10-03,france,Rennes,Paris Saint-Germain,2,0,rennes,paris saint-germain
-2021-10-03,france,Angers,Metz,3,2,angers,metz
-2021-10-03,france,Lorient,Clermont Foot,1,1,lorient,clermont foot
-2021-10-03,france,Monaco,Bordeaux,3,0,monaco,bordeaux
 2021-10-03,france,Nantes,Troyes,2,0,nantes,troyes
-2021-10-03,france,Lille,Marseille,2,0,lille,marseille
 2021-10-03,france,Saint-Étienne,Lyon,1,1,saint-etienne,lyon
+2021-10-03,france,Monaco,Bordeaux,3,0,monaco,bordeaux
+2021-10-03,france,Lille,Marseille,2,0,lille,marseille
+2021-10-03,france,Angers,Metz,3,2,angers,metz
+2021-10-03,france,Rennes,Paris Saint-Germain,2,0,rennes,paris saint-germain
+2021-10-03,france,Lorient,Clermont Foot,1,1,lorient,clermont foot
 2021-10-15,france,Paris Saint-Germain,Angers,2,1,paris saint-germain,angers
 2021-10-16,france,Clermont Foot,Lille,1,0,clermont foot,lille
 2021-10-16,france,Lyon,Monaco,2,0,lyon,monaco
-2021-10-17,france,Brest,Reims,1,1,brest,reims
-2021-10-17,france,Strasbourg,Saint-Étienne,5,1,strasbourg,saint-etienne
-2021-10-17,france,Montpellier,Lens,1,0,montpellier,lens
-2021-10-17,france,Troyes,Nice,1,0,troyes,nice
-2021-10-17,france,Bordeaux,Nantes,1,1,bordeaux,nantes
-2021-10-17,france,Marseille,Lorient,4,1,marseille,lorient
 2021-10-17,france,Metz,Rennes,0,3,metz,rennes
+2021-10-17,france,Bordeaux,Nantes,1,1,bordeaux,nantes
+2021-10-17,france,Troyes,Nice,1,0,troyes,nice
+2021-10-17,france,Marseille,Lorient,4,1,marseille,lorient
+2021-10-17,france,Strasbourg,Saint-Étienne,5,1,strasbourg,saint-etienne
+2021-10-17,france,Brest,Reims,1,1,brest,reims
+2021-10-17,france,Montpellier,Lens,1,0,montpellier,lens
 2021-10-22,france,Saint-Étienne,Angers,2,2,saint-etienne,angers
 2021-10-23,france,Nantes,Clermont Foot,2,1,nantes,clermont foot
 2021-10-23,france,Lille,Brest,1,1,lille,brest
+2021-10-24,france,Marseille,Paris Saint-Germain,0,0,marseille,paris saint-germain
 2021-10-24,france,Nice,Lyon,3,2,nice,lyon
 2021-10-24,france,Lens,Metz,4,1,lens,metz
 2021-10-24,france,Lorient,Bordeaux,1,1,lorient,bordeaux
 2021-10-24,france,Reims,Troyes,1,2,reims,troyes
 2021-10-24,france,Rennes,Strasbourg,1,0,rennes,strasbourg
 2021-10-24,france,Monaco,Montpellier,3,1,monaco,montpellier
-2021-10-24,france,Marseille,Paris Saint-Germain,0,0,marseille,paris saint-germain
 2021-10-27,france,Nice,Marseille,1,1,nice,marseille
 2021-10-29,france,Paris Saint-Germain,Lille,2,1,paris saint-germain,lille
 2021-10-30,france,Metz,Saint-Étienne,1,1,metz,saint-etienne
@@ -781,32 +781,33 @@ date,league,home,away,hg,ag,hn,an
 2021-11-05,france,Lens,Troyes,4,0,lens,troyes
 2021-11-06,france,Lille,Angers,1,1,lille,angers
 2021-11-06,france,Bordeaux,Paris Saint-Germain,2,3,bordeaux,paris saint-germain
-2021-11-07,france,Rennes,Lyon,4,1,rennes,lyon
-2021-11-07,france,Nice,Montpellier,0,1,nice,montpellier
-2021-11-07,france,Saint-Étienne,Clermont Foot,3,2,saint-etienne,clermont foot
-2021-11-07,france,Marseille,Metz,0,0,marseille,metz
-2021-11-07,france,Nantes,Strasbourg,2,2,nantes,strasbourg
-2021-11-07,france,Lorient,Brest,1,2,lorient,brest
 2021-11-07,france,Reims,Monaco,0,0,reims,monaco
+2021-11-07,france,Lorient,Brest,1,2,lorient,brest
+2021-11-07,france,Nantes,Strasbourg,2,2,nantes,strasbourg
+2021-11-07,france,Rennes,Lyon,4,1,rennes,lyon
+2021-11-07,france,Saint-Étienne,Clermont Foot,3,2,saint-etienne,clermont foot
+2021-11-07,france,Nice,Montpellier,0,1,nice,montpellier
+2021-11-07,france,Marseille,Metz,0,0,marseille,metz
 2021-11-19,france,Monaco,Lille,2,2,monaco,lille
 2021-11-20,france,Paris Saint-Germain,Nantes,3,1,paris saint-germain,nantes
 2021-11-20,france,Rennes,Montpellier,2,0,rennes,montpellier
-2021-11-21,france,Clermont Foot,Nice,1,2,clermont foot,nice
-2021-11-21,france,Troyes,Saint-Étienne,0,1,troyes,saint-etienne
-2021-11-21,france,Strasbourg,Reims,1,1,strasbourg,reims
-2021-11-21,france,Metz,Bordeaux,3,3,metz,bordeaux
 2021-11-21,france,Brest,Lens,4,0,brest,lens
 2021-11-21,france,Angers,Lorient,1,0,angers,lorient
+2021-11-21,france,Metz,Bordeaux,3,3,metz,bordeaux
+2021-11-21,france,Strasbourg,Reims,1,1,strasbourg,reims
+2021-11-21,france,Troyes,Saint-Étienne,0,1,troyes,saint-etienne
+2021-11-21,france,Clermont Foot,Nice,1,2,clermont foot,nice
 2021-11-26,france,Lens,Angers,2,2,lens,angers
 2021-11-27,france,Lille,Nantes,1,1,lille,nantes
 2021-11-27,france,Nice,Metz,0,1,nice,metz
-2021-11-28,france,Montpellier,Lyon,0,1,montpellier,lyon
-2021-11-28,france,Reims,Clermont Foot,1,0,reims,clermont foot
-2021-11-28,france,Monaco,Strasbourg,1,1,monaco,strasbourg
-2021-11-28,france,Marseille,Troyes,1,0,marseille,troyes
-2021-11-28,france,Bordeaux,Brest,1,2,bordeaux,brest
 2021-11-28,france,Saint-Étienne,Paris Saint-Germain,1,3,saint-etienne,paris saint-germain
+2021-11-28,france,Bordeaux,Brest,1,2,bordeaux,brest
+2021-11-28,france,Marseille,Troyes,1,0,marseille,troyes
 2021-11-28,france,Lorient,Rennes,0,2,lorient,rennes
+2021-11-28,france,Reims,Clermont Foot,1,0,reims,clermont foot
+2021-11-28,france,Montpellier,Lyon,0,1,montpellier,lyon
+2021-11-28,france,Monaco,Strasbourg,1,1,monaco,strasbourg
+2021-12-01,france,Metz,Montpellier,1,3,metz,montpellier
 2021-12-01,france,Strasbourg,Bordeaux,5,2,strasbourg,bordeaux
 2021-12-01,france,Troyes,Lorient,2,0,troyes,lorient
 2021-12-01,france,Clermont Foot,Lens,2,2,clermont foot,lens
@@ -816,10 +817,9 @@ date,league,home,away,hg,ag,hn,an
 2021-12-01,france,Paris Saint-Germain,Nice,0,0,paris saint-germain,nice
 2021-12-01,france,Angers,Monaco,1,3,angers,monaco
 2021-12-01,france,Brest,Saint-Étienne,1,0,brest,saint-etienne
-2021-12-01,france,Metz,Montpellier,1,3,metz,montpellier
+2021-12-04,france,Lille,Troyes,2,1,lille,troyes
 2021-12-04,france,Lens,Paris Saint-Germain,1,1,lens,paris saint-germain
 2021-12-04,france,Marseille,Brest,1,2,marseille,brest
-2021-12-04,france,Lille,Troyes,2,1,lille,troyes
 2021-12-05,france,Saint-Étienne,Rennes,0,5,saint-etienne,rennes
 2021-12-05,france,Lorient,Nantes,0,1,lorient,nantes
 2021-12-05,france,Monaco,Metz,4,0,monaco,metz
@@ -828,8 +828,8 @@ date,league,home,away,hg,ag,hn,an
 2021-12-05,france,Nice,Strasbourg,0,3,nice,strasbourg
 2021-12-05,france,Bordeaux,Lyon,2,2,bordeaux,lyon
 2021-12-10,france,Nantes,Lens,3,2,nantes,lens
-2021-12-11,france,Reims,Saint-Étienne,2,0,reims,saint-etienne
 2021-12-11,france,Brest,Montpellier,0,4,brest,montpellier
+2021-12-11,france,Reims,Saint-Étienne,2,0,reims,saint-etienne
 2021-12-12,france,Lille,Lyon,0,0,lille,lyon
 2021-12-12,france,Angers,Clermont Foot,0,1,angers,clermont foot
 2021-12-12,france,Metz,Lorient,4,1,metz,lorient
@@ -837,34 +837,34 @@ date,league,home,away,hg,ag,hn,an
 2021-12-12,france,Troyes,Bordeaux,1,2,troyes,bordeaux
 2021-12-12,france,Strasbourg,Marseille,0,2,strasbourg,marseille
 2021-12-12,france,Paris Saint-Germain,Monaco,2,0,paris saint-germain,monaco
-2021-12-22,france,Lyon,Metz,1,1,lyon,metz
-2021-12-22,france,Bordeaux,Lille,2,3,bordeaux,lille
-2021-12-22,france,Marseille,Reims,1,1,marseille,reims
-2021-12-22,france,Troyes,Brest,1,1,troyes,brest
-2021-12-22,france,Lorient,Paris Saint-Germain,1,1,lorient,paris saint-germain
-2021-12-22,france,Monaco,Rennes,2,1,monaco,rennes
 2021-12-22,france,Saint-Étienne,Nantes,0,1,saint-etienne,nantes
-2021-12-22,france,Montpellier,Angers,4,1,montpellier,angers
 2021-12-22,france,Nice,Lens,2,1,nice,lens
+2021-12-22,france,Montpellier,Angers,4,1,montpellier,angers
+2021-12-22,france,Monaco,Rennes,2,1,monaco,rennes
+2021-12-22,france,Troyes,Brest,1,1,troyes,brest
+2021-12-22,france,Marseille,Reims,1,1,marseille,reims
+2021-12-22,france,Bordeaux,Lille,2,3,bordeaux,lille
+2021-12-22,france,Lyon,Metz,1,1,lyon,metz
+2021-12-22,france,Lorient,Paris Saint-Germain,1,1,lorient,paris saint-germain
 2022-01-07,france,Bordeaux,Marseille,0,1,bordeaux,marseille
 2022-01-08,france,Lens,Rennes,1,0,lens,rennes
+2022-01-09,france,Metz,Strasbourg,0,2,metz,strasbourg
 2022-01-09,france,Nantes,Monaco,0,0,nantes,monaco
 2022-01-09,france,Lyon,Paris Saint-Germain,1,1,lyon,paris saint-germain
 2022-01-09,france,Brest,Nice,0,3,brest,nice
 2022-01-09,france,Clermont Foot,Reims,0,0,clermont foot,reims
-2022-01-09,france,Metz,Strasbourg,0,2,metz,strasbourg
 2022-01-14,france,Nice,Nantes,2,1,nice,nantes
 2022-01-15,france,Saint-Étienne,Lens,1,2,saint-etienne,lens
 2022-01-15,france,Paris Saint-Germain,Brest,2,0,paris saint-germain,brest
-2022-01-16,france,Strasbourg,Montpellier,3,1,strasbourg,montpellier
-2022-01-16,france,Reims,Metz,0,1,reims,metz
-2022-01-16,france,Troyes,Lyon,0,1,troyes,lyon
-2022-01-16,france,Lorient,Angers,0,0,lorient,angers
 2022-01-16,france,Rennes,Bordeaux,6,0,rennes,bordeaux
+2022-01-16,france,Lorient,Angers,0,0,lorient,angers
 2022-01-16,france,Monaco,Clermont Foot,4,0,monaco,clermont foot
+2022-01-16,france,Reims,Metz,0,1,reims,metz
+2022-01-16,france,Strasbourg,Montpellier,3,1,strasbourg,montpellier
+2022-01-16,france,Troyes,Lyon,0,1,troyes,lyon
 2022-01-16,france,Marseille,Lille,1,1,marseille,lille
-2022-01-19,france,Lille,Lorient,3,1,lille,lorient
 2022-01-19,france,Clermont Foot,Strasbourg,0,2,clermont foot,strasbourg
+2022-01-19,france,Lille,Lorient,3,1,lille,lorient
 2022-01-19,france,Montpellier,Troyes,0,1,montpellier,troyes
 2022-01-21,france,Lyon,Saint-Étienne,1,0,lyon,saint-etienne
 2022-01-22,france,Brest,Lille,2,0,brest,lille
@@ -889,8 +889,8 @@ date,league,home,away,hg,ag,hn,an
 2022-02-06,france,Rennes,Brest,2,0,rennes,brest
 2022-02-06,france,Lille,Paris Saint-Germain,1,5,lille,paris saint-germain
 2022-02-11,france,Paris Saint-Germain,Rennes,1,0,paris saint-germain,rennes
-2022-02-12,france,Lyon,Nice,2,0,lyon,nice
 2022-02-12,france,Montpellier,Lille,0,1,montpellier,lille
+2022-02-12,france,Lyon,Nice,2,0,lyon,nice
 2022-02-13,france,Monaco,Lorient,0,0,monaco,lorient
 2022-02-13,france,Angers,Strasbourg,0,1,angers,strasbourg
 2022-02-13,france,Brest,Troyes,5,1,brest,troyes
@@ -899,35 +899,35 @@ date,league,home,away,hg,ag,hn,an
 2022-02-13,france,Lens,Bordeaux,3,2,lens,bordeaux
 2022-02-13,france,Metz,Marseille,1,2,metz,marseille
 2022-02-18,france,Lille,Metz,0,0,lille,metz
-2022-02-19,france,Nantes,Paris Saint-Germain,3,1,nantes,paris saint-germain
 2022-02-19,france,Lens,Lyon,1,1,lens,lyon
-2022-02-20,france,Marseille,Clermont Foot,0,2,marseille,clermont foot
-2022-02-20,france,Bordeaux,Monaco,1,1,bordeaux,monaco
-2022-02-20,france,Saint-Étienne,Strasbourg,2,2,saint-etienne,strasbourg
-2022-02-20,france,Nice,Angers,1,0,nice,angers
-2022-02-20,france,Reims,Brest,1,1,reims,brest
-2022-02-20,france,Lorient,Montpellier,0,1,lorient,montpellier
+2022-02-19,france,Nantes,Paris Saint-Germain,3,1,nantes,paris saint-germain
 2022-02-20,france,Rennes,Troyes,4,1,rennes,troyes
+2022-02-20,france,Lorient,Montpellier,0,1,lorient,montpellier
+2022-02-20,france,Reims,Brest,1,1,reims,brest
+2022-02-20,france,Marseille,Clermont Foot,0,2,marseille,clermont foot
+2022-02-20,france,Saint-Étienne,Strasbourg,2,2,saint-etienne,strasbourg
+2022-02-20,france,Bordeaux,Monaco,1,1,bordeaux,monaco
+2022-02-20,france,Nice,Angers,1,0,nice,angers
 2022-02-25,france,Montpellier,Rennes,2,4,montpellier,rennes
 2022-02-26,france,Strasbourg,Nice,0,0,strasbourg,nice
 2022-02-26,france,Paris Saint-Germain,Saint-Étienne,3,1,paris saint-germain,saint-etienne
-2022-02-27,france,Lyon,Lille,0,1,lyon,lille
-2022-02-27,france,Troyes,Marseille,1,1,troyes,marseille
-2022-02-27,france,Clermont Foot,Bordeaux,1,1,clermont foot,bordeaux
-2022-02-27,france,Metz,Nantes,0,0,metz,nantes
-2022-02-27,france,Brest,Lorient,0,1,brest,lorient
 2022-02-27,france,Monaco,Reims,1,2,monaco,reims
 2022-02-27,france,Angers,Lens,1,2,angers,lens
+2022-02-27,france,Metz,Nantes,0,0,metz,nantes
+2022-02-27,france,Brest,Lorient,0,1,brest,lorient
+2022-02-27,france,Clermont Foot,Bordeaux,1,1,clermont foot,bordeaux
+2022-02-27,france,Troyes,Marseille,1,1,troyes,marseille
+2022-02-27,france,Lyon,Lille,0,1,lyon,lille
 2022-03-04,france,Lorient,Lyon,1,4,lorient,lyon
 2022-03-05,france,Lens,Brest,0,1,lens,brest
 2022-03-05,france,Nice,Paris Saint-Germain,1,0,nice,paris saint-germain
-2022-03-06,france,Lille,Clermont Foot,4,0,lille,clermont foot
-2022-03-06,france,Rennes,Angers,2,0,rennes,angers
-2022-03-06,france,Reims,Strasbourg,1,1,reims,strasbourg
-2022-03-06,france,Marseille,Monaco,0,1,marseille,monaco
-2022-03-06,france,Bordeaux,Troyes,0,2,bordeaux,troyes
 2022-03-06,france,Saint-Étienne,Metz,1,0,saint-etienne,metz
+2022-03-06,france,Bordeaux,Troyes,0,2,bordeaux,troyes
+2022-03-06,france,Marseille,Monaco,0,1,marseille,monaco
 2022-03-06,france,Nantes,Montpellier,2,0,nantes,montpellier
+2022-03-06,france,Rennes,Angers,2,0,rennes,angers
+2022-03-06,france,Lille,Clermont Foot,4,0,lille,clermont foot
+2022-03-06,france,Reims,Strasbourg,1,1,reims,strasbourg
 2022-03-11,france,Lille,Saint-Étienne,0,0,lille,saint-etienne
 2022-03-12,france,Montpellier,Nice,0,0,montpellier,nice
 2022-03-12,france,Troyes,Nantes,1,0,troyes,nantes
@@ -939,8 +939,8 @@ date,league,home,away,hg,ag,hn,an
 2022-03-13,france,Lyon,Rennes,2,4,lyon,rennes
 2022-03-13,france,Brest,Marseille,1,4,brest,marseille
 2022-03-18,france,Saint-Étienne,Troyes,1,1,saint-etienne,troyes
-2022-03-19,france,Nantes,Lille,0,1,nantes,lille
 2022-03-19,france,Lens,Clermont Foot,3,1,lens,clermont foot
+2022-03-19,france,Nantes,Lille,0,1,nantes,lille
 2022-03-20,france,Monaco,Paris Saint-Germain,3,0,monaco,paris saint-germain
 2022-03-20,france,Angers,Brest,1,0,angers,brest
 2022-03-20,france,Bordeaux,Montpellier,0,2,bordeaux,montpellier
@@ -950,34 +950,35 @@ date,league,home,away,hg,ag,hn,an
 2022-03-20,france,Marseille,Nice,2,1,marseille,nice
 2022-04-02,france,Nice,Rennes,1,1,nice,rennes
 2022-04-02,france,Lille,Bordeaux,0,0,lille,bordeaux
-2022-04-03,france,Saint-Étienne,Marseille,2,4,saint-etienne,marseille
-2022-04-03,france,Lyon,Angers,3,2,lyon,angers
-2022-04-03,france,Troyes,Reims,1,0,troyes,reims
-2022-04-03,france,Paris Saint-Germain,Lorient,5,1,paris saint-germain,lorient
-2022-04-03,france,Montpellier,Brest,1,2,montpellier,brest
-2022-04-03,france,Metz,Monaco,1,2,metz,monaco
-2022-04-03,france,Clermont Foot,Nantes,2,3,clermont foot,nantes
 2022-04-03,france,Strasbourg,Lens,1,0,strasbourg,lens
+2022-04-03,france,Clermont Foot,Nantes,2,3,clermont foot,nantes
+2022-04-03,france,Metz,Monaco,1,2,metz,monaco
+2022-04-03,france,Montpellier,Brest,1,2,montpellier,brest
+2022-04-03,france,Saint-Étienne,Marseille,2,4,saint-etienne,marseille
+2022-04-03,france,Troyes,Reims,1,0,troyes,reims
+2022-04-03,france,Lyon,Angers,3,2,lyon,angers
+2022-04-03,france,Paris Saint-Germain,Lorient,5,1,paris saint-germain,lorient
 2022-04-08,france,Lorient,Saint-Étienne,6,2,lorient,saint-etienne
 2022-04-09,france,Reims,Rennes,2,3,reims,rennes
 2022-04-09,france,Clermont Foot,Paris Saint-Germain,1,6,clermont foot,paris saint-germain
-2022-04-10,france,Angers,Lille,1,1,angers,lille
-2022-04-10,france,Monaco,Troyes,2,1,monaco,troyes
-2022-04-10,france,Lens,Nice,3,0,lens,nice
-2022-04-10,france,Strasbourg,Lyon,1,1,strasbourg,lyon
-2022-04-10,france,Brest,Nantes,1,1,brest,nantes
 2022-04-10,france,Marseille,Montpellier,2,0,marseille,montpellier
 2022-04-10,france,Bordeaux,Metz,3,1,bordeaux,metz
+2022-04-10,france,Brest,Nantes,1,1,brest,nantes
+2022-04-10,france,Angers,Lille,1,1,angers,lille
+2022-04-10,france,Lens,Nice,3,0,lens,nice
+2022-04-10,france,Monaco,Troyes,2,1,monaco,troyes
+2022-04-10,france,Strasbourg,Lyon,1,1,strasbourg,lyon
 2022-04-15,france,Rennes,Monaco,2,3,rennes,monaco
 2022-04-16,france,Saint-Étienne,Brest,2,1,saint-etienne,brest
 2022-04-16,france,Lille,Lens,1,2,lille,lens
-2022-04-17,france,Montpellier,Reims,0,0,montpellier,reims
-2022-04-17,france,Troyes,Strasbourg,1,1,troyes,strasbourg
-2022-04-17,france,Lyon,Bordeaux,6,1,lyon,bordeaux
-2022-04-17,france,Nice,Lorient,2,1,nice,lorient
-2022-04-17,france,Metz,Clermont Foot,1,1,metz,clermont foot
-2022-04-17,france,Paris Saint-Germain,Marseille,2,1,paris saint-germain,marseille
 2022-04-17,france,Nantes,Angers,1,1,nantes,angers
+2022-04-17,france,Metz,Clermont Foot,1,1,metz,clermont foot
+2022-04-17,france,Nice,Lorient,2,1,nice,lorient
+2022-04-17,france,Paris Saint-Germain,Marseille,2,1,paris saint-germain,marseille
+2022-04-17,france,Troyes,Strasbourg,1,1,troyes,strasbourg
+2022-04-17,france,Montpellier,Reims,0,0,montpellier,reims
+2022-04-17,france,Lyon,Bordeaux,6,1,lyon,bordeaux
+2022-04-20,france,Monaco,Nice,1,0,monaco,nice
 2022-04-20,france,Reims,Lille,2,1,reims,lille
 2022-04-20,france,Troyes,Clermont Foot,0,1,troyes,clermont foot
 2022-04-20,france,Angers,Paris Saint-Germain,0,3,angers,paris saint-germain
@@ -987,10 +988,9 @@ date,league,home,away,hg,ag,hn,an
 2022-04-20,france,Strasbourg,Rennes,2,1,strasbourg,rennes
 2022-04-20,france,Bordeaux,Saint-Étienne,2,2,bordeaux,saint-etienne
 2022-04-20,france,Lorient,Metz,1,0,lorient,metz
-2022-04-20,france,Monaco,Nice,1,0,monaco,nice
+2022-04-23,france,Saint-Étienne,Monaco,1,4,saint-etienne,monaco
 2022-04-23,france,Paris Saint-Germain,Lens,1,1,paris saint-germain,lens
 2022-04-23,france,Lyon,Montpellier,5,2,lyon,montpellier
-2022-04-23,france,Saint-Étienne,Monaco,1,4,saint-etienne,monaco
 2022-04-24,france,Rennes,Lorient,5,0,rennes,lorient
 2022-04-24,france,Clermont Foot,Angers,2,2,clermont foot,angers
 2022-04-24,france,Metz,Brest,0,1,metz,brest
@@ -1001,65 +1001,65 @@ date,league,home,away,hg,ag,hn,an
 2022-04-29,france,Strasbourg,Paris Saint-Germain,3,3,strasbourg,paris saint-germain
 2022-04-30,france,Lens,Nantes,2,2,lens,nantes
 2022-04-30,france,Rennes,Saint-Étienne,2,0,rennes,saint-etienne
-2022-05-01,france,Marseille,Lyon,0,3,marseille,lyon
-2022-05-01,france,Bordeaux,Nice,0,1,bordeaux,nice
-2022-05-01,france,Montpellier,Metz,2,2,montpellier,metz
-2022-05-01,france,Troyes,Lille,3,0,troyes,lille
-2022-05-01,france,Lorient,Reims,1,2,lorient,reims
-2022-05-01,france,Brest,Clermont Foot,2,0,brest,clermont foot
 2022-05-01,france,Monaco,Angers,2,0,monaco,angers
+2022-05-01,france,Brest,Clermont Foot,2,0,brest,clermont foot
+2022-05-01,france,Lorient,Reims,1,2,lorient,reims
+2022-05-01,france,Marseille,Lyon,0,3,marseille,lyon
+2022-05-01,france,Montpellier,Metz,2,2,montpellier,metz
+2022-05-01,france,Bordeaux,Nice,0,1,bordeaux,nice
+2022-05-01,france,Troyes,Lille,3,0,troyes,lille
 2022-05-06,france,Lille,Monaco,1,2,lille,monaco
 2022-05-07,france,Brest,Strasbourg,0,1,brest,strasbourg
-2022-05-08,france,Lorient,Marseille,0,3,lorient,marseille
-2022-05-08,france,Reims,Lens,1,2,reims,lens
-2022-05-08,france,Paris Saint-Germain,Troyes,2,2,paris saint-germain,troyes
-2022-05-08,france,Clermont Foot,Montpellier,2,1,clermont foot,montpellier
 2022-05-08,france,Metz,Lyon,3,2,metz,lyon
 2022-05-08,france,Angers,Bordeaux,4,1,angers,bordeaux
+2022-05-08,france,Clermont Foot,Montpellier,2,1,clermont foot,montpellier
+2022-05-08,france,Reims,Lens,1,2,reims,lens
+2022-05-08,france,Lorient,Marseille,0,3,lorient,marseille
+2022-05-08,france,Paris Saint-Germain,Troyes,2,2,paris saint-germain,troyes
 2022-05-11,france,Nice,Saint-Étienne,4,2,nice,saint-etienne
 2022-05-11,france,Nantes,Rennes,2,1,nantes,rennes
+2022-05-14,france,Metz,Angers,1,0,metz,angers
 2022-05-14,france,Monaco,Brest,4,2,monaco,brest
 2022-05-14,france,Montpellier,Paris Saint-Germain,0,4,montpellier,paris saint-germain
 2022-05-14,france,Bordeaux,Lorient,0,0,bordeaux,lorient
 2022-05-14,france,Lyon,Nantes,3,2,lyon,nantes
-2022-05-14,france,Metz,Angers,1,0,metz,angers
 2022-05-14,france,Nice,Lille,1,3,nice,lille
 2022-05-14,france,Rennes,Marseille,2,0,rennes,marseille
 2022-05-14,france,Saint-Étienne,Reims,1,2,saint-etienne,reims
 2022-05-14,france,Strasbourg,Clermont Foot,1,0,strasbourg,clermont foot
 2022-05-14,france,Troyes,Lens,1,3,troyes,lens
-2022-05-21,france,Paris Saint-Germain,Metz,5,0,paris saint-germain,metz
-2022-05-21,france,Nantes,Saint-Étienne,1,1,nantes,saint-etienne
-2022-05-21,france,Reims,Nice,2,3,reims,nice
-2022-05-21,france,Marseille,Strasbourg,4,0,marseille,strasbourg
-2022-05-21,france,Lorient,Troyes,1,1,lorient,troyes
-2022-05-21,france,Lens,Monaco,2,2,lens,monaco
-2022-05-21,france,Clermont Foot,Lyon,1,2,clermont foot,lyon
-2022-05-21,france,Brest,Bordeaux,2,4,brest,bordeaux
 2022-05-21,france,Angers,Montpellier,2,0,angers,montpellier
+2022-05-21,france,Brest,Bordeaux,2,4,brest,bordeaux
 2022-05-21,france,Lille,Rennes,2,2,lille,rennes
+2022-05-21,france,Clermont Foot,Lyon,1,2,clermont foot,lyon
+2022-05-21,france,Lens,Monaco,2,2,lens,monaco
+2022-05-21,france,Marseille,Strasbourg,4,0,marseille,strasbourg
+2022-05-21,france,Reims,Nice,2,3,reims,nice
+2022-05-21,france,Nantes,Saint-Étienne,1,1,nantes,saint-etienne
+2022-05-21,france,Paris Saint-Germain,Metz,5,0,paris saint-germain,metz
+2022-05-21,france,Lorient,Troyes,1,1,lorient,troyes
 2022-08-05,france,Lyon,AC Ajaccio,2,1,lyon,ajaccio
 2022-08-06,france,Strasbourg,Monaco,1,2,strasbourg,monaco
 2022-08-06,france,Clermont Foot,Paris Saint-Germain,0,5,clermont foot,paris saint-germain
-2022-08-07,france,Marseille,Reims,4,1,marseille,reims
 2022-08-07,france,Lille,Auxerre,4,1,lille,auxerre
+2022-08-07,france,Montpellier,Troyes,3,2,montpellier,troyes
+2022-08-07,france,Lens,Brest,3,2,lens,brest
+2022-08-07,france,Angers,Nantes,0,0,angers,nantes
+2022-08-07,france,Marseille,Reims,4,1,marseille,reims
 2022-08-07,france,Rennes,Lorient,0,1,rennes,lorient
 2022-08-07,france,Toulouse,Nice,1,1,toulouse,nice
-2022-08-07,france,Angers,Nantes,0,0,angers,nantes
-2022-08-07,france,Lens,Brest,3,2,lens,brest
-2022-08-07,france,Montpellier,Troyes,3,2,montpellier,troyes
 2022-08-12,france,Nantes,Lille,1,1,nantes,lille
 2022-08-13,france,Monaco,Rennes,1,1,monaco,rennes
 2022-08-13,france,Paris Saint-Germain,Montpellier,5,2,paris saint-germain,montpellier
-2022-08-14,france,Nice,Strasbourg,1,1,nice,strasbourg
-2022-08-14,france,Troyes,Toulouse,0,3,troyes,toulouse
-2022-08-14,france,Brest,Marseille,1,1,brest,marseille
-2022-08-14,france,Auxerre,Angers,2,2,auxerre,angers
 2022-08-14,france,AC Ajaccio,Lens,0,0,ajaccio,lens
+2022-08-14,france,Auxerre,Angers,2,2,auxerre,angers
 2022-08-14,france,Reims,Clermont Foot,2,4,reims,clermont foot
+2022-08-14,france,Troyes,Toulouse,0,3,troyes,toulouse
+2022-08-14,france,Nice,Strasbourg,1,1,nice,strasbourg
+2022-08-14,france,Brest,Marseille,1,1,brest,marseille
 2022-08-19,france,Lyon,Troyes,4,1,lyon,troyes
-2022-08-20,france,Marseille,Nantes,2,1,marseille,nantes
 2022-08-20,france,Monaco,Lens,1,4,monaco,lens
+2022-08-20,france,Marseille,Nantes,2,1,marseille,nantes
 2022-08-21,france,Strasbourg,Reims,1,1,strasbourg,reims
 2022-08-21,france,Angers,Brest,1,3,angers,brest
 2022-08-21,france,Clermont Foot,Nice,1,0,clermont foot,nice
@@ -1070,74 +1070,74 @@ date,league,home,away,hg,ag,hn,an
 2022-08-26,france,AC Ajaccio,Lille,1,3,ajaccio,lille
 2022-08-27,france,Auxerre,Strasbourg,1,0,auxerre,strasbourg
 2022-08-27,france,Lens,Rennes,2,1,lens,rennes
-2022-08-28,france,Paris Saint-Germain,Monaco,1,1,paris saint-germain,monaco
-2022-08-28,france,Reims,Lyon,1,1,reims,lyon
-2022-08-28,france,Troyes,Angers,3,1,troyes,angers
-2022-08-28,france,Nantes,Toulouse,3,1,nantes,toulouse
-2022-08-28,france,Lorient,Clermont Foot,2,1,lorient,clermont foot
-2022-08-28,france,Brest,Montpellier,0,7,brest,montpellier
 2022-08-28,france,Nice,Marseille,0,3,nice,marseille
-2022-08-31,france,Monaco,Troyes,2,4,monaco,troyes
-2022-08-31,france,Montpellier,AC Ajaccio,2,0,montpellier,ajaccio
+2022-08-28,france,Brest,Montpellier,0,7,brest,montpellier
+2022-08-28,france,Lorient,Clermont Foot,2,1,lorient,clermont foot
+2022-08-28,france,Paris Saint-Germain,Monaco,1,1,paris saint-germain,monaco
+2022-08-28,france,Troyes,Angers,3,1,troyes,angers
+2022-08-28,france,Reims,Lyon,1,1,reims,lyon
+2022-08-28,france,Nantes,Toulouse,3,1,nantes,toulouse
+2022-08-31,france,Rennes,Brest,3,1,rennes,brest
+2022-08-31,france,Marseille,Clermont Foot,1,0,marseille,clermont foot
+2022-08-31,france,Lens,Lorient,5,2,lens,lorient
+2022-08-31,france,Lille,Nice,1,2,lille,nice
+2022-08-31,france,Strasbourg,Nantes,1,1,strasbourg,nantes
 2022-08-31,france,Toulouse,Paris Saint-Germain,0,3,toulouse,paris saint-germain
 2022-08-31,france,Angers,Reims,2,4,angers,reims
-2022-08-31,france,Strasbourg,Nantes,1,1,strasbourg,nantes
+2022-08-31,france,Montpellier,AC Ajaccio,2,0,montpellier,ajaccio
+2022-08-31,france,Monaco,Troyes,2,4,monaco,troyes
 2022-08-31,france,Lyon,Auxerre,2,1,lyon,auxerre
-2022-08-31,france,Rennes,Brest,3,1,rennes,brest
-2022-08-31,france,Lille,Nice,1,2,lille,nice
-2022-08-31,france,Lens,Lorient,5,2,lens,lorient
-2022-08-31,france,Marseille,Clermont Foot,1,0,marseille,clermont foot
 2022-09-03,france,Auxerre,Marseille,0,2,auxerre,marseille
 2022-09-03,france,Lyon,Angers,5,0,lyon,angers
 2022-09-03,france,Nantes,Paris Saint-Germain,0,3,nantes,paris saint-germain
-2022-09-04,france,Clermont Foot,Toulouse,2,0,clermont foot,toulouse
+2022-09-04,france,AC Ajaccio,Lorient,0,1,ajaccio,lorient
+2022-09-04,france,Nice,Monaco,0,1,nice,monaco
+2022-09-04,france,Brest,Strasbourg,1,1,brest,strasbourg
 2022-09-04,france,Montpellier,Lille,1,3,montpellier,lille
 2022-09-04,france,Reims,Lens,1,1,reims,lens
+2022-09-04,france,Clermont Foot,Toulouse,2,0,clermont foot,toulouse
 2022-09-04,france,Troyes,Rennes,1,1,troyes,rennes
-2022-09-04,france,Brest,Strasbourg,1,1,brest,strasbourg
-2022-09-04,france,Nice,Monaco,0,1,nice,monaco
-2022-09-04,france,AC Ajaccio,Lorient,0,1,ajaccio,lorient
 2022-09-07,france,Lorient,Lyon,3,1,lorient,lyon
 2022-09-09,france,Lens,Troyes,1,0,lens,troyes
 2022-09-10,france,Paris Saint-Germain,Brest,1,0,paris saint-germain,brest
 2022-09-10,france,Marseille,Lille,2,1,marseille,lille
-2022-09-11,france,Monaco,Lyon,2,1,monaco,lyon
-2022-09-11,france,Rennes,Auxerre,5,0,rennes,auxerre
-2022-09-11,france,Toulouse,Reims,1,0,toulouse,reims
-2022-09-11,france,Lorient,Nantes,3,2,lorient,nantes
-2022-09-11,france,Angers,Montpellier,2,1,angers,montpellier
 2022-09-11,france,Strasbourg,Clermont Foot,0,0,strasbourg,clermont foot
 2022-09-11,france,AC Ajaccio,Nice,0,1,ajaccio,nice
+2022-09-11,france,Angers,Montpellier,2,1,angers,montpellier
+2022-09-11,france,Lorient,Nantes,3,2,lorient,nantes
+2022-09-11,france,Toulouse,Reims,1,0,toulouse,reims
+2022-09-11,france,Rennes,Auxerre,5,0,rennes,auxerre
+2022-09-11,france,Monaco,Lyon,2,1,monaco,lyon
 2022-09-16,france,Auxerre,Lorient,1,3,auxerre,lorient
 2022-09-17,france,Montpellier,Strasbourg,2,1,montpellier,strasbourg
 2022-09-17,france,Lille,Toulouse,2,1,lille,toulouse
-2022-09-18,france,Lyon,Paris Saint-Germain,0,1,lyon,paris saint-germain
-2022-09-18,france,Nantes,Lens,0,0,nantes,lens
-2022-09-18,france,Nice,Angers,0,1,nice,angers
-2022-09-18,france,Marseille,Rennes,1,1,marseille,rennes
-2022-09-18,france,Clermont Foot,Troyes,1,3,clermont foot,troyes
-2022-09-18,france,Brest,AC Ajaccio,0,1,brest,ajaccio
 2022-09-18,france,Reims,Monaco,0,3,reims,monaco
+2022-09-18,france,Brest,AC Ajaccio,0,1,brest,ajaccio
+2022-09-18,france,Clermont Foot,Troyes,1,3,clermont foot,troyes
+2022-09-18,france,Marseille,Rennes,1,1,marseille,rennes
+2022-09-18,france,Nice,Angers,0,1,nice,angers
+2022-09-18,france,Nantes,Lens,0,0,nantes,lens
+2022-09-18,france,Lyon,Paris Saint-Germain,0,1,lyon,paris saint-germain
 2022-09-30,france,Angers,Marseille,0,3,angers,marseille
 2022-10-01,france,Strasbourg,Rennes,1,3,strasbourg,rennes
 2022-10-01,france,Paris Saint-Germain,Nice,2,1,paris saint-germain,nice
-2022-10-02,france,Monaco,Nantes,4,1,monaco,nantes
-2022-10-02,france,Troyes,Reims,2,2,troyes,reims
-2022-10-02,france,Toulouse,Montpellier,4,2,toulouse,montpellier
-2022-10-02,france,Lens,Lyon,1,0,lens,lyon
-2022-10-02,france,AC Ajaccio,Clermont Foot,1,3,ajaccio,clermont foot
 2022-10-02,france,Lorient,Lille,2,1,lorient,lille
+2022-10-02,france,AC Ajaccio,Clermont Foot,1,3,ajaccio,clermont foot
+2022-10-02,france,Lens,Lyon,1,0,lens,lyon
 2022-10-02,france,Auxerre,Brest,1,1,auxerre,brest
+2022-10-02,france,Troyes,Reims,2,2,troyes,reims
+2022-10-02,france,Monaco,Nantes,4,1,monaco,nantes
+2022-10-02,france,Toulouse,Montpellier,4,2,toulouse,montpellier
 2022-10-07,france,Lyon,Toulouse,1,1,lyon,toulouse
 2022-10-08,france,Marseille,AC Ajaccio,1,2,marseille,ajaccio
 2022-10-08,france,Reims,Paris Saint-Germain,0,0,reims,paris saint-germain
-2022-10-09,france,Rennes,Nantes,3,0,rennes,nantes
-2022-10-09,france,Nice,Troyes,3,2,nice,troyes
-2022-10-09,france,Clermont Foot,Auxerre,2,1,clermont foot,auxerre
-2022-10-09,france,Lille,Lens,1,0,lille,lens
-2022-10-09,france,Angers,Strasbourg,2,3,angers,strasbourg
 2022-10-09,france,Montpellier,Monaco,0,2,montpellier,monaco
+2022-10-09,france,Angers,Strasbourg,2,3,angers,strasbourg
+2022-10-09,france,Lille,Lens,1,0,lille,lens
 2022-10-09,france,Brest,Lorient,1,2,brest,lorient
+2022-10-09,france,Nice,Troyes,3,2,nice,troyes
+2022-10-09,france,Rennes,Nantes,3,0,rennes,nantes
+2022-10-09,france,Clermont Foot,Auxerre,2,1,clermont foot,auxerre
 2022-10-14,france,Strasbourg,Lille,0,3,strasbourg,lille
 2022-10-15,france,Lorient,Reims,0,0,lorient,reims
 2022-10-15,france,Lens,Montpellier,1,0,lens,montpellier
@@ -1151,43 +1151,43 @@ date,league,home,away,hg,ag,hn,an
 2022-10-21,france,AC Ajaccio,Paris Saint-Germain,0,3,ajaccio,paris saint-germain
 2022-10-22,france,Montpellier,Lyon,1,2,montpellier,lyon
 2022-10-22,france,Marseille,Lens,0,1,marseille,lens
-2022-10-23,france,Lille,Monaco,4,3,lille,monaco
-2022-10-23,france,Nice,Nantes,1,1,nice,nantes
-2022-10-23,france,Troyes,Lorient,2,2,troyes,lorient
-2022-10-23,france,Reims,Auxerre,2,1,reims,auxerre
-2022-10-23,france,Toulouse,Strasbourg,2,2,toulouse,strasbourg
 2022-10-23,france,Angers,Rennes,1,2,angers,rennes
 2022-10-23,france,Clermont Foot,Brest,1,3,clermont foot,brest
+2022-10-23,france,Toulouse,Strasbourg,2,2,toulouse,strasbourg
+2022-10-23,france,Troyes,Lorient,2,2,troyes,lorient
+2022-10-23,france,Reims,Auxerre,2,1,reims,auxerre
+2022-10-23,france,Nice,Nantes,1,1,nice,nantes
+2022-10-23,france,Lille,Monaco,4,3,lille,monaco
 2022-10-28,france,Lens,Toulouse,3,0,lens,toulouse
 2022-10-29,france,Paris Saint-Germain,Troyes,4,3,paris saint-germain,troyes
 2022-10-29,france,Strasbourg,Marseille,2,2,strasbourg,marseille
-2022-10-30,france,Lyon,Lille,1,0,lyon,lille
-2022-10-30,france,Lorient,Nice,1,2,lorient,nice
-2022-10-30,france,Rennes,Montpellier,3,0,rennes,montpellier
-2022-10-30,france,Nantes,Clermont Foot,1,1,nantes,clermont foot
-2022-10-30,france,Monaco,Angers,2,0,monaco,angers
-2022-10-30,france,Brest,Reims,0,0,brest,reims
 2022-10-30,france,Auxerre,AC Ajaccio,1,0,auxerre,ajaccio
+2022-10-30,france,Brest,Reims,0,0,brest,reims
+2022-10-30,france,Monaco,Angers,2,0,monaco,angers
+2022-10-30,france,Nantes,Clermont Foot,1,1,nantes,clermont foot
+2022-10-30,france,Rennes,Montpellier,3,0,rennes,montpellier
+2022-10-30,france,Lorient,Nice,1,2,lorient,nice
+2022-10-30,france,Lyon,Lille,1,0,lyon,lille
 2022-11-04,france,Troyes,Auxerre,1,1,troyes,auxerre
 2022-11-05,france,AC Ajaccio,Strasbourg,4,2,ajaccio,strasbourg
 2022-11-05,france,Angers,Lens,1,2,angers,lens
-2022-11-06,france,Lille,Rennes,1,1,lille,rennes
-2022-11-06,france,Toulouse,Monaco,0,2,toulouse,monaco
-2022-11-06,france,Reims,Nantes,1,0,reims,nantes
-2022-11-06,france,Marseille,Lyon,1,0,marseille,lyon
-2022-11-06,france,Clermont Foot,Montpellier,1,1,clermont foot,montpellier
 2022-11-06,france,Lorient,Paris Saint-Germain,1,2,lorient,paris saint-germain
+2022-11-06,france,Clermont Foot,Montpellier,1,1,clermont foot,montpellier
+2022-11-06,france,Marseille,Lyon,1,0,marseille,lyon
 2022-11-06,france,Nice,Brest,1,0,nice,brest
+2022-11-06,france,Toulouse,Monaco,0,2,toulouse,monaco
+2022-11-06,france,Lille,Rennes,1,1,lille,rennes
+2022-11-06,france,Reims,Nantes,1,0,reims,nantes
 2022-11-11,france,Lyon,Nice,1,1,lyon,nice
 2022-11-12,france,Lens,Clermont Foot,2,1,lens,clermont foot
 2022-11-12,france,Rennes,Toulouse,2,1,rennes,toulouse
-2022-11-13,france,Strasbourg,Lorient,1,1,strasbourg,lorient
-2022-11-13,france,Nantes,AC Ajaccio,2,2,nantes,ajaccio
-2022-11-13,france,Montpellier,Reims,1,1,montpellier,reims
-2022-11-13,france,Monaco,Marseille,2,3,monaco,marseille
-2022-11-13,france,Brest,Troyes,2,1,brest,troyes
 2022-11-13,france,Paris Saint-Germain,Auxerre,5,0,paris saint-germain,auxerre
+2022-11-13,france,Brest,Troyes,2,1,brest,troyes
+2022-11-13,france,Monaco,Marseille,2,3,monaco,marseille
 2022-11-13,france,Lille,Angers,1,0,lille,angers
+2022-11-13,france,Nantes,AC Ajaccio,2,2,nantes,ajaccio
+2022-11-13,france,Strasbourg,Lorient,1,1,strasbourg,lorient
+2022-11-13,france,Montpellier,Reims,1,1,montpellier,reims
 2022-12-28,france,AC Ajaccio,Angers,1,0,ajaccio,angers
 2022-12-28,france,Troyes,Nantes,0,0,troyes,nantes
 2022-12-28,france,Auxerre,Monaco,2,3,auxerre,monaco
@@ -1198,36 +1198,36 @@ date,league,home,away,hg,ag,hn,an
 2022-12-29,france,Reims,Rennes,3,1,reims,rennes
 2022-12-29,france,Marseille,Toulouse,6,1,marseille,toulouse
 2022-12-29,france,Nice,Lens,0,0,nice,lens
-2023-01-01,france,Lens,Paris Saint-Germain,3,1,lens,paris saint-germain
-2023-01-01,france,Lyon,Clermont Foot,0,1,lyon,clermont foot
-2023-01-01,france,Toulouse,AC Ajaccio,2,0,toulouse,ajaccio
-2023-01-01,france,Nantes,Auxerre,1,0,nantes,auxerre
-2023-01-01,france,Monaco,Brest,1,0,monaco,brest
 2023-01-01,france,Angers,Lorient,1,2,angers,lorient
+2023-01-01,france,Monaco,Brest,1,0,monaco,brest
+2023-01-01,france,Nantes,Auxerre,1,0,nantes,auxerre
+2023-01-01,france,Toulouse,AC Ajaccio,2,0,toulouse,ajaccio
+2023-01-01,france,Lyon,Clermont Foot,0,1,lyon,clermont foot
+2023-01-01,france,Lens,Paris Saint-Germain,3,1,lens,paris saint-germain
 2023-01-02,france,Strasbourg,Troyes,2,3,strasbourg,troyes
 2023-01-02,france,Lille,Reims,1,1,lille,reims
 2023-01-02,france,Montpellier,Marseille,1,2,montpellier,marseille
 2023-01-02,france,Rennes,Nice,2,1,rennes,nice
-2023-01-11,france,Troyes,Marseille,0,2,troyes,marseille
-2023-01-11,france,Strasbourg,Lens,2,2,strasbourg,lens
-2023-01-11,france,Paris Saint-Germain,Angers,2,0,paris saint-germain,angers
-2023-01-11,france,Nice,Montpellier,6,1,nice,montpellier
-2023-01-11,france,Lorient,Monaco,2,2,lorient,monaco
-2023-01-11,france,Nantes,Lyon,0,0,nantes,lyon
-2023-01-11,france,Clermont Foot,Rennes,2,1,clermont foot,rennes
-2023-01-11,france,Brest,Lille,0,0,brest,lille
-2023-01-11,france,Auxerre,Toulouse,0,5,auxerre,toulouse
 2023-01-11,france,AC Ajaccio,Reims,0,1,ajaccio,reims
+2023-01-11,france,Auxerre,Toulouse,0,5,auxerre,toulouse
+2023-01-11,france,Brest,Lille,0,0,brest,lille
+2023-01-11,france,Clermont Foot,Rennes,2,1,clermont foot,rennes
+2023-01-11,france,Nantes,Lyon,0,0,nantes,lyon
+2023-01-11,france,Lorient,Monaco,2,2,lorient,monaco
+2023-01-11,france,Nice,Montpellier,6,1,nice,montpellier
+2023-01-11,france,Paris Saint-Germain,Angers,2,0,paris saint-germain,angers
+2023-01-11,france,Strasbourg,Lens,2,2,strasbourg,lens
+2023-01-11,france,Troyes,Marseille,0,2,troyes,marseille
 2023-01-14,france,Lens,Auxerre,1,0,lens,auxerre
 2023-01-14,france,Marseille,Lorient,3,1,marseille,lorient
 2023-01-14,france,Lyon,Strasbourg,1,2,lyon,strasbourg
+2023-01-15,france,Lille,Troyes,5,1,lille,troyes
+2023-01-15,france,Angers,Clermont Foot,1,2,angers,clermont foot
+2023-01-15,france,Montpellier,Nantes,0,3,montpellier,nantes
+2023-01-15,france,Reims,Nice,0,0,reims,nice
 2023-01-15,france,Toulouse,Brest,1,1,toulouse,brest
 2023-01-15,france,Monaco,AC Ajaccio,7,1,monaco,ajaccio
 2023-01-15,france,Rennes,Paris Saint-Germain,1,0,rennes,paris saint-germain
-2023-01-15,france,Reims,Nice,0,0,reims,nice
-2023-01-15,france,Montpellier,Nantes,0,3,montpellier,nantes
-2023-01-15,france,Angers,Clermont Foot,1,2,angers,clermont foot
-2023-01-15,france,Lille,Troyes,5,1,lille,troyes
 2023-01-27,france,Lorient,Rennes,2,1,lorient,rennes
 2023-01-28,france,Troyes,Lens,1,1,troyes,lens
 2023-01-28,france,Marseille,Monaco,1,1,marseille,monaco
@@ -1238,19 +1238,19 @@ date,league,home,away,hg,ag,hn,an
 2023-01-29,france,Strasbourg,Toulouse,1,2,strasbourg,toulouse
 2023-01-29,france,AC Ajaccio,Lyon,0,2,ajaccio,lyon
 2023-01-29,france,Paris Saint-Germain,Reims,1,1,paris saint-germain,reims
-2023-02-01,france,Lyon,Brest,0,0,lyon,brest
-2023-02-01,france,Montpellier,Paris Saint-Germain,1,3,montpellier,paris saint-germain
-2023-02-01,france,Monaco,Auxerre,3,2,monaco,auxerre
-2023-02-01,france,Lens,Nice,0,1,lens,nice
-2023-02-01,france,Rennes,Strasbourg,3,0,rennes,strasbourg
-2023-02-01,france,Reims,Lorient,4,2,reims,lorient
 2023-02-01,france,Nantes,Marseille,0,2,nantes,marseille
-2023-02-01,france,Lille,Clermont Foot,0,0,lille,clermont foot
 2023-02-01,france,Angers,AC Ajaccio,1,2,angers,ajaccio
+2023-02-01,france,Lille,Clermont Foot,0,0,lille,clermont foot
+2023-02-01,france,Reims,Lorient,4,2,reims,lorient
 2023-02-01,france,Toulouse,Troyes,4,1,toulouse,troyes
-2023-02-04,france,Rennes,Lille,1,3,rennes,lille
-2023-02-04,france,Troyes,Lyon,1,3,troyes,lyon
+2023-02-01,france,Lens,Nice,0,1,lens,nice
+2023-02-01,france,Monaco,Auxerre,3,2,monaco,auxerre
+2023-02-01,france,Montpellier,Paris Saint-Germain,1,3,montpellier,paris saint-germain
+2023-02-01,france,Lyon,Brest,0,0,lyon,brest
+2023-02-01,france,Rennes,Strasbourg,3,0,rennes,strasbourg
 2023-02-04,france,Paris Saint-Germain,Toulouse,2,1,paris saint-germain,toulouse
+2023-02-04,france,Troyes,Lyon,1,3,troyes,lyon
+2023-02-04,france,Rennes,Lille,1,3,rennes,lille
 2023-02-05,france,Clermont Foot,Monaco,0,2,clermont foot,monaco
 2023-02-05,france,AC Ajaccio,Nantes,0,2,ajaccio,nantes
 2023-02-05,france,Auxerre,Reims,0,0,auxerre,reims
@@ -1261,103 +1261,103 @@ date,league,home,away,hg,ag,hn,an
 2023-02-10,france,Nice,AC Ajaccio,3,0,nice,ajaccio
 2023-02-11,france,Monaco,Paris Saint-Germain,3,1,monaco,paris saint-germain
 2023-02-11,france,Clermont Foot,Marseille,0,2,clermont foot,marseille
-2023-02-12,france,Lyon,Lens,2,1,lyon,lens
-2023-02-12,france,Nantes,Lorient,1,0,nantes,lorient
-2023-02-12,france,Reims,Troyes,4,0,reims,troyes
-2023-02-12,france,Toulouse,Rennes,3,1,toulouse,rennes
-2023-02-12,france,Lille,Strasbourg,2,0,lille,strasbourg
-2023-02-12,france,Angers,Auxerre,1,1,angers,auxerre
 2023-02-12,france,Montpellier,Brest,3,0,montpellier,brest
+2023-02-12,france,Angers,Auxerre,1,1,angers,auxerre
+2023-02-12,france,Lille,Strasbourg,2,0,lille,strasbourg
+2023-02-12,france,Lyon,Lens,2,1,lyon,lens
+2023-02-12,france,Reims,Troyes,4,0,reims,troyes
+2023-02-12,france,Nantes,Lorient,1,0,nantes,lorient
+2023-02-12,france,Toulouse,Rennes,3,1,toulouse,rennes
 2023-02-17,france,Auxerre,Lyon,2,1,auxerre,lyon
 2023-02-18,france,Nice,Reims,0,0,nice,reims
 2023-02-18,france,Strasbourg,Angers,2,1,strasbourg,angers
-2023-02-19,france,Brest,Monaco,1,2,brest,monaco
-2023-02-19,france,Rennes,Clermont Foot,2,0,rennes,clermont foot
-2023-02-19,france,Troyes,Montpellier,0,1,troyes,montpellier
-2023-02-19,france,Lens,Nantes,3,1,lens,nantes
-2023-02-19,france,Lorient,AC Ajaccio,3,0,lorient,ajaccio
 2023-02-19,france,Toulouse,Marseille,2,3,toulouse,marseille
 2023-02-19,france,Paris Saint-Germain,Lille,4,3,paris saint-germain,lille
+2023-02-19,france,Lorient,AC Ajaccio,3,0,lorient,ajaccio
+2023-02-19,france,Brest,Monaco,1,2,brest,monaco
+2023-02-19,france,Troyes,Montpellier,0,1,troyes,montpellier
+2023-02-19,france,Rennes,Clermont Foot,2,0,rennes,clermont foot
+2023-02-19,france,Lens,Nantes,3,1,lens,nantes
 2023-02-24,france,Lille,Brest,2,1,lille,brest
 2023-02-25,france,Angers,Lyon,1,3,angers,lyon
 2023-02-25,france,Montpellier,Lens,1,1,montpellier,lens
-2023-02-26,france,Marseille,Paris Saint-Germain,0,3,marseille,paris saint-germain
-2023-02-26,france,Monaco,Nice,0,3,monaco,nice
-2023-02-26,france,Reims,Toulouse,3,0,reims,toulouse
-2023-02-26,france,Nantes,Rennes,0,1,nantes,rennes
-2023-02-26,france,AC Ajaccio,Troyes,2,1,ajaccio,troyes
-2023-02-26,france,Lorient,Auxerre,0,1,lorient,auxerre
 2023-02-26,france,Clermont Foot,Strasbourg,1,1,clermont foot,strasbourg
+2023-02-26,france,Lorient,Auxerre,0,1,lorient,auxerre
+2023-02-26,france,AC Ajaccio,Troyes,2,1,ajaccio,troyes
+2023-02-26,france,Nantes,Rennes,0,1,nantes,rennes
+2023-02-26,france,Monaco,Nice,0,3,monaco,nice
+2023-02-26,france,Marseille,Paris Saint-Germain,0,3,marseille,paris saint-germain
+2023-02-26,france,Reims,Toulouse,3,0,reims,toulouse
 2023-03-03,france,Nice,Auxerre,1,1,nice,auxerre
 2023-03-04,france,Lens,Lille,1,1,lens,lille
 2023-03-04,france,Paris Saint-Germain,Nantes,4,2,paris saint-germain,nantes
-2023-03-05,france,Rennes,Marseille,0,1,rennes,marseille
-2023-03-05,france,Lyon,Lorient,0,0,lyon,lorient
-2023-03-05,france,Toulouse,Clermont Foot,0,1,toulouse,clermont foot
-2023-03-05,france,Strasbourg,Brest,0,1,strasbourg,brest
-2023-03-05,france,Reims,AC Ajaccio,1,0,reims,ajaccio
 2023-03-05,france,Troyes,Monaco,2,2,troyes,monaco
 2023-03-05,france,Montpellier,Angers,5,0,montpellier,angers
+2023-03-05,france,Reims,AC Ajaccio,1,0,reims,ajaccio
+2023-03-05,france,Strasbourg,Brest,0,1,strasbourg,brest
+2023-03-05,france,Toulouse,Clermont Foot,0,1,toulouse,clermont foot
+2023-03-05,france,Lyon,Lorient,0,0,lyon,lorient
+2023-03-05,france,Rennes,Marseille,0,1,rennes,marseille
 2023-03-10,france,Lille,Lyon,3,3,lille,lyon
 2023-03-11,france,Auxerre,Rennes,0,0,auxerre,rennes
 2023-03-11,france,Brest,Paris Saint-Germain,1,2,brest,paris saint-germain
-2023-03-12,france,Marseille,Strasbourg,2,2,marseille,strasbourg
-2023-03-12,france,Monaco,Reims,0,1,monaco,reims
-2023-03-12,france,Nantes,Nice,2,2,nantes,nice
-2023-03-12,france,Lorient,Troyes,2,0,lorient,troyes
-2023-03-12,france,Angers,Toulouse,0,2,angers,toulouse
-2023-03-12,france,AC Ajaccio,Montpellier,0,1,ajaccio,montpellier
 2023-03-12,france,Clermont Foot,Lens,0,4,clermont foot,lens
+2023-03-12,france,AC Ajaccio,Montpellier,0,1,ajaccio,montpellier
+2023-03-12,france,Angers,Toulouse,0,2,angers,toulouse
+2023-03-12,france,Lorient,Troyes,2,0,lorient,troyes
+2023-03-12,france,Nantes,Nice,2,2,nantes,nice
+2023-03-12,france,Monaco,Reims,0,1,monaco,reims
+2023-03-12,france,Marseille,Strasbourg,2,2,marseille,strasbourg
 2023-03-17,france,Lyon,Nantes,1,1,lyon,nantes
 2023-03-18,france,Toulouse,Lille,0,2,toulouse,lille
 2023-03-18,france,Lens,Angers,3,0,lens,angers
-2023-03-19,france,Nice,Lorient,1,1,nice,lorient
-2023-03-19,france,Troyes,Brest,2,2,troyes,brest
-2023-03-19,france,Paris Saint-Germain,Rennes,0,2,paris saint-germain,rennes
-2023-03-19,france,AC Ajaccio,Monaco,0,2,ajaccio,monaco
-2023-03-19,france,Montpellier,Clermont Foot,2,1,montpellier,clermont foot
-2023-03-19,france,Reims,Marseille,1,2,reims,marseille
 2023-03-19,france,Strasbourg,Auxerre,2,0,strasbourg,auxerre
+2023-03-19,france,Montpellier,Clermont Foot,2,1,montpellier,clermont foot
+2023-03-19,france,AC Ajaccio,Monaco,0,2,ajaccio,monaco
+2023-03-19,france,Reims,Marseille,1,2,reims,marseille
+2023-03-19,france,Troyes,Brest,2,2,troyes,brest
+2023-03-19,france,Nice,Lorient,1,1,nice,lorient
+2023-03-19,france,Paris Saint-Germain,Rennes,0,2,paris saint-germain,rennes
 2023-03-31,france,Marseille,Montpellier,1,1,marseille,montpellier
 2023-04-01,france,Auxerre,Troyes,1,0,auxerre,troyes
 2023-04-01,france,Rennes,Lens,0,1,rennes,lens
-2023-04-02,france,Brest,Toulouse,3,1,brest,toulouse
-2023-04-02,france,Nantes,Reims,0,3,nantes,reims
-2023-04-02,france,Monaco,Strasbourg,4,3,monaco,strasbourg
-2023-04-02,france,Lille,Lorient,3,1,lille,lorient
-2023-04-02,france,Angers,Nice,1,1,angers,nice
-2023-04-02,france,Paris Saint-Germain,Lyon,0,1,paris saint-germain,lyon
 2023-04-02,france,Clermont Foot,AC Ajaccio,2,1,clermont foot,ajaccio
+2023-04-02,france,Angers,Nice,1,1,angers,nice
+2023-04-02,france,Lille,Lorient,3,1,lille,lorient
+2023-04-02,france,Paris Saint-Germain,Lyon,0,1,paris saint-germain,lyon
+2023-04-02,france,Nantes,Reims,0,3,nantes,reims
+2023-04-02,france,Brest,Toulouse,3,1,brest,toulouse
+2023-04-02,france,Monaco,Strasbourg,4,3,monaco,strasbourg
 2023-04-07,france,Lens,Strasbourg,2,1,lens,strasbourg
 2023-04-08,france,Angers,Lille,1,0,angers,lille
 2023-04-08,france,Nice,Paris Saint-Germain,0,2,nice,paris saint-germain
+2023-04-09,france,Lorient,Marseille,0,0,lorient,marseille
 2023-04-09,france,Lyon,Rennes,3,1,lyon,rennes
 2023-04-09,france,AC Ajaccio,Auxerre,0,3,ajaccio,auxerre
 2023-04-09,france,Montpellier,Toulouse,1,2,montpellier,toulouse
 2023-04-09,france,Reims,Brest,1,1,reims,brest
 2023-04-09,france,Troyes,Clermont Foot,0,2,troyes,clermont foot
 2023-04-09,france,Nantes,Monaco,2,2,nantes,monaco
-2023-04-09,france,Lorient,Marseille,0,0,lorient,marseille
 2023-04-14,france,Toulouse,Lyon,1,2,toulouse,lyon
 2023-04-15,france,Rennes,Reims,3,0,rennes,reims
 2023-04-15,france,Paris Saint-Germain,Lens,3,1,paris saint-germain,lens
-2023-04-16,france,Marseille,Troyes,3,1,marseille,troyes
-2023-04-16,france,Monaco,Lorient,3,1,monaco,lorient
-2023-04-16,france,Clermont Foot,Angers,2,1,clermont foot,angers
-2023-04-16,france,Strasbourg,AC Ajaccio,3,1,strasbourg,ajaccio
-2023-04-16,france,Brest,Nice,1,0,brest,nice
 2023-04-16,france,Lille,Montpellier,2,1,lille,montpellier
 2023-04-16,france,Auxerre,Nantes,2,1,auxerre,nantes
+2023-04-16,france,Strasbourg,AC Ajaccio,3,1,strasbourg,ajaccio
+2023-04-16,france,Brest,Nice,1,0,brest,nice
+2023-04-16,france,Clermont Foot,Angers,2,1,clermont foot,angers
+2023-04-16,france,Monaco,Lorient,3,1,monaco,lorient
+2023-04-16,france,Marseille,Troyes,3,1,marseille,troyes
 2023-04-21,france,Angers,Paris Saint-Germain,1,2,angers,paris saint-germain
 2023-04-22,france,Auxerre,Lille,1,1,auxerre,lille
 2023-04-22,france,Lens,Monaco,3,0,lens,monaco
-2023-04-23,france,Montpellier,Rennes,1,0,montpellier,rennes
-2023-04-23,france,Nice,Clermont Foot,1,2,nice,clermont foot
-2023-04-23,france,Nantes,Troyes,2,2,nantes,troyes
-2023-04-23,france,Lyon,Marseille,1,2,lyon,marseille
-2023-04-23,france,AC Ajaccio,Brest,0,0,ajaccio,brest
 2023-04-23,france,Reims,Strasbourg,0,2,reims,strasbourg
+2023-04-23,france,AC Ajaccio,Brest,0,0,ajaccio,brest
+2023-04-23,france,Lyon,Marseille,1,2,lyon,marseille
 2023-04-23,france,Lorient,Toulouse,0,1,lorient,toulouse
+2023-04-23,france,Nice,Clermont Foot,1,2,nice,clermont foot
+2023-04-23,france,Montpellier,Rennes,1,0,montpellier,rennes
+2023-04-23,france,Nantes,Troyes,2,2,nantes,troyes
 2023-04-28,france,Strasbourg,Lyon,1,2,strasbourg,lyon
 2023-04-29,france,Lille,AC Ajaccio,3,0,lille,ajaccio
 2023-04-30,france,Monaco,Montpellier,0,4,monaco,montpellier
@@ -1368,9 +1368,9 @@ date,league,home,away,hg,ag,hn,an
 2023-04-30,france,Marseille,Auxerre,2,1,marseille,auxerre
 2023-05-02,france,Toulouse,Lens,0,1,toulouse,lens
 2023-05-03,france,Brest,Nantes,2,0,brest,nantes
-2023-05-06,france,Lens,Marseille,2,1,lens,marseille
-2023-05-06,france,Reims,Lille,1,0,reims,lille
 2023-05-06,france,Nice,Rennes,2,1,nice,rennes
+2023-05-06,france,Reims,Lille,1,0,reims,lille
+2023-05-06,france,Lens,Marseille,2,1,lens,marseille
 2023-05-07,france,Angers,Monaco,1,2,angers,monaco
 2023-05-07,france,AC Ajaccio,Toulouse,0,0,ajaccio,toulouse
 2023-05-07,france,Auxerre,Clermont Foot,1,1,auxerre,clermont foot
@@ -1381,23 +1381,23 @@ date,league,home,away,hg,ag,hn,an
 2023-05-12,france,Lens,Reims,2,1,lens,reims
 2023-05-13,france,Strasbourg,Nice,2,0,strasbourg,nice
 2023-05-13,france,Paris Saint-Germain,AC Ajaccio,5,0,paris saint-germain,ajaccio
-2023-05-14,france,Marseille,Angers,3,1,marseille,angers
-2023-05-14,france,Monaco,Lille,0,0,monaco,lille
-2023-05-14,france,Toulouse,Nantes,0,0,toulouse,nantes
-2023-05-14,france,Clermont Foot,Lyon,2,1,clermont foot,lyon
-2023-05-14,france,Montpellier,Lorient,1,1,montpellier,lorient
-2023-05-14,france,Brest,Auxerre,1,0,brest,auxerre
 2023-05-14,france,Rennes,Troyes,4,0,rennes,troyes
+2023-05-14,france,Brest,Auxerre,1,0,brest,auxerre
+2023-05-14,france,Montpellier,Lorient,1,1,montpellier,lorient
+2023-05-14,france,Marseille,Angers,3,1,marseille,angers
+2023-05-14,france,Toulouse,Nantes,0,0,toulouse,nantes
+2023-05-14,france,Monaco,Lille,0,0,monaco,lille
+2023-05-14,france,Clermont Foot,Lyon,2,1,clermont foot,lyon
 2023-05-19,france,Lyon,Monaco,3,1,lyon,monaco
-2023-05-20,france,Lille,Marseille,2,1,lille,marseille
 2023-05-20,france,Nantes,Montpellier,0,3,nantes,montpellier
+2023-05-20,france,Lille,Marseille,2,1,lille,marseille
+2023-05-21,france,Lorient,Lens,1,3,lorient,lens
+2023-05-21,france,Nice,Toulouse,0,0,nice,toulouse
+2023-05-21,france,Auxerre,Paris Saint-Germain,1,2,auxerre,paris saint-germain
+2023-05-21,france,Troyes,Strasbourg,1,1,troyes,strasbourg
 2023-05-21,france,AC Ajaccio,Rennes,0,5,ajaccio,rennes
 2023-05-21,france,Brest,Clermont Foot,2,1,brest,clermont foot
-2023-05-21,france,Nice,Toulouse,0,0,nice,toulouse
 2023-05-21,france,Reims,Angers,2,2,reims,angers
-2023-05-21,france,Troyes,Strasbourg,1,1,troyes,strasbourg
-2023-05-21,france,Lorient,Lens,1,3,lorient,lens
-2023-05-21,france,Auxerre,Paris Saint-Germain,1,2,auxerre,paris saint-germain
 2023-05-27,france,Angers,Troyes,2,1,angers,troyes
 2023-05-27,france,Clermont Foot,Lorient,2,0,clermont foot,lorient
 2023-05-27,france,Lens,AC Ajaccio,3,0,lens,ajaccio
@@ -1408,25 +1408,25 @@ date,league,home,away,hg,ag,hn,an
 2023-05-27,france,Rennes,Monaco,2,0,rennes,monaco
 2023-05-27,france,Strasbourg,Paris Saint-Germain,1,1,strasbourg,paris saint-germain
 2023-05-27,france,Toulouse,Auxerre,1,1,toulouse,auxerre
-2023-06-03,france,Reims,Montpellier,1,3,reims,montpellier
-2023-06-03,france,Paris Saint-Germain,Clermont Foot,2,3,paris saint-germain,clermont foot
-2023-06-03,france,Nice,Lyon,3,1,nice,lyon
-2023-06-03,france,Nantes,Angers,1,0,nantes,angers
-2023-06-03,france,Troyes,Lille,1,1,troyes,lille
-2023-06-03,france,Lorient,Strasbourg,2,1,lorient,strasbourg
-2023-06-03,france,Brest,Rennes,1,2,brest,rennes
-2023-06-03,france,Auxerre,Lens,1,3,auxerre,lens
 2023-06-03,france,AC Ajaccio,Marseille,1,0,ajaccio,marseille
+2023-06-03,france,Auxerre,Lens,1,3,auxerre,lens
+2023-06-03,france,Brest,Rennes,1,2,brest,rennes
+2023-06-03,france,Lorient,Strasbourg,2,1,lorient,strasbourg
 2023-06-03,france,Monaco,Toulouse,1,2,monaco,toulouse
+2023-06-03,france,Nantes,Angers,1,0,nantes,angers
+2023-06-03,france,Nice,Lyon,3,1,nice,lyon
+2023-06-03,france,Paris Saint-Germain,Clermont Foot,2,3,paris saint-germain,clermont foot
+2023-06-03,france,Reims,Montpellier,1,3,reims,montpellier
+2023-06-03,france,Troyes,Lille,1,1,troyes,lille
 2023-08-11,france,Nice,Lille,1,1,nice,lille
 2023-08-12,france,Marseille,Reims,2,1,marseille,reims
 2023-08-12,france,Paris Saint-Germain,Lorient,0,0,paris saint-germain,lorient
-2023-08-13,france,Rennes,Metz,5,1,rennes,metz
-2023-08-13,france,Nantes,Toulouse,1,2,nantes,toulouse
-2023-08-13,france,Strasbourg,Lyon,2,1,strasbourg,lyon
+2023-08-13,france,Brest,Lens,3,2,brest,lens
 2023-08-13,france,Clermont Foot,Monaco,2,4,clermont foot,monaco
 2023-08-13,france,Montpellier,Le Havre,2,2,montpellier,le havre
-2023-08-13,france,Brest,Lens,3,2,brest,lens
+2023-08-13,france,Nantes,Toulouse,1,2,nantes,toulouse
+2023-08-13,france,Rennes,Metz,5,1,rennes,metz
+2023-08-13,france,Strasbourg,Lyon,2,1,strasbourg,lyon
 2023-08-18,france,Metz,Marseille,2,2,metz,marseille
 2023-08-19,france,Lyon,Montpellier,1,4,lyon,montpellier
 2023-08-19,france,Toulouse,Paris Saint-Germain,1,1,toulouse,paris saint-germain
@@ -1439,21 +1439,21 @@ date,league,home,away,hg,ag,hn,an
 2023-08-25,france,Nantes,Monaco,3,3,nantes,monaco
 2023-08-26,france,Marseille,Brest,2,0,marseille,brest
 2023-08-26,france,Paris Saint-Germain,Lens,3,1,paris saint-germain,lens
-2023-08-27,france,Strasbourg,Toulouse,2,0,strasbourg,toulouse
 2023-08-27,france,Rennes,Le Havre,2,2,rennes,le havre
+2023-08-27,france,Clermont Foot,Metz,0,1,clermont foot,metz
+2023-08-27,france,Montpellier,Reims,1,3,montpellier,reims
+2023-08-27,france,Strasbourg,Toulouse,2,0,strasbourg,toulouse
 2023-08-27,france,Lorient,Lille,4,1,lorient,lille
 2023-08-27,france,Nice,Lyon,0,0,nice,lyon
-2023-08-27,france,Montpellier,Reims,1,3,montpellier,reims
-2023-08-27,france,Clermont Foot,Metz,0,1,clermont foot,metz
 2023-09-01,france,Nantes,Marseille,1,1,nantes,marseille
 2023-09-02,france,Brest,Rennes,0,0,brest,rennes
 2023-09-02,france,Monaco,Lens,3,0,monaco,lens
-2023-09-03,france,Nice,Strasbourg,2,0,nice,strasbourg
-2023-09-03,france,Metz,Reims,2,2,metz,reims
-2023-09-03,france,Lyon,Paris Saint-Germain,1,4,lyon,paris saint-germain
-2023-09-03,france,Le Havre,Lorient,3,0,le havre,lorient
 2023-09-03,france,Toulouse,Clermont Foot,2,2,toulouse,clermont foot
+2023-09-03,france,Le Havre,Lorient,3,0,le havre,lorient
 2023-09-03,france,Lille,Montpellier,1,0,lille,montpellier
+2023-09-03,france,Metz,Reims,2,2,metz,reims
+2023-09-03,france,Nice,Strasbourg,2,0,nice,strasbourg
+2023-09-03,france,Lyon,Paris Saint-Germain,1,4,lyon,paris saint-germain
 2023-09-15,france,Paris Saint-Germain,Nice,2,3,paris saint-germain,nice
 2023-09-16,france,Rennes,Lille,2,2,rennes,lille
 2023-09-16,france,Lens,Metz,0,1,lens,metz
@@ -1464,8 +1464,8 @@ date,league,home,away,hg,ag,hn,an
 2023-09-17,france,Marseille,Toulouse,0,0,marseille,toulouse
 2023-09-17,france,Lyon,Le Havre,0,0,lyon,le havre
 2023-09-22,france,Monaco,Nice,0,1,monaco,nice
-2023-09-23,france,Brest,Lyon,1,0,brest,lyon
 2023-09-23,france,Nantes,Lorient,5,3,nantes,lorient
+2023-09-23,france,Brest,Lyon,1,0,brest,lyon
 2023-09-24,france,Metz,Strasbourg,0,1,metz,strasbourg
 2023-09-24,france,Le Havre,Clermont Foot,2,1,le havre,clermont foot
 2023-09-24,france,Lens,Toulouse,2,1,lens,toulouse
@@ -1475,20 +1475,20 @@ date,league,home,away,hg,ag,hn,an
 2023-09-29,france,Strasbourg,Lens,0,1,strasbourg,lens
 2023-09-30,france,Clermont Foot,Paris Saint-Germain,0,0,clermont foot,paris saint-germain
 2023-09-30,france,Monaco,Marseille,3,2,monaco,marseille
+2023-10-01,france,Reims,Lyon,2,0,reims,lyon
+2023-10-01,france,Le Havre,Lille,0,2,le havre,lille
+2023-10-01,france,Nice,Brest,0,0,nice,brest
 2023-10-01,france,Toulouse,Metz,3,0,toulouse,metz
 2023-10-01,france,Lorient,Montpellier,0,3,lorient,montpellier
 2023-10-01,france,Rennes,Nantes,3,1,rennes,nantes
-2023-10-01,france,Nice,Brest,0,0,nice,brest
-2023-10-01,france,Le Havre,Lille,0,2,le havre,lille
-2023-10-01,france,Reims,Lyon,2,0,reims,lyon
 2023-10-06,france,Strasbourg,Nantes,1,2,strasbourg,nantes
 2023-10-07,france,Metz,Nice,0,1,metz,nice
 2023-10-07,france,Reims,Monaco,1,3,reims,monaco
+2023-10-08,france,Marseille,Le Havre,3,0,marseille,le havre
+2023-10-08,france,Rennes,Paris Saint-Germain,1,3,rennes,paris saint-germain
+2023-10-08,france,Brest,Toulouse,1,1,brest,toulouse
 2023-10-08,france,Lens,Lille,1,1,lens,lille
 2023-10-08,france,Lyon,Lorient,3,3,lyon,lorient
-2023-10-08,france,Rennes,Paris Saint-Germain,1,3,rennes,paris saint-germain
-2023-10-08,france,Marseille,Le Havre,3,0,marseille,le havre
-2023-10-08,france,Brest,Toulouse,1,1,brest,toulouse
 2023-10-20,france,Le Havre,Lens,0,0,le havre,lens
 2023-10-21,france,Paris Saint-Germain,Strasbourg,3,0,paris saint-germain,strasbourg
 2023-10-21,france,Nice,Marseille,1,0,nice,marseille
@@ -1499,8 +1499,8 @@ date,league,home,away,hg,ag,hn,an
 2023-10-22,france,Monaco,Metz,2,1,monaco,metz
 2023-10-22,france,Lyon,Clermont Foot,1,2,lyon,clermont foot
 2023-10-27,france,Clermont Foot,Nice,0,1,clermont foot,nice
-2023-10-28,france,Lens,Nantes,4,0,lens,nantes
 2023-10-28,france,Reims,Lorient,1,0,reims,lorient
+2023-10-28,france,Lens,Nantes,4,0,lens,nantes
 2023-10-29,france,Brest,Paris Saint-Germain,2,3,brest,paris saint-germain
 2023-10-29,france,Lille,Monaco,2,0,lille,monaco
 2023-10-29,france,Metz,Le Havre,0,0,metz,le havre
@@ -1509,12 +1509,12 @@ date,league,home,away,hg,ag,hn,an
 2023-11-03,france,Paris Saint-Germain,Montpellier,3,0,paris saint-germain,montpellier
 2023-11-04,france,Lorient,Lens,0,0,lorient,lens
 2023-11-04,france,Marseille,Lille,0,0,marseille,lille
-2023-11-05,france,Monaco,Brest,2,0,monaco,brest
-2023-11-05,france,Toulouse,Le Havre,1,2,toulouse,le havre
-2023-11-05,france,Nice,Rennes,2,0,nice,rennes
-2023-11-05,france,Strasbourg,Clermont Foot,0,0,strasbourg,clermont foot
 2023-11-05,france,Lyon,Metz,1,1,lyon,metz
 2023-11-05,france,Nantes,Reims,0,1,nantes,reims
+2023-11-05,france,Strasbourg,Clermont Foot,0,0,strasbourg,clermont foot
+2023-11-05,france,Toulouse,Le Havre,1,2,toulouse,le havre
+2023-11-05,france,Monaco,Brest,2,0,monaco,brest
+2023-11-05,france,Nice,Rennes,2,0,nice,rennes
 2023-11-10,france,Montpellier,Nice,0,0,montpellier,nice
 2023-11-11,france,Reims,Paris Saint-Germain,0,3,reims,paris saint-germain
 2023-11-11,france,Le Havre,Monaco,0,0,le havre,monaco
@@ -1536,32 +1536,32 @@ date,league,home,away,hg,ag,hn,an
 2023-12-01,france,Reims,Strasbourg,2,1,reims,strasbourg
 2023-12-02,france,Lens,Lyon,3,2,lens,lyon
 2023-12-02,france,Nantes,Nice,1,0,nantes,nice
-2023-12-03,france,Marseille,Rennes,2,0,marseille,rennes
-2023-12-03,france,Lille,Metz,2,0,lille,metz
-2023-12-03,france,Toulouse,Lorient,1,1,toulouse,lorient
-2023-12-03,france,Monaco,Montpellier,2,0,monaco,montpellier
-2023-12-03,france,Brest,Clermont Foot,3,0,brest,clermont foot
 2023-12-03,france,Le Havre,Paris Saint-Germain,0,2,le havre,paris saint-germain
+2023-12-03,france,Brest,Clermont Foot,3,0,brest,clermont foot
+2023-12-03,france,Monaco,Montpellier,2,0,monaco,montpellier
+2023-12-03,france,Toulouse,Lorient,1,1,toulouse,lorient
+2023-12-03,france,Lille,Metz,2,0,lille,metz
+2023-12-03,france,Marseille,Rennes,2,0,marseille,rennes
 2023-12-06,france,Marseille,Lyon,3,0,marseille,lyon
 2023-12-07,france,Brest,Strasbourg,1,1,brest,strasbourg
 2023-12-08,france,Montpellier,Lens,0,0,montpellier,lens
 2023-12-09,france,Rennes,Monaco,1,2,rennes,monaco
 2023-12-09,france,Paris Saint-Germain,Nantes,2,1,paris saint-germain,nantes
-2023-12-10,france,Strasbourg,Le Havre,2,1,strasbourg,le havre
-2023-12-10,france,Lorient,Marseille,2,4,lorient,marseille
-2023-12-10,france,Lyon,Toulouse,3,0,lyon,toulouse
-2023-12-10,france,Nice,Reims,2,1,nice,reims
-2023-12-10,france,Metz,Brest,0,1,metz,brest
 2023-12-10,france,Clermont Foot,Lille,0,0,clermont foot,lille
+2023-12-10,france,Metz,Brest,0,1,metz,brest
+2023-12-10,france,Nice,Reims,2,1,nice,reims
+2023-12-10,france,Lorient,Marseille,2,4,lorient,marseille
+2023-12-10,france,Strasbourg,Le Havre,2,1,strasbourg,le havre
+2023-12-10,france,Lyon,Toulouse,3,0,lyon,toulouse
 2023-12-15,france,Monaco,Lyon,0,1,monaco,lyon
 2023-12-16,france,Le Havre,Nice,3,1,le havre,nice
 2023-12-16,france,Lens,Reims,2,0,lens,reims
-2023-12-17,france,Marseille,Clermont Foot,2,1,marseille,clermont foot
-2023-12-17,france,Toulouse,Rennes,0,0,toulouse,rennes
-2023-12-17,france,Lille,Paris Saint-Germain,1,1,lille,paris saint-germain
-2023-12-17,france,Lorient,Strasbourg,1,2,lorient,strasbourg
 2023-12-17,france,Nantes,Brest,0,2,nantes,brest
+2023-12-17,france,Lorient,Strasbourg,1,2,lorient,strasbourg
 2023-12-17,france,Metz,Montpellier,0,1,metz,montpellier
+2023-12-17,france,Toulouse,Rennes,0,0,toulouse,rennes
+2023-12-17,france,Marseille,Clermont Foot,2,1,marseille,clermont foot
+2023-12-17,france,Lille,Paris Saint-Germain,1,1,lille,paris saint-germain
 2023-12-20,france,Clermont Foot,Rennes,1,3,clermont foot,rennes
 2023-12-20,france,Reims,Le Havre,1,0,reims,le havre
 2023-12-20,france,Nice,Lens,2,0,nice,lens
@@ -1583,33 +1583,33 @@ date,league,home,away,hg,ag,hn,an
 2024-01-26,france,Lyon,Rennes,2,3,lyon,rennes
 2024-01-27,france,Nice,Metz,1,0,nice,metz
 2024-01-27,france,Marseille,Monaco,2,2,marseille,monaco
-2024-01-28,france,Paris Saint-Germain,Brest,2,2,paris saint-germain,brest
-2024-01-28,france,Toulouse,Lens,0,2,toulouse,lens
-2024-01-28,france,Reims,Nantes,0,0,reims,nantes
-2024-01-28,france,Lorient,Le Havre,3,3,lorient,le havre
-2024-01-28,france,Clermont Foot,Strasbourg,1,1,clermont foot,strasbourg
 2024-01-28,france,Montpellier,Lille,0,0,montpellier,lille
+2024-01-28,france,Clermont Foot,Strasbourg,1,1,clermont foot,strasbourg
+2024-01-28,france,Lorient,Le Havre,3,3,lorient,le havre
+2024-01-28,france,Reims,Nantes,0,0,reims,nantes
+2024-01-28,france,Toulouse,Lens,0,2,toulouse,lens
+2024-01-28,france,Paris Saint-Germain,Brest,2,2,paris saint-germain,brest
 2024-02-02,france,Strasbourg,Paris Saint-Germain,1,2,strasbourg,paris saint-germain
 2024-02-03,france,Rennes,Montpellier,2,1,rennes,montpellier
 2024-02-03,france,Nantes,Lens,0,1,nantes,lens
-2024-02-04,france,Brest,Nice,0,0,brest,nice
-2024-02-04,france,Reims,Toulouse,2,3,reims,toulouse
-2024-02-04,france,Lyon,Marseille,1,0,lyon,marseille
+2024-02-04,france,Monaco,Le Havre,1,1,monaco,le havre
 2024-02-04,france,Lille,Clermont Foot,4,0,lille,clermont foot
 2024-02-04,france,Metz,Lorient,1,2,metz,lorient
-2024-02-04,france,Monaco,Le Havre,1,1,monaco,le havre
+2024-02-04,france,Reims,Toulouse,2,3,reims,toulouse
+2024-02-04,france,Brest,Nice,0,0,brest,nice
+2024-02-04,france,Lyon,Marseille,1,0,lyon,marseille
 2024-02-09,france,Marseille,Metz,1,1,marseille,metz
 2024-02-10,france,Lens,Strasbourg,3,1,lens,strasbourg
 2024-02-10,france,Paris Saint-Germain,Lille,3,1,paris saint-germain,lille
+2024-02-11,france,Montpellier,Lyon,1,2,montpellier,lyon
 2024-02-11,france,Nice,Monaco,2,3,nice,monaco
 2024-02-11,france,Le Havre,Rennes,0,1,le havre,rennes
 2024-02-11,france,Clermont Foot,Brest,1,1,clermont foot,brest
 2024-02-11,france,Lorient,Reims,2,0,lorient,reims
 2024-02-11,france,Toulouse,Nantes,1,2,toulouse,nantes
-2024-02-11,france,Montpellier,Lyon,1,2,montpellier,lyon
 2024-02-16,france,Lyon,Nice,1,0,lyon,nice
-2024-02-17,france,Nantes,Paris Saint-Germain,0,2,nantes,paris saint-germain
 2024-02-17,france,Lille,Le Havre,3,0,lille,le havre
+2024-02-17,france,Nantes,Paris Saint-Germain,0,2,nantes,paris saint-germain
 2024-02-18,france,Strasbourg,Lorient,1,3,strasbourg,lorient
 2024-02-18,france,Monaco,Toulouse,1,2,monaco,toulouse
 2024-02-18,france,Montpellier,Metz,3,0,montpellier,metz
@@ -1617,22 +1617,22 @@ date,league,home,away,hg,ag,hn,an
 2024-02-18,france,Reims,Lens,1,1,reims,lens
 2024-02-18,france,Brest,Marseille,1,0,brest,marseille
 2024-02-23,france,Metz,Lyon,1,2,metz,lyon
-2024-02-24,france,Strasbourg,Brest,0,3,strasbourg,brest
 2024-02-24,france,Lorient,Nantes,0,1,lorient,nantes
+2024-02-24,france,Strasbourg,Brest,0,3,strasbourg,brest
+2024-02-25,france,Lens,Monaco,2,3,lens,monaco
+2024-02-25,france,Le Havre,Reims,1,2,le havre,reims
+2024-02-25,france,Nice,Clermont Foot,0,0,nice,clermont foot
 2024-02-25,france,Toulouse,Lille,3,1,toulouse,lille
 2024-02-25,france,Paris Saint-Germain,Rennes,1,1,paris saint-germain,rennes
 2024-02-25,france,Marseille,Montpellier,4,1,marseille,montpellier
-2024-02-25,france,Nice,Clermont Foot,0,0,nice,clermont foot
-2024-02-25,france,Le Havre,Reims,1,2,le havre,reims
-2024-02-25,france,Lens,Monaco,2,3,lens,monaco
 2024-03-01,france,Monaco,Paris Saint-Germain,0,0,monaco,paris saint-germain
 2024-03-02,france,Reims,Lille,0,1,reims,lille
 2024-03-02,france,Clermont Foot,Marseille,1,5,clermont foot,marseille
+2024-03-03,france,Toulouse,Nice,2,1,toulouse,nice
+2024-03-03,france,Rennes,Lorient,1,2,rennes,lorient
+2024-03-03,france,Brest,Le Havre,1,0,brest,le havre
 2024-03-03,france,Nantes,Metz,0,2,nantes,metz
 2024-03-03,france,Montpellier,Strasbourg,2,2,montpellier,strasbourg
-2024-03-03,france,Rennes,Lorient,1,2,rennes,lorient
-2024-03-03,france,Toulouse,Nice,2,1,toulouse,nice
-2024-03-03,france,Brest,Le Havre,1,0,brest,le havre
 2024-03-03,france,Lyon,Lens,0,3,lyon,lens
 2024-03-08,france,Nice,Montpellier,1,2,nice,montpellier
 2024-03-09,france,Lorient,Lyon,0,2,lorient,lyon
@@ -1646,30 +1646,30 @@ date,league,home,away,hg,ag,hn,an
 2024-03-15,france,Toulouse,Lyon,2,3,toulouse,lyon
 2024-03-16,france,Nantes,Strasbourg,1,3,nantes,strasbourg
 2024-03-16,france,Lens,Nice,1,3,lens,nice
+2024-03-17,france,Brest,Lille,1,1,brest,lille
+2024-03-17,france,Clermont Foot,Le Havre,2,1,clermont foot,le havre
+2024-03-17,france,Monaco,Lorient,2,2,monaco,lorient
 2024-03-17,france,Reims,Metz,2,1,reims,metz
 2024-03-17,france,Rennes,Marseille,2,0,rennes,marseille
 2024-03-17,france,Montpellier,Paris Saint-Germain,2,6,montpellier,paris saint-germain
-2024-03-17,france,Monaco,Lorient,2,2,monaco,lorient
-2024-03-17,france,Clermont Foot,Le Havre,2,1,clermont foot,le havre
-2024-03-17,france,Brest,Lille,1,1,brest,lille
 2024-03-29,france,Lille,Lens,2,1,lille,lens
 2024-03-30,france,Metz,Monaco,2,5,metz,monaco
 2024-03-30,france,Lyon,Reims,1,1,lyon,reims
-2024-03-31,france,Marseille,Paris Saint-Germain,0,2,marseille,paris saint-germain
-2024-03-31,france,Strasbourg,Rennes,2,0,strasbourg,rennes
-2024-03-31,france,Nice,Nantes,1,2,nice,nantes
-2024-03-31,france,Le Havre,Montpellier,0,2,le havre,montpellier
 2024-03-31,france,Lorient,Brest,0,1,lorient,brest
 2024-03-31,france,Clermont Foot,Toulouse,0,3,clermont foot,toulouse
+2024-03-31,france,Le Havre,Montpellier,0,2,le havre,montpellier
+2024-03-31,france,Nice,Nantes,1,2,nice,nantes
+2024-03-31,france,Strasbourg,Rennes,2,0,strasbourg,rennes
+2024-03-31,france,Marseille,Paris Saint-Germain,0,2,marseille,paris saint-germain
 2024-04-05,france,Lille,Marseille,3,1,lille,marseille
 2024-04-06,france,Lens,Le Havre,1,1,lens,le havre
 2024-04-06,france,Paris Saint-Germain,Clermont Foot,1,1,paris saint-germain,clermont foot
-2024-04-07,france,Monaco,Rennes,1,0,monaco,rennes
-2024-04-07,france,Toulouse,Strasbourg,0,0,toulouse,strasbourg
-2024-04-07,france,Nantes,Lyon,1,3,nantes,lyon
-2024-04-07,france,Montpellier,Lorient,2,0,montpellier,lorient
 2024-04-07,france,Brest,Metz,4,3,brest,metz
+2024-04-07,france,Montpellier,Lorient,2,0,montpellier,lorient
 2024-04-07,france,Reims,Nice,0,0,reims,nice
+2024-04-07,france,Toulouse,Strasbourg,0,0,toulouse,strasbourg
+2024-04-07,france,Monaco,Rennes,1,0,monaco,rennes
+2024-04-07,france,Nantes,Lyon,1,3,nantes,lyon
 2024-04-12,france,Metz,Lens,2,1,metz,lens
 2024-04-13,france,Strasbourg,Reims,3,1,strasbourg,reims
 2024-04-13,france,Rennes,Toulouse,1,2,rennes,toulouse
@@ -1679,24 +1679,24 @@ date,league,home,away,hg,ag,hn,an
 2024-04-19,france,Nice,Lorient,3,0,nice,lorient
 2024-04-20,france,Nantes,Rennes,0,3,nantes,rennes
 2024-04-20,france,Lens,Clermont Foot,1,0,lens,clermont foot
-2024-04-21,france,Paris Saint-Germain,Lyon,4,1,paris saint-germain,lyon
-2024-04-21,france,Toulouse,Marseille,2,2,toulouse,marseille
-2024-04-21,france,Brest,Monaco,0,2,brest,monaco
-2024-04-21,france,Reims,Montpellier,1,2,reims,montpellier
-2024-04-21,france,Lille,Strasbourg,1,0,lille,strasbourg
 2024-04-21,france,Le Havre,Metz,0,1,le havre,metz
+2024-04-21,france,Lille,Strasbourg,1,0,lille,strasbourg
+2024-04-21,france,Reims,Montpellier,1,2,reims,montpellier
+2024-04-21,france,Brest,Monaco,0,2,brest,monaco
+2024-04-21,france,Toulouse,Marseille,2,2,toulouse,marseille
+2024-04-21,france,Paris Saint-Germain,Lyon,4,1,paris saint-germain,lyon
 2024-04-24,france,Lorient,Paris Saint-Germain,1,4,lorient,paris saint-germain
 2024-04-24,france,Marseille,Nice,2,2,marseille,nice
 2024-04-24,france,Monaco,Lille,1,0,monaco,lille
 2024-04-26,france,Montpellier,Nantes,1,1,montpellier,nantes
 2024-04-27,france,Paris Saint-Germain,Le Havre,3,3,paris saint-germain,le havre
-2024-04-28,france,Marseille,Lens,2,1,marseille,lens
-2024-04-28,france,Lyon,Monaco,3,2,lyon,monaco
-2024-04-28,france,Rennes,Brest,4,5,rennes,brest
-2024-04-28,france,Strasbourg,Nice,1,3,strasbourg,nice
-2024-04-28,france,Lorient,Toulouse,1,2,lorient,toulouse
-2024-04-28,france,Clermont Foot,Reims,4,1,clermont foot,reims
 2024-04-28,france,Metz,Lille,1,2,metz,lille
+2024-04-28,france,Clermont Foot,Reims,4,1,clermont foot,reims
+2024-04-28,france,Lorient,Toulouse,1,2,lorient,toulouse
+2024-04-28,france,Strasbourg,Nice,1,3,strasbourg,nice
+2024-04-28,france,Rennes,Brest,4,5,rennes,brest
+2024-04-28,france,Lyon,Monaco,3,2,lyon,monaco
+2024-04-28,france,Marseille,Lens,2,1,marseille,lens
 2024-05-03,france,Toulouse,Montpellier,1,2,toulouse,montpellier
 2024-05-03,france,Lens,Lorient,2,0,lens,lorient
 2024-05-04,france,Le Havre,Strasbourg,3,1,le havre,strasbourg
@@ -1704,8 +1704,8 @@ date,league,home,away,hg,ag,hn,an
 2024-05-04,france,Metz,Rennes,2,3,metz,rennes
 2024-05-04,france,Brest,Nantes,0,0,brest,nantes
 2024-05-06,france,Lille,Lyon,3,4,lille,lyon
-2024-05-10,france,Nice,Le Havre,1,0,nice,le havre
 2024-05-10,france,Brest,Reims,1,1,brest,reims
+2024-05-10,france,Nice,Le Havre,1,0,nice,le havre
 2024-05-12,france,Clermont Foot,Lyon,0,1,clermont foot,lyon
 2024-05-12,france,Marseille,Lorient,3,1,marseille,lorient
 2024-05-12,france,Montpellier,Monaco,0,2,montpellier,monaco
@@ -1715,33 +1715,33 @@ date,league,home,away,hg,ag,hn,an
 2024-05-12,france,Strasbourg,Metz,2,1,strasbourg,metz
 2024-05-15,france,Nice,Paris Saint-Germain,1,2,nice,paris saint-germain
 2024-05-15,france,Reims,Marseille,1,0,reims,marseille
-2024-05-19,france,Lyon,Strasbourg,2,1,lyon,strasbourg
-2024-05-19,france,Le Havre,Marseille,1,2,le havre,marseille
-2024-05-19,france,Monaco,Nantes,4,0,monaco,nantes
-2024-05-19,france,Metz,Paris Saint-Germain,0,2,metz,paris saint-germain
-2024-05-19,france,Reims,Rennes,2,1,reims,rennes
-2024-05-19,france,Lorient,Clermont Foot,5,0,lorient,clermont foot
-2024-05-19,france,Lille,Nice,2,2,lille,nice
-2024-05-19,france,Toulouse,Brest,0,3,toulouse,brest
 2024-05-19,france,Lens,Montpellier,2,2,lens,montpellier
+2024-05-19,france,Toulouse,Brest,0,3,toulouse,brest
+2024-05-19,france,Lille,Nice,2,2,lille,nice
+2024-05-19,france,Lorient,Clermont Foot,5,0,lorient,clermont foot
+2024-05-19,france,Le Havre,Marseille,1,2,le havre,marseille
+2024-05-19,france,Metz,Paris Saint-Germain,0,2,metz,paris saint-germain
+2024-05-19,france,Monaco,Nantes,4,0,monaco,nantes
+2024-05-19,france,Lyon,Strasbourg,2,1,lyon,strasbourg
+2024-05-19,france,Reims,Rennes,2,1,reims,rennes
 2024-08-16,france,Le Havre,Paris Saint-Germain,1,4,le havre,paris saint-germain
-2024-08-17,france,Reims,Lille,0,2,reims,lille
 2024-08-17,france,Brest,Marseille,1,5,brest,marseille
+2024-08-17,france,Reims,Lille,0,2,reims,lille
 2024-08-17,france,Monaco,Saint-Étienne,1,0,monaco,saint-etienne
-2024-08-18,france,Rennes,Lyon,3,0,rennes,lyon
-2024-08-18,france,Montpellier,Strasbourg,1,1,montpellier,strasbourg
+2024-08-18,france,Auxerre,Nice,2,1,auxerre,nice
 2024-08-18,france,Toulouse,Nantes,0,0,toulouse,nantes
 2024-08-18,france,Angers,Lens,0,1,angers,lens
-2024-08-18,france,Auxerre,Nice,2,1,auxerre,nice
+2024-08-18,france,Montpellier,Strasbourg,1,1,montpellier,strasbourg
+2024-08-18,france,Rennes,Lyon,3,0,rennes,lyon
 2024-08-23,france,Paris Saint-Germain,Montpellier,6,0,paris saint-germain,montpellier
 2024-08-24,france,Lyon,Monaco,0,2,lyon,monaco
 2024-08-24,france,Lille,Angers,2,0,lille,angers
 2024-08-24,france,Saint-Étienne,Le Havre,0,2,saint-etienne,le havre
+2024-08-25,france,Lens,Brest,2,0,lens,brest
+2024-08-25,france,Marseille,Reims,2,2,marseille,reims
+2024-08-25,france,Nantes,Auxerre,2,0,nantes,auxerre
 2024-08-25,france,Strasbourg,Rennes,3,1,strasbourg,rennes
 2024-08-25,france,Nice,Toulouse,1,1,nice,toulouse
-2024-08-25,france,Marseille,Reims,2,2,marseille,reims
-2024-08-25,france,Lens,Brest,2,0,lens,brest
-2024-08-25,france,Nantes,Auxerre,2,0,nantes,auxerre
 2024-08-30,france,Lyon,Strasbourg,4,3,lyon,strasbourg
 2024-08-31,france,Brest,Saint-Étienne,4,0,brest,saint-etienne
 2024-08-31,france,Montpellier,Nantes,1,3,montpellier,nantes
@@ -1752,9 +1752,9 @@ date,league,home,away,hg,ag,hn,an
 2024-09-01,france,Reims,Rennes,2,1,reims,rennes
 2024-09-01,france,Lille,Paris Saint-Germain,1,3,lille,paris saint-germain
 2024-09-13,france,Saint-Étienne,Lille,1,0,saint-etienne,lille
-2024-09-14,france,Auxerre,Monaco,0,3,auxerre,monaco
 2024-09-14,france,Paris Saint-Germain,Brest,3,1,paris saint-germain,brest
 2024-09-14,france,Marseille,Nice,2,0,marseille,nice
+2024-09-14,france,Auxerre,Monaco,0,3,auxerre,monaco
 2024-09-15,france,Rennes,Montpellier,3,0,rennes,montpellier
 2024-09-15,france,Nantes,Reims,1,2,nantes,reims
 2024-09-15,france,Strasbourg,Angers,1,1,strasbourg,angers
@@ -1764,19 +1764,19 @@ date,league,home,away,hg,ag,hn,an
 2024-09-21,france,Lille,Strasbourg,3,3,lille,strasbourg
 2024-09-21,france,Rennes,Lens,1,1,rennes,lens
 2024-09-21,france,Reims,Paris Saint-Germain,1,1,reims,paris saint-germain
-2024-09-22,france,Lyon,Marseille,2,3,lyon,marseille
 2024-09-22,france,Brest,Toulouse,2,0,brest,toulouse
-2024-09-22,france,Monaco,Le Havre,3,1,monaco,le havre
-2024-09-22,france,Angers,Nantes,1,1,angers,nantes
 2024-09-22,france,Montpellier,Auxerre,3,2,montpellier,auxerre
+2024-09-22,france,Angers,Nantes,1,1,angers,nantes
+2024-09-22,france,Lyon,Marseille,2,3,lyon,marseille
+2024-09-22,france,Monaco,Le Havre,3,1,monaco,le havre
 2024-09-27,france,Auxerre,Brest,3,0,auxerre,brest
 2024-09-27,france,Paris Saint-Germain,Rennes,3,1,paris saint-germain,rennes
+2024-09-28,france,Le Havre,Lille,0,3,le havre,lille
 2024-09-28,france,Monaco,Montpellier,2,1,monaco,montpellier
 2024-09-28,france,Lens,Nice,0,0,lens,nice
-2024-09-28,france,Le Havre,Lille,0,3,le havre,lille
-2024-09-29,france,Angers,Reims,1,3,angers,reims
 2024-09-29,france,Nantes,Saint-Étienne,2,2,nantes,saint-etienne
 2024-09-29,france,Toulouse,Lyon,1,2,toulouse,lyon
+2024-09-29,france,Angers,Reims,1,3,angers,reims
 2024-09-29,france,Strasbourg,Marseille,1,0,strasbourg,marseille
 2024-10-04,france,Marseille,Angers,1,1,marseille,angers
 2024-10-05,france,Saint-Étienne,Auxerre,3,1,saint-etienne,auxerre
@@ -1788,9 +1788,9 @@ date,league,home,away,hg,ag,hn,an
 2024-10-06,france,Strasbourg,Lens,2,2,strasbourg,lens
 2024-10-06,france,Nice,Paris Saint-Germain,1,1,nice,paris saint-germain
 2024-10-18,france,Monaco,Lille,0,0,monaco,lille
-2024-10-19,france,Saint-Étienne,Lens,0,2,saint-etienne,lens
 2024-10-19,france,Paris Saint-Germain,Strasbourg,4,2,paris saint-germain,strasbourg
 2024-10-19,france,Brest,Rennes,1,1,brest,rennes
+2024-10-19,france,Saint-Étienne,Lens,0,2,saint-etienne,lens
 2024-10-20,france,Le Havre,Lyon,0,4,le havre,lyon
 2024-10-20,france,Auxerre,Reims,2,1,auxerre,reims
 2024-10-20,france,Nantes,Nice,1,1,nantes,nice
@@ -1800,11 +1800,11 @@ date,league,home,away,hg,ag,hn,an
 2024-10-26,france,Angers,Saint-Étienne,4,2,angers,saint-etienne
 2024-10-26,france,Reims,Brest,1,2,reims,brest
 2024-10-26,france,Lens,Lille,0,2,lens,lille
-2024-10-27,france,Marseille,Paris Saint-Germain,0,3,marseille,paris saint-germain
-2024-10-27,france,Strasbourg,Nantes,3,1,strasbourg,nantes
-2024-10-27,france,Nice,Monaco,2,1,nice,monaco
-2024-10-27,france,Montpellier,Toulouse,0,3,montpellier,toulouse
 2024-10-27,france,Lyon,Auxerre,2,2,lyon,auxerre
+2024-10-27,france,Montpellier,Toulouse,0,3,montpellier,toulouse
+2024-10-27,france,Nice,Monaco,2,1,nice,monaco
+2024-10-27,france,Strasbourg,Nantes,3,1,strasbourg,nantes
+2024-10-27,france,Marseille,Paris Saint-Germain,0,3,marseille,paris saint-germain
 2024-11-01,france,Monaco,Angers,0,1,monaco,angers
 2024-11-01,france,Lille,Lyon,1,1,lille,lyon
 2024-11-02,france,Paris Saint-Germain,Lens,1,0,paris saint-germain,lens
@@ -1825,9 +1825,9 @@ date,league,home,away,hg,ag,hn,an
 2024-11-10,france,Lyon,Saint-Étienne,1,0,lyon,saint-etienne
 2024-11-22,france,Monaco,Brest,3,2,monaco,brest
 2024-11-22,france,Paris Saint-Germain,Toulouse,3,0,paris saint-germain,toulouse
-2024-11-23,france,Reims,Lyon,1,1,reims,lyon
-2024-11-23,france,Saint-Étienne,Montpellier,1,0,saint-etienne,montpellier
 2024-11-23,france,Lens,Marseille,1,3,lens,marseille
+2024-11-23,france,Saint-Étienne,Montpellier,1,0,saint-etienne,montpellier
+2024-11-23,france,Reims,Lyon,1,1,reims,lyon
 2024-11-24,france,Lille,Rennes,1,0,lille,rennes
 2024-11-24,france,Auxerre,Angers,1,0,auxerre,angers
 2024-11-24,france,Nantes,Le Havre,0,2,nantes,le havre
@@ -1836,11 +1836,11 @@ date,league,home,away,hg,ag,hn,an
 2024-11-30,france,Rennes,Saint-Étienne,5,0,rennes,saint-etienne
 2024-11-30,france,Brest,Strasbourg,3,1,brest,strasbourg
 2024-11-30,france,Paris Saint-Germain,Nantes,1,1,paris saint-germain,nantes
-2024-12-01,france,Marseille,Monaco,2,1,marseille,monaco
-2024-12-01,france,Toulouse,Auxerre,2,0,toulouse,auxerre
-2024-12-01,france,Lyon,Nice,4,1,lyon,nice
-2024-12-01,france,Le Havre,Angers,0,1,le havre,angers
 2024-12-01,france,Montpellier,Lille,2,2,montpellier,lille
+2024-12-01,france,Le Havre,Angers,0,1,le havre,angers
+2024-12-01,france,Lyon,Nice,4,1,lyon,nice
+2024-12-01,france,Toulouse,Auxerre,2,0,toulouse,auxerre
+2024-12-01,france,Marseille,Monaco,2,1,marseille,monaco
 2024-12-06,france,Lille,Brest,3,1,lille,brest
 2024-12-06,france,Auxerre,Paris Saint-Germain,0,0,auxerre,paris saint-germain
 2024-12-07,france,Monaco,Toulouse,2,0,monaco,toulouse
@@ -1861,9 +1861,9 @@ date,league,home,away,hg,ag,hn,an
 2024-12-15,france,Paris Saint-Germain,Lyon,3,1,paris saint-germain,lyon
 2024-12-18,france,Monaco,Paris Saint-Germain,2,4,monaco,paris saint-germain
 2025-01-03,france,Nice,Rennes,3,2,nice,rennes
-2025-01-04,france,Lyon,Montpellier,1,0,lyon,montpellier
-2025-01-04,france,Lille,Nantes,1,1,lille,nantes
 2025-01-04,france,Saint-Étienne,Reims,3,1,saint-etienne,reims
+2025-01-04,france,Lille,Nantes,1,1,lille,nantes
+2025-01-04,france,Lyon,Montpellier,1,0,lyon,montpellier
 2025-01-05,france,Angers,Brest,2,0,angers,brest
 2025-01-05,france,Lens,Toulouse,0,1,lens,toulouse
 2025-01-05,france,Strasbourg,Auxerre,3,1,strasbourg,auxerre
@@ -1873,10 +1873,10 @@ date,league,home,away,hg,ag,hn,an
 2025-01-11,france,Brest,Lyon,2,1,brest,lyon
 2025-01-11,france,Reims,Nice,2,4,reims,nice
 2025-01-11,france,Rennes,Marseille,1,2,rennes,marseille
-2025-01-12,france,Paris Saint-Germain,Saint-Étienne,2,1,paris saint-germain,saint-etienne
-2025-01-12,france,Toulouse,Strasbourg,1,2,toulouse,strasbourg
-2025-01-12,france,Montpellier,Angers,1,3,montpellier,angers
 2025-01-12,france,Le Havre,Lens,1,2,le havre,lens
+2025-01-12,france,Montpellier,Angers,1,3,montpellier,angers
+2025-01-12,france,Toulouse,Strasbourg,1,2,toulouse,strasbourg
+2025-01-12,france,Paris Saint-Germain,Saint-Étienne,2,1,paris saint-germain,saint-etienne
 2025-01-17,france,Montpellier,Monaco,2,1,montpellier,monaco
 2025-01-17,france,Lille,Nice,2,1,lille,nice
 2025-01-18,france,Lens,Paris Saint-Germain,1,2,lens,paris saint-germain
@@ -1896,9 +1896,9 @@ date,league,home,away,hg,ag,hn,an
 2025-01-26,france,Toulouse,Montpellier,1,2,toulouse,montpellier
 2025-01-26,france,Nice,Marseille,2,0,nice,marseille
 2025-01-31,france,Montpellier,Lens,0,2,montpellier,lens
-2025-02-01,france,Monaco,Auxerre,4,2,monaco,auxerre
 2025-02-01,france,Lille,Saint-Étienne,4,1,lille,saint-etienne
 2025-02-01,france,Brest,Paris Saint-Germain,2,5,brest,paris saint-germain
+2025-02-01,france,Monaco,Auxerre,4,2,monaco,auxerre
 2025-02-02,france,Toulouse,Nice,1,1,toulouse,nice
 2025-02-02,france,Angers,Le Havre,1,1,angers,le havre
 2025-02-02,france,Reims,Nantes,1,2,reims,nantes
@@ -1906,26 +1906,26 @@ date,league,home,away,hg,ag,hn,an
 2025-02-02,france,Marseille,Lyon,3,2,marseille,lyon
 2025-02-07,france,Nantes,Brest,0,2,nantes,brest
 2025-02-07,france,Paris Saint-Germain,Monaco,4,1,paris saint-germain,monaco
-2025-02-08,france,Lille,Le Havre,1,2,lille,le havre
 2025-02-08,france,Nice,Lens,2,0,nice,lens
+2025-02-08,france,Lille,Le Havre,1,2,lille,le havre
 2025-02-08,france,Saint-Étienne,Rennes,0,2,saint-etienne,rennes
+2025-02-09,france,Lyon,Reims,4,0,lyon,reims
+2025-02-09,france,Auxerre,Toulouse,2,2,auxerre,toulouse
 2025-02-09,france,Strasbourg,Montpellier,2,0,strasbourg,montpellier
 2025-02-09,france,Angers,Marseille,0,2,angers,marseille
-2025-02-09,france,Auxerre,Toulouse,2,2,auxerre,toulouse
-2025-02-09,france,Lyon,Reims,4,0,lyon,reims
 2025-02-14,france,Brest,Auxerre,2,2,brest,auxerre
+2025-02-15,france,Monaco,Nantes,7,1,monaco,nantes
 2025-02-15,france,Toulouse,Paris Saint-Germain,0,1,toulouse,paris saint-germain
 2025-02-15,france,Marseille,Saint-Étienne,5,1,marseille,saint-etienne
-2025-02-15,france,Monaco,Nantes,7,1,monaco,nantes
-2025-02-16,france,Lens,Strasbourg,0,2,lens,strasbourg
-2025-02-16,france,Reims,Angers,0,1,reims,angers
 2025-02-16,france,Montpellier,Lyon,1,4,montpellier,lyon
 2025-02-16,france,Le Havre,Nice,1,3,le havre,nice
+2025-02-16,france,Lens,Strasbourg,0,2,lens,strasbourg
+2025-02-16,france,Reims,Angers,0,1,reims,angers
 2025-02-16,france,Rennes,Lille,0,2,rennes,lille
 2025-02-21,france,Rennes,Reims,1,0,rennes,reims
+2025-02-22,france,Auxerre,Marseille,3,0,auxerre,marseille
 2025-02-22,france,Lille,Monaco,2,1,lille,monaco
 2025-02-22,france,Saint-Étienne,Angers,3,3,saint-etienne,angers
-2025-02-22,france,Auxerre,Marseille,3,0,auxerre,marseille
 2025-02-23,france,Nantes,Lens,3,1,nantes,lens
 2025-02-23,france,Le Havre,Toulouse,1,4,le havre,toulouse
 2025-02-23,france,Nice,Montpellier,2,0,nice,montpellier
@@ -1935,20 +1935,20 @@ date,league,home,away,hg,ag,hn,an
 2025-03-01,france,Saint-Étienne,Nice,1,3,saint-etienne,nice
 2025-03-01,france,Lens,Le Havre,3,4,lens,le havre
 2025-03-01,france,Paris Saint-Germain,Lille,4,1,paris saint-germain,lille
+2025-03-02,france,Auxerre,Strasbourg,0,1,auxerre,strasbourg
+2025-03-02,france,Angers,Toulouse,0,4,angers,toulouse
 2025-03-02,france,Marseille,Nantes,2,0,marseille,nantes
 2025-03-02,france,Montpellier,Rennes,0,4,montpellier,rennes
 2025-03-02,france,Lyon,Brest,2,1,lyon,brest
-2025-03-02,france,Angers,Toulouse,0,4,angers,toulouse
-2025-03-02,france,Auxerre,Strasbourg,0,1,auxerre,strasbourg
 2025-03-07,france,Toulouse,Monaco,1,1,toulouse,monaco
 2025-03-08,france,Rennes,Paris Saint-Germain,1,4,rennes,paris saint-germain
 2025-03-08,france,Lille,Montpellier,1,0,lille,montpellier
 2025-03-08,france,Marseille,Lens,0,1,marseille,lens
-2025-03-09,france,Reims,Auxerre,0,2,reims,auxerre
-2025-03-09,france,Nice,Lyon,0,2,nice,lyon
-2025-03-09,france,Nantes,Strasbourg,0,1,nantes,strasbourg
 2025-03-09,france,Brest,Angers,2,0,brest,angers
 2025-03-09,france,Le Havre,Saint-Étienne,1,1,le havre,saint-etienne
+2025-03-09,france,Nantes,Strasbourg,0,1,nantes,strasbourg
+2025-03-09,france,Reims,Auxerre,0,2,reims,auxerre
+2025-03-09,france,Nice,Lyon,0,2,nice,lyon
 2025-03-14,france,Nice,Auxerre,1,1,nice,auxerre
 2025-03-15,france,Nantes,Lille,1,0,nantes,lille
 2025-03-15,france,Angers,Monaco,0,2,angers,monaco
@@ -1962,37 +1962,37 @@ date,league,home,away,hg,ag,hn,an
 2025-03-29,france,Reims,Marseille,3,1,reims,marseille
 2025-03-29,france,Saint-Étienne,Paris Saint-Germain,1,6,saint-etienne,paris saint-germain
 2025-03-29,france,Monaco,Nice,2,1,monaco,nice
+2025-03-30,france,Toulouse,Brest,2,4,toulouse,brest
+2025-03-30,france,Auxerre,Montpellier,1,0,auxerre,montpellier
+2025-03-30,france,Lille,Lens,1,0,lille,lens
 2025-03-30,france,Le Havre,Nantes,3,2,le havre,nantes
 2025-03-30,france,Angers,Rennes,0,3,angers,rennes
-2025-03-30,france,Auxerre,Montpellier,1,0,auxerre,montpellier
-2025-03-30,france,Toulouse,Brest,2,4,toulouse,brest
-2025-03-30,france,Lille,Lens,1,0,lille,lens
 2025-04-04,france,Nice,Nantes,1,2,nice,nantes
-2025-04-05,france,Brest,Monaco,2,1,brest,monaco
 2025-04-05,france,Lyon,Lille,2,1,lyon,lille
 2025-04-05,france,Paris Saint-Germain,Angers,1,0,paris saint-germain,angers
+2025-04-05,france,Brest,Monaco,2,1,brest,monaco
 2025-04-06,france,Lens,Saint-Étienne,1,0,lens,saint-etienne
 2025-04-06,france,Montpellier,Le Havre,0,2,montpellier,le havre
 2025-04-06,france,Reims,Strasbourg,0,1,reims,strasbourg
 2025-04-06,france,Rennes,Auxerre,0,1,rennes,auxerre
 2025-04-06,france,Marseille,Toulouse,3,2,marseille,toulouse
 2025-04-11,france,Lens,Reims,0,2,lens,reims
-2025-04-12,france,Toulouse,Lille,1,2,toulouse,lille
 2025-04-12,france,Monaco,Marseille,3,0,monaco,marseille
+2025-04-12,france,Toulouse,Lille,1,2,toulouse,lille
 2025-04-12,france,Strasbourg,Nice,2,2,strasbourg,nice
+2025-04-13,france,Saint-Étienne,Brest,3,3,saint-etienne,brest
+2025-04-13,france,Angers,Montpellier,2,0,angers,montpellier
 2025-04-13,france,Le Havre,Rennes,1,5,le havre,rennes
 2025-04-13,france,Auxerre,Lyon,1,3,auxerre,lyon
-2025-04-13,france,Angers,Montpellier,2,0,angers,montpellier
-2025-04-13,france,Saint-Étienne,Brest,3,3,saint-etienne,brest
 2025-04-18,france,Rennes,Nantes,2,1,rennes,nantes
-2025-04-19,france,Monaco,Strasbourg,0,0,monaco,strasbourg
 2025-04-19,france,Paris Saint-Germain,Le Havre,2,1,paris saint-germain,le havre
+2025-04-19,france,Monaco,Strasbourg,0,0,monaco,strasbourg
 2025-04-19,france,Marseille,Montpellier,5,1,marseille,montpellier
-2025-04-20,france,Brest,Lens,1,3,brest,lens
 2025-04-20,france,Nice,Angers,2,1,nice,angers
-2025-04-20,france,Saint-Étienne,Lyon,2,1,saint-etienne,lyon
-2025-04-20,france,Lille,Auxerre,3,1,lille,auxerre
 2025-04-20,france,Reims,Toulouse,1,0,reims,toulouse
+2025-04-20,france,Lille,Auxerre,3,1,lille,auxerre
+2025-04-20,france,Brest,Lens,1,3,brest,lens
+2025-04-20,france,Saint-Étienne,Lyon,2,1,saint-etienne,lyon
 2025-04-22,france,Nantes,Paris Saint-Germain,1,1,nantes,paris saint-germain
 2025-04-25,france,Paris Saint-Germain,Nice,1,3,paris saint-germain,nice
 2025-04-26,france,Strasbourg,Saint-Étienne,3,1,strasbourg,saint-etienne
@@ -2004,58 +2004,58 @@ date,league,home,away,hg,ag,hn,an
 2025-04-27,france,Nantes,Toulouse,0,0,nantes,toulouse
 2025-04-27,france,Montpellier,Reims,0,0,montpellier,reims
 2025-05-02,france,Nice,Reims,1,0,nice,reims
-2025-05-03,france,Toulouse,Rennes,2,1,toulouse,rennes
 2025-05-03,france,Strasbourg,Paris Saint-Germain,2,1,strasbourg,paris saint-germain
+2025-05-03,france,Toulouse,Rennes,2,1,toulouse,rennes
 2025-05-03,france,Saint-Étienne,Monaco,1,3,saint-etienne,monaco
+2025-05-04,france,Nantes,Angers,0,1,nantes,angers
+2025-05-04,france,Lille,Marseille,1,1,lille,marseille
+2025-05-04,france,Auxerre,Le Havre,1,2,auxerre,le havre
 2025-05-04,france,Lyon,Lens,1,2,lyon,lens
 2025-05-04,france,Brest,Montpellier,1,0,brest,montpellier
-2025-05-04,france,Lille,Marseille,1,1,lille,marseille
-2025-05-04,france,Nantes,Angers,0,1,nantes,angers
-2025-05-04,france,Auxerre,Le Havre,1,2,auxerre,le havre
-2025-05-10,france,Rennes,Nice,2,0,rennes,nice
-2025-05-10,france,Toulouse,Lens,1,1,toulouse,lens
-2025-05-10,france,Reims,Saint-Étienne,0,2,reims,saint-etienne
-2025-05-10,france,Brest,Lille,2,0,brest,lille
-2025-05-10,france,Montpellier,Paris Saint-Germain,1,4,montpellier,paris saint-germain
+2025-05-10,france,Le Havre,Marseille,1,3,le havre,marseille
 2025-05-10,france,Angers,Strasbourg,2,1,angers,strasbourg
 2025-05-10,france,Auxerre,Nantes,1,1,auxerre,nantes
+2025-05-10,france,Montpellier,Paris Saint-Germain,1,4,montpellier,paris saint-germain
 2025-05-10,france,Monaco,Lyon,2,0,monaco,lyon
-2025-05-10,france,Le Havre,Marseille,1,3,le havre,marseille
-2025-05-17,france,Lens,Monaco,4,0,lens,monaco
-2025-05-17,france,Lille,Reims,2,1,lille,reims
-2025-05-17,france,Nantes,Montpellier,3,0,nantes,montpellier
-2025-05-17,france,Lyon,Angers,2,0,lyon,angers
+2025-05-10,france,Reims,Saint-Étienne,0,2,reims,saint-etienne
+2025-05-10,france,Toulouse,Lens,1,1,toulouse,lens
+2025-05-10,france,Rennes,Nice,2,0,rennes,nice
+2025-05-10,france,Brest,Lille,2,0,brest,lille
+2025-05-17,france,Nice,Brest,6,0,nice,brest
+2025-05-17,france,Saint-Étienne,Toulouse,2,3,saint-etienne,toulouse
+2025-05-17,france,Paris Saint-Germain,Auxerre,3,1,paris saint-germain,auxerre
 2025-05-17,france,Strasbourg,Le Havre,2,3,strasbourg,le havre
 2025-05-17,france,Marseille,Rennes,4,2,marseille,rennes
-2025-05-17,france,Paris Saint-Germain,Auxerre,3,1,paris saint-germain,auxerre
-2025-05-17,france,Saint-Étienne,Toulouse,2,3,saint-etienne,toulouse
-2025-05-17,france,Nice,Brest,6,0,nice,brest
+2025-05-17,france,Nantes,Montpellier,3,0,nantes,montpellier
+2025-05-17,france,Lille,Reims,2,1,lille,reims
+2025-05-17,france,Lens,Monaco,4,0,lens,monaco
+2025-05-17,france,Lyon,Angers,2,0,lyon,angers
 2025-08-15,france,Rennes,Marseille,1,0,rennes,marseille
 2025-08-16,france,Lens,Lyon,0,1,lens,lyon
 2025-08-16,france,Monaco,Le Havre,3,1,monaco,le havre
 2025-08-16,france,Nice,Toulouse,0,1,nice,toulouse
-2025-08-17,france,Nantes,Paris Saint-Germain,0,1,nantes,paris saint-germain
-2025-08-17,france,Metz,Strasbourg,0,1,metz,strasbourg
-2025-08-17,france,Auxerre,Lorient,1,0,auxerre,lorient
-2025-08-17,france,Angers,Paris FC,1,0,angers,paris
 2025-08-17,france,Brest,Lille,3,3,brest,lille
+2025-08-17,france,Angers,Paris FC,1,0,angers,paris
+2025-08-17,france,Auxerre,Lorient,1,0,auxerre,lorient
+2025-08-17,france,Metz,Strasbourg,0,1,metz,strasbourg
+2025-08-17,france,Nantes,Paris Saint-Germain,0,1,nantes,paris saint-germain
 2025-08-22,france,Paris Saint-Germain,Angers,1,0,paris saint-germain,angers
 2025-08-23,france,Marseille,Paris FC,5,2,marseille,paris
 2025-08-23,france,Nice,Auxerre,3,1,nice,auxerre
 2025-08-23,france,Lyon,Metz,3,0,lyon,metz
-2025-08-24,france,Strasbourg,Nantes,1,0,strasbourg,nantes
-2025-08-24,france,Lorient,Rennes,4,0,lorient,rennes
+2025-08-24,france,Toulouse,Brest,2,0,toulouse,brest
 2025-08-24,france,Lille,Monaco,1,0,lille,monaco
 2025-08-24,france,Le Havre,Lens,1,2,le havre,lens
-2025-08-24,france,Toulouse,Brest,2,0,toulouse,brest
+2025-08-24,france,Strasbourg,Nantes,1,0,strasbourg,nantes
+2025-08-24,france,Lorient,Rennes,4,0,lorient,rennes
 2025-08-29,france,Lens,Brest,3,1,lens,brest
 2025-08-30,france,Lorient,Lille,1,7,lorient,lille
 2025-08-30,france,Nantes,Auxerre,1,0,nantes,auxerre
 2025-08-30,france,Toulouse,Paris Saint-Germain,3,6,toulouse,paris saint-germain
+2025-08-31,france,Angers,Rennes,1,1,angers,rennes
 2025-08-31,france,Le Havre,Nice,3,1,le havre,nice
 2025-08-31,france,Monaco,Strasbourg,3,2,monaco,strasbourg
 2025-08-31,france,Paris FC,Metz,3,2,paris,metz
-2025-08-31,france,Angers,Rennes,1,1,angers,rennes
 2025-08-31,france,Lyon,Marseille,1,0,lyon,marseille
 2025-09-12,france,Marseille,Lorient,4,0,marseille,lorient
 2025-09-13,france,Nice,Nantes,1,0,nice,nantes
@@ -2067,41 +2067,41 @@ date,league,home,away,hg,ag,hn,an
 2025-09-14,france,Strasbourg,Le Havre,1,0,strasbourg,le havre
 2025-09-14,france,Rennes,Lyon,3,1,rennes,lyon
 2025-09-19,france,Lyon,Angers,1,0,lyon,angers
+2025-09-20,france,Lens,Lille,3,0,lens,lille
 2025-09-20,france,Nantes,Rennes,2,2,nantes,rennes
 2025-09-20,france,Brest,Nice,4,1,brest,nice
-2025-09-20,france,Lens,Lille,3,0,lens,lille
 2025-09-21,france,Paris FC,Strasbourg,2,3,paris,strasbourg
 2025-09-21,france,Auxerre,Toulouse,1,0,auxerre,toulouse
 2025-09-21,france,Le Havre,Lorient,1,1,le havre,lorient
 2025-09-21,france,Monaco,Metz,5,2,monaco,metz
 2025-09-22,france,Marseille,Paris Saint-Germain,1,0,marseille,paris saint-germain
 2025-09-26,france,Strasbourg,Marseille,1,2,strasbourg,marseille
-2025-09-27,france,Paris Saint-Germain,Auxerre,2,0,paris saint-germain,auxerre
 2025-09-27,france,Lorient,Monaco,3,1,lorient,monaco
 2025-09-27,france,Toulouse,Nantes,2,2,toulouse,nantes
+2025-09-27,france,Paris Saint-Germain,Auxerre,2,0,paris saint-germain,auxerre
 2025-09-28,france,Nice,Paris FC,1,1,nice,paris
 2025-09-28,france,Angers,Brest,0,2,angers,brest
 2025-09-28,france,Lille,Lyon,0,1,lille,lyon
 2025-09-28,france,Metz,Le Havre,0,0,metz,le havre
 2025-09-28,france,Rennes,Lens,0,0,rennes,lens
 2025-10-03,france,Paris FC,Lorient,2,0,paris,lorient
+2025-10-04,france,Auxerre,Lens,1,2,auxerre,lens
 2025-10-04,france,Metz,Marseille,0,3,metz,marseille
 2025-10-04,france,Brest,Nantes,0,0,brest,nantes
-2025-10-04,france,Auxerre,Lens,1,2,auxerre,lens
+2025-10-05,france,Monaco,Nice,2,2,monaco,nice
+2025-10-05,france,Le Havre,Rennes,2,2,le havre,rennes
 2025-10-05,france,Lille,Paris Saint-Germain,1,1,lille,paris saint-germain
 2025-10-05,france,Strasbourg,Angers,5,0,strasbourg,angers
 2025-10-05,france,Lyon,Toulouse,1,2,lyon,toulouse
-2025-10-05,france,Le Havre,Rennes,2,2,le havre,rennes
-2025-10-05,france,Monaco,Nice,2,2,monaco,nice
 2025-10-17,france,Paris Saint-Germain,Strasbourg,3,3,paris saint-germain,strasbourg
-2025-10-18,france,Angers,Monaco,1,1,angers,monaco
 2025-10-18,france,Nice,Lyon,3,2,nice,lyon
+2025-10-18,france,Angers,Monaco,1,1,angers,monaco
 2025-10-18,france,Marseille,Le Havre,6,2,marseille,le havre
+2025-10-19,france,Lens,Paris FC,2,1,lens,paris
+2025-10-19,france,Rennes,Auxerre,2,2,rennes,auxerre
+2025-10-19,france,Nantes,Lille,0,2,nantes,lille
 2025-10-19,france,Toulouse,Metz,4,0,toulouse,metz
 2025-10-19,france,Lorient,Brest,3,3,lorient,brest
-2025-10-19,france,Rennes,Auxerre,2,2,rennes,auxerre
-2025-10-19,france,Lens,Paris FC,2,1,lens,paris
-2025-10-19,france,Nantes,Lille,0,2,nantes,lille
 2025-10-24,france,Paris FC,Nantes,1,2,paris,nantes
 2025-10-25,france,Brest,Paris Saint-Germain,0,3,brest,paris saint-germain
 2025-10-25,france,Monaco,Toulouse,1,0,monaco,toulouse
@@ -2111,15 +2111,15 @@ date,league,home,away,hg,ag,hn,an
 2025-10-26,france,Auxerre,Le Havre,0,1,auxerre,le havre
 2025-10-26,france,Rennes,Nice,1,2,rennes,nice
 2025-10-26,france,Lyon,Strasbourg,2,1,lyon,strasbourg
-2025-10-29,france,Strasbourg,Auxerre,3,0,strasbourg,auxerre
-2025-10-29,france,Nantes,Monaco,3,5,nantes,monaco
-2025-10-29,france,Toulouse,Rennes,2,2,toulouse,rennes
-2025-10-29,france,Metz,Lens,2,0,metz,lens
+2025-10-29,france,Marseille,Angers,2,2,marseille,angers
+2025-10-29,france,Nice,Lille,2,0,nice,lille
+2025-10-29,france,Lorient,Paris Saint-Germain,1,1,lorient,paris saint-germain
 2025-10-29,france,Paris FC,Lyon,3,3,paris,lyon
 2025-10-29,france,Le Havre,Brest,1,0,le havre,brest
-2025-10-29,france,Lorient,Paris Saint-Germain,1,1,lorient,paris saint-germain
-2025-10-29,france,Nice,Lille,2,0,nice,lille
-2025-10-29,france,Marseille,Angers,2,2,marseille,angers
+2025-10-29,france,Toulouse,Rennes,2,2,toulouse,rennes
+2025-10-29,france,Strasbourg,Auxerre,3,0,strasbourg,auxerre
+2025-10-29,france,Metz,Lens,2,0,metz,lens
+2025-10-29,france,Nantes,Monaco,3,5,nantes,monaco
 2025-11-01,france,Paris Saint-Germain,Nice,1,0,paris saint-germain,nice
 2025-11-01,france,Monaco,Paris FC,0,1,monaco,paris
 2025-11-01,france,Auxerre,Marseille,0,1,auxerre,marseille
@@ -2133,31 +2133,31 @@ date,league,home,away,hg,ag,hn,an
 2025-11-08,france,Marseille,Brest,3,0,marseille,brest
 2025-11-08,france,Le Havre,Nantes,1,1,le havre,nantes
 2025-11-08,france,Monaco,Lens,1,4,monaco,lens
-2025-11-09,france,Metz,Nice,2,1,metz,nice
-2025-11-09,france,Lorient,Toulouse,1,1,lorient,toulouse
+2025-11-09,france,Strasbourg,Lille,2,0,strasbourg,lille
 2025-11-09,france,Lyon,Paris Saint-Germain,2,3,lyon,paris saint-germain
 2025-11-09,france,Angers,Auxerre,2,0,angers,auxerre
-2025-11-09,france,Strasbourg,Lille,2,0,strasbourg,lille
+2025-11-09,france,Metz,Nice,2,1,metz,nice
+2025-11-09,france,Lorient,Toulouse,1,1,lorient,toulouse
 2025-11-21,france,Nice,Marseille,1,5,nice,marseille
 2025-11-22,france,Lens,Strasbourg,1,0,lens,strasbourg
 2025-11-22,france,Rennes,Monaco,4,1,rennes,monaco
 2025-11-22,france,Paris Saint-Germain,Le Havre,3,0,paris saint-germain,le havre
-2025-11-23,france,Lille,Paris FC,4,2,lille,paris
-2025-11-23,france,Toulouse,Angers,0,1,toulouse,angers
-2025-11-23,france,Nantes,Lorient,1,1,nantes,lorient
-2025-11-23,france,Brest,Metz,3,2,brest,metz
 2025-11-23,france,Auxerre,Lyon,0,0,auxerre,lyon
+2025-11-23,france,Brest,Metz,3,2,brest,metz
+2025-11-23,france,Nantes,Lorient,1,1,nantes,lorient
+2025-11-23,france,Toulouse,Angers,0,1,toulouse,angers
+2025-11-23,france,Lille,Paris FC,4,2,lille,paris
 2025-11-28,france,Metz,Rennes,0,1,metz,rennes
 2025-11-29,france,Paris FC,Auxerre,1,1,paris,auxerre
 2025-11-29,france,Marseille,Toulouse,2,2,marseille,toulouse
 2025-11-29,france,Monaco,Paris Saint-Germain,1,0,monaco,paris saint-germain
+2025-11-30,france,Strasbourg,Brest,1,2,strasbourg,brest
+2025-11-30,france,Le Havre,Lille,0,1,le havre,lille
+2025-11-30,france,Lyon,Nantes,3,0,lyon,nantes
 2025-11-30,france,Lorient,Nice,3,1,lorient,nice
 2025-11-30,france,Angers,Lens,1,2,angers,lens
-2025-11-30,france,Le Havre,Lille,0,1,le havre,lille
-2025-11-30,france,Strasbourg,Brest,1,2,strasbourg,brest
-2025-11-30,france,Lyon,Nantes,3,0,lyon,nantes
-2025-12-05,france,Lille,Marseille,1,0,lille,marseille
 2025-12-05,france,Brest,Monaco,1,0,brest,monaco
+2025-12-05,france,Lille,Marseille,1,0,lille,marseille
 2025-12-06,france,Paris Saint-Germain,Rennes,5,0,paris saint-germain,rennes
 2025-12-06,france,Nantes,Lens,1,2,nantes,lens
 2025-12-06,france,Toulouse,Strasbourg,1,0,toulouse,strasbourg
@@ -2166,18 +2166,18 @@ date,league,home,away,hg,ag,hn,an
 2025-12-07,france,Le Havre,Paris FC,0,0,le havre,paris
 2025-12-07,france,Lorient,Lyon,1,0,lorient,lyon
 2025-12-12,france,Angers,Nantes,4,1,angers,nantes
+2025-12-13,france,Paris FC,Toulouse,0,3,paris,toulouse
 2025-12-13,france,Rennes,Brest,3,1,rennes,brest
 2025-12-13,france,Metz,Paris Saint-Germain,2,3,metz,paris saint-germain
-2025-12-13,france,Paris FC,Toulouse,0,3,paris,toulouse
 2025-12-14,france,Lyon,Le Havre,1,0,lyon,le havre
 2025-12-14,france,Auxerre,Lille,3,4,auxerre,lille
 2025-12-14,france,Lens,Nice,2,0,lens,nice
 2025-12-14,france,Strasbourg,Lorient,0,0,strasbourg,lorient
 2025-12-14,france,Marseille,Monaco,1,0,marseille,monaco
 2026-01-02,france,Toulouse,Lens,0,3,toulouse,lens
-2026-01-03,france,Monaco,Lyon,1,3,monaco,lyon
 2026-01-03,france,Nice,Strasbourg,1,1,nice,strasbourg
 2026-01-03,france,Lille,Rennes,0,2,lille,rennes
+2026-01-03,france,Monaco,Lyon,1,3,monaco,lyon
 2026-01-04,france,Marseille,Nantes,0,2,marseille,nantes
 2026-01-04,france,Brest,Auxerre,2,0,brest,auxerre
 2026-01-04,france,Le Havre,Angers,2,1,le havre,angers
@@ -2185,9 +2185,9 @@ date,league,home,away,hg,ag,hn,an
 2026-01-04,france,Paris Saint-Germain,Paris FC,2,1,paris saint-germain,paris
 2026-01-16,france,Monaco,Lorient,1,3,monaco,lorient
 2026-01-16,france,Paris Saint-Germain,Lille,3,0,paris saint-germain,lille
-2026-01-17,france,Lens,Auxerre,1,0,lens,auxerre
-2026-01-17,france,Angers,Marseille,2,5,angers,marseille
 2026-01-17,france,Toulouse,Nice,5,1,toulouse,nice
+2026-01-17,france,Angers,Marseille,2,5,angers,marseille
+2026-01-17,france,Lens,Auxerre,1,0,lens,auxerre
 2026-01-18,france,Strasbourg,Metz,2,1,strasbourg,metz
 2026-01-18,france,Nantes,Paris FC,1,2,nantes,paris
 2026-01-18,france,Rennes,Le Havre,1,1,rennes,le havre
@@ -2196,11 +2196,11 @@ date,league,home,away,hg,ag,hn,an
 2026-01-24,france,Rennes,Lorient,0,2,rennes,lorient
 2026-01-24,france,Le Havre,Monaco,0,0,le havre,monaco
 2026-01-24,france,Marseille,Lens,3,1,marseille,lens
+2026-01-25,france,Lille,Strasbourg,1,4,lille,strasbourg
+2026-01-25,france,Brest,Toulouse,0,2,brest,toulouse
 2026-01-25,france,Nantes,Nice,1,4,nantes,nice
 2026-01-25,france,Paris FC,Angers,0,0,paris,angers
 2026-01-25,france,Metz,Lyon,2,5,metz,lyon
-2026-01-25,france,Brest,Toulouse,0,2,brest,toulouse
-2026-01-25,france,Lille,Strasbourg,1,4,lille,strasbourg
 2026-01-30,france,Lens,Le Havre,1,0,lens,le havre
 2026-01-31,france,Paris FC,Marseille,2,2,paris,marseille
 2026-01-31,france,Lorient,Nantes,2,1,lorient,nantes
@@ -2214,73 +2214,73 @@ date,league,home,away,hg,ag,hn,an
 2026-02-07,france,Lens,Rennes,3,1,lens,rennes
 2026-02-07,france,Brest,Lorient,2,0,brest,lorient
 2026-02-07,france,Nantes,Lyon,0,1,nantes,lyon
+2026-02-08,france,Nice,Monaco,0,0,nice,monaco
+2026-02-08,france,Auxerre,Paris FC,0,0,auxerre,paris
+2026-02-08,france,Paris Saint-Germain,Marseille,5,0,paris saint-germain,marseille
 2026-02-08,france,Le Havre,Strasbourg,2,1,le havre,strasbourg
 2026-02-08,france,Angers,Toulouse,1,0,angers,toulouse
-2026-02-08,france,Auxerre,Paris FC,0,0,auxerre,paris
-2026-02-08,france,Nice,Monaco,0,0,nice,monaco
-2026-02-08,france,Paris Saint-Germain,Marseille,5,0,paris saint-germain,marseille
-2026-02-13,france,Monaco,Nantes,3,1,monaco,nantes
 2026-02-13,france,Rennes,Paris Saint-Germain,3,1,rennes,paris saint-germain
+2026-02-13,france,Monaco,Nantes,3,1,monaco,nantes
 2026-02-14,france,Marseille,Strasbourg,2,2,marseille,strasbourg
 2026-02-14,france,Lille,Brest,1,1,lille,brest
 2026-02-14,france,Paris FC,Lens,0,5,paris,lens
-2026-02-15,france,Metz,Auxerre,1,3,metz,auxerre
-2026-02-15,france,Lyon,Nice,2,0,lyon,nice
 2026-02-15,france,Le Havre,Toulouse,2,1,le havre,toulouse
 2026-02-15,france,Lorient,Angers,2,0,lorient,angers
+2026-02-15,france,Metz,Auxerre,1,3,metz,auxerre
+2026-02-15,france,Lyon,Nice,2,0,lyon,nice
 2026-02-20,france,Brest,Marseille,2,0,brest,marseille
-2026-02-21,france,Lens,Monaco,2,3,lens,monaco
 2026-02-21,france,Toulouse,Paris FC,1,1,toulouse,paris
 2026-02-21,france,Paris Saint-Germain,Metz,3,0,paris saint-germain,metz
+2026-02-21,france,Lens,Monaco,2,3,lens,monaco
 2026-02-22,france,Auxerre,Rennes,0,3,auxerre,rennes
 2026-02-22,france,Angers,Lille,0,1,angers,lille
 2026-02-22,france,Nantes,Le Havre,2,0,nantes,le havre
 2026-02-22,france,Nice,Lorient,3,3,nice,lorient
 2026-02-22,france,Strasbourg,Lyon,3,1,strasbourg,lyon
 2026-02-27,france,Strasbourg,Lens,1,1,strasbourg,lens
+2026-02-28,france,Le Havre,Paris Saint-Germain,0,1,le havre,paris saint-germain
 2026-02-28,france,Rennes,Toulouse,1,0,rennes,toulouse
 2026-02-28,france,Monaco,Angers,2,0,monaco,angers
-2026-02-28,france,Le Havre,Paris Saint-Germain,0,1,le havre,paris saint-germain
 2026-03-01,france,Paris FC,Nice,1,0,paris,nice
 2026-03-01,france,Lille,Nantes,1,0,lille,nantes
 2026-03-01,france,Lorient,Auxerre,2,2,lorient,auxerre
 2026-03-01,france,Metz,Brest,0,1,metz,brest
 2026-03-01,france,Marseille,Lyon,3,2,marseille,lyon
 2026-03-06,france,Paris Saint-Germain,Monaco,1,3,paris saint-germain,monaco
-2026-03-07,france,Nantes,Angers,0,1,nantes,angers
-2026-03-07,france,Toulouse,Marseille,0,1,toulouse,marseille
 2026-03-07,france,Auxerre,Strasbourg,0,0,auxerre,strasbourg
+2026-03-07,france,Toulouse,Marseille,0,1,toulouse,marseille
+2026-03-07,france,Nantes,Angers,0,1,nantes,angers
 2026-03-08,france,Lens,Metz,3,0,lens,metz
 2026-03-08,france,Brest,Le Havre,2,0,brest,le havre
 2026-03-08,france,Lille,Lorient,1,1,lille,lorient
 2026-03-08,france,Nice,Rennes,0,4,nice,rennes
 2026-03-08,france,Lyon,Paris FC,1,1,lyon,paris
 2026-03-13,france,Marseille,Auxerre,1,0,marseille,auxerre
-2026-03-14,france,Monaco,Brest,2,0,monaco,brest
-2026-03-14,france,Angers,Nice,0,2,angers,nice
 2026-03-14,france,Lorient,Lens,2,1,lorient,lens
+2026-03-14,france,Angers,Nice,0,2,angers,nice
+2026-03-14,france,Monaco,Brest,2,0,monaco,brest
 2026-03-15,france,Strasbourg,Paris FC,0,0,strasbourg,paris
 2026-03-15,france,Le Havre,Lyon,0,0,le havre,lyon
 2026-03-15,france,Metz,Toulouse,3,4,metz,toulouse
 2026-03-15,france,Rennes,Lille,1,2,rennes,lille
 2026-03-20,france,Lens,Angers,5,1,lens,angers
-2026-03-21,france,Toulouse,Lorient,1,0,toulouse,lorient
 2026-03-21,france,Auxerre,Brest,3,0,auxerre,brest
 2026-03-21,france,Nice,Paris Saint-Germain,0,4,nice,paris saint-germain
+2026-03-21,france,Toulouse,Lorient,1,0,toulouse,lorient
 2026-03-22,france,Lyon,Monaco,1,2,lyon,monaco
 2026-03-22,france,Marseille,Lille,1,2,marseille,lille
 2026-03-22,france,Paris FC,Le Havre,3,2,paris,le havre
 2026-03-22,france,Rennes,Metz,0,0,rennes,metz
 2026-03-22,france,Nantes,Strasbourg,2,3,nantes,strasbourg
 2026-04-03,france,Paris Saint-Germain,Toulouse,3,1,paris saint-germain,toulouse
-2026-04-04,france,Brest,Rennes,3,4,brest,rennes
 2026-04-04,france,Strasbourg,Nice,3,1,strasbourg,nice
+2026-04-04,france,Brest,Rennes,3,4,brest,rennes
 2026-04-04,france,Lille,Lens,3,0,lille,lens
-2026-04-05,france,Monaco,Marseille,2,1,monaco,marseille
-2026-04-05,france,Metz,Nantes,0,0,metz,nantes
-2026-04-05,france,Lorient,Paris FC,1,1,lorient,paris
-2026-04-05,france,Le Havre,Auxerre,1,1,le havre,auxerre
 2026-04-05,france,Angers,Lyon,0,0,angers,lyon
+2026-04-05,france,Le Havre,Auxerre,1,1,le havre,auxerre
+2026-04-05,france,Lorient,Paris FC,1,1,lorient,paris
+2026-04-05,france,Metz,Nantes,0,0,metz,nantes
+2026-04-05,france,Monaco,Marseille,2,1,monaco,marseille
 2026-04-10,france,Paris FC,Monaco,4,1,paris,monaco
 2026-04-10,france,Marseille,Metz,3,1,marseille,metz
 2026-04-11,france,Auxerre,Nantes,0,0,auxerre,nantes
@@ -2292,11 +2292,11 @@ date,league,home,away,hg,ag,hn,an
 2026-04-18,france,Lorient,Marseille,2,0,lorient,marseille
 2026-04-18,france,Angers,Le Havre,1,1,angers,le havre
 2026-04-18,france,Lille,Nice,0,0,lille,nice
-2026-04-19,france,Paris Saint-Germain,Lyon,1,2,paris saint-germain,lyon
-2026-04-19,france,Nantes,Brest,1,1,nantes,brest
-2026-04-19,france,Monaco,Auxerre,2,2,monaco,auxerre
-2026-04-19,france,Metz,Paris FC,1,3,metz,paris
 2026-04-19,france,Strasbourg,Rennes,0,3,strasbourg,rennes
+2026-04-19,france,Metz,Paris FC,1,3,metz,paris
+2026-04-19,france,Nantes,Brest,1,1,nantes,brest
+2026-04-19,france,Paris Saint-Germain,Lyon,1,2,paris saint-germain,lyon
+2026-04-19,france,Monaco,Auxerre,2,2,monaco,auxerre
 2026-04-22,france,Paris Saint-Germain,Nantes,3,0,paris saint-germain,nantes
 2026-04-24,france,Brest,Lens,3,3,brest,lens
 2026-04-25,france,Toulouse,Monaco,2,2,toulouse,monaco
@@ -2307,26 +2307,26 @@ date,league,home,away,hg,ag,hn,an
 2026-04-26,france,Paris FC,Lille,0,1,paris,lille
 2026-04-26,france,Rennes,Nantes,2,1,rennes,nantes
 2026-04-26,france,Marseille,Nice,1,1,marseille,nice
+2026-05-02,france,Nantes,Marseille,3,0,nantes,marseille
+2026-05-02,france,Paris Saint-Germain,Lorient,2,2,paris saint-germain,lorient
 2026-05-02,france,Metz,Monaco,1,2,metz,monaco
 2026-05-02,france,Nice,Lens,1,1,nice,lens
-2026-05-02,france,Paris Saint-Germain,Lorient,2,2,paris saint-germain,lorient
-2026-05-02,france,Nantes,Marseille,3,0,nantes,marseille
 2026-05-03,france,Lille,Le Havre,1,1,lille,le havre
 2026-05-03,france,Auxerre,Angers,3,1,auxerre,angers
 2026-05-03,france,Paris FC,Brest,4,0,paris,brest
 2026-05-03,france,Strasbourg,Toulouse,1,2,strasbourg,toulouse
 2026-05-03,france,Lyon,Rennes,4,2,lyon,rennes
 2026-05-08,france,Lens,Nantes,1,0,lens,nantes
-2026-05-10,france,Metz,Lorient,0,4,metz,lorient
-2026-05-10,france,Paris Saint-Germain,Brest,1,0,paris saint-germain,brest
-2026-05-10,france,Monaco,Lille,0,1,monaco,lille
-2026-05-10,france,Toulouse,Lyon,2,1,toulouse,lyon
-2026-05-10,france,Le Havre,Marseille,0,1,le havre,marseille
-2026-05-10,france,Auxerre,Nice,2,1,auxerre,nice
 2026-05-10,france,Angers,Strasbourg,1,1,angers,strasbourg
+2026-05-10,france,Auxerre,Nice,2,1,auxerre,nice
+2026-05-10,france,Le Havre,Marseille,0,1,le havre,marseille
+2026-05-10,france,Metz,Lorient,0,4,metz,lorient
+2026-05-10,france,Monaco,Lille,0,1,monaco,lille
+2026-05-10,france,Paris Saint-Germain,Brest,1,0,paris saint-germain,brest
 2026-05-10,france,Rennes,Paris FC,2,1,rennes,paris
-2026-05-13,france,Lens,Paris Saint-Germain,0,2,lens,paris saint-germain
+2026-05-10,france,Toulouse,Lyon,2,1,toulouse,lyon
 2026-05-13,france,Brest,Strasbourg,1,2,brest,strasbourg
+2026-05-13,france,Lens,Paris Saint-Germain,0,2,lens,paris saint-germain
 2026-05-17,france,Nantes,Toulouse,0,0,nantes,toulouse
 2026-05-17,france,Nice,Metz,0,0,nice,metz
 2026-05-17,france,Paris FC,Paris Saint-Germain,2,1,paris,paris saint-germain
