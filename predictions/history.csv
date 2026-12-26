@@ -34,9 +34,9 @@ england-2026-12-30-coventry-city-brentford,england,2026-12-30,Coventry City,Bren
 england-2027-01-01-leeds-everton,england,2027-01-01,Leeds United,Everton,leeds,everton,0.478,0.282,0.24,0.458,0.504
 espana-2027-01-02-real-sociedad-osasuna,espana,2027-01-02,Real Sociedad,Osasuna,real sociedad,osasuna,0.504,0.247,0.25,0.557,0.574
 espana-2027-01-02-espanyol-barcelona,espana,2027-01-02,Espanyol,Barcelona,espanyol,barcelona,0.15,0.198,0.652,0.63,0.569
+italy-2027-01-02-cagliari-genoa,italy,2027-01-02,Cagliari,Genoa,cagliari,genoa,0.368,0.29,0.342,0.367,0.434
 italy-2027-01-02-fiorentina-lazio,italy,2027-01-02,Fiorentina,Lazio,fiorentina,lazio,0.275,0.241,0.484,0.531,0.553
 italy-2027-01-02-torino-venezia,italy,2027-01-02,Torino,Venezia,torino,venezia,0.498,0.261,0.241,0.426,0.461
-italy-2027-01-02-roma-frosinone,italy,2027-01-02,Roma,Frosinone,roma,frosinone,0.639,0.174,0.187,0.757,0.69
 france-2027-01-02-brest-marseille,france,2027-01-02,Brest,Marseille,brest,marseille,0.335,0.238,0.427,0.611,0.63
 espana-2027-01-02-levante-valencia,espana,2027-01-02,Levante,Valencia,levante,valencia,0.412,0.272,0.316,0.493,0.541
 france-2027-01-02-lorient-auxerre,france,2027-01-02,Lorient,Auxerre,lorient,auxerre,0.492,0.266,0.242,0.443,0.481
@@ -45,90 +45,111 @@ france-2027-01-02-toulouse-angers,france,2027-01-02,Toulouse,Angers,toulouse,ang
 france-2027-01-02-troyes-rennes,france,2027-01-02,Troyes,Rennes,troyes,rennes,0.294,0.228,0.477,0.64,0.645
 italy-2027-01-02-monza-milan,italy,2027-01-02,Monza,AC Milan,monza,milan,0.23,0.222,0.549,0.578,0.572
 espana-2027-01-02-rayo-vallecano-atletico-madrid,espana,2027-01-02,Rayo Vallecano,Atlético Madrid,rayo vallecano,atletico madrid,0.25,0.261,0.489,0.502,0.533
-italy-2027-01-02-cagliari-genoa,italy,2027-01-02,Cagliari,Genoa,cagliari,genoa,0.368,0.29,0.342,0.367,0.434
-england-2027-01-02-nottm-forest-fulham,england,2027-01-02,Nottingham Forest,Fulham,nottm forest,fulham,0.438,0.288,0.274,0.458,0.514
-england-2027-01-02-bournemouth-aston-villa,england,2027-01-02,Bournemouth,Aston Villa,bournemouth,aston villa,0.424,0.26,0.315,0.582,0.614
+italy-2027-01-02-roma-frosinone,italy,2027-01-02,Roma,Frosinone,roma,frosinone,0.639,0.174,0.187,0.757,0.69
 england-2027-01-02-sunderland-hull-city,england,2027-01-02,Sunderland,Hull City,sunderland,hull city,0.309,0.308,0.383,0.401,0.475
-england-2027-01-02-brighton-man-united,england,2027-01-02,Brighton & Hove Albion,Manchester United,brighton,man united,0.542,0.238,0.219,0.604,0.602
 england-2027-01-02-liverpool-coventry-city,england,2027-01-02,Liverpool,Coventry City,liverpool,coventry city,0.696,0.184,0.12,0.662,0.569
 england-2027-01-02-brentford-crystal-palace,england,2027-01-02,Brentford,Crystal Palace,brentford,crystal palace,0.551,0.231,0.217,0.631,0.622
 england-2027-01-02-arsenal-ipswich-town,england,2027-01-02,Arsenal,Ipswich Town,arsenal,ipswich town,0.752,0.167,0.081,0.616,0.474
-england-2027-01-03-chelsea-newcastle,england,2027-01-03,Chelsea,Newcastle United,chelsea,newcastle,0.376,0.253,0.371,0.621,0.647
-italy-2027-01-03-inter-sassuolo,italy,2027-01-03,Inter Milan,Sassuolo,inter,sassuolo,0.761,0.134,0.105,0.772,0.624
-espana-2027-01-03-celta-deportivo-la-coruna,espana,2027-01-03,Celta Vigo,Deportivo A Coruña,celta,deportivo la coruna,0.487,0.27,0.243,0.459,0.498
-espana-2027-01-03-real-racing-santander-athletic,espana,2027-01-03,Racing de Santander,Athletic Club,real racing santander,athletic,0.291,0.24,0.469,0.613,0.628
-espana-2027-01-03-malaga-elche,espana,2027-01-03,Málaga,Elche,malaga,elche,0.301,0.254,0.446,0.561,0.59
-espana-2027-01-03-real-madrid-getafe,espana,2027-01-03,Real Madrid,Getafe,real madrid,getafe,0.731,0.19,0.08,0.481,0.364
-espana-2027-01-03-villarreal-sevilla,espana,2027-01-03,Villarreal,Sevilla,villarreal,sevilla,0.57,0.223,0.207,0.611,0.596
-italy-2027-01-03-como-lecce,italy,2027-01-03,Como 1907,Lecce,como,lecce,0.666,0.211,0.123,0.453,0.396
-italy-2027-01-03-udinese-atalanta,italy,2027-01-03,Udinese,Atalanta,udinese,atalanta,0.264,0.234,0.501,0.553,0.566
+england-2027-01-02-brighton-man-united,england,2027-01-02,Brighton & Hove Albion,Manchester United,brighton,man united,0.542,0.238,0.219,0.604,0.602
+england-2027-01-02-nottm-forest-fulham,england,2027-01-02,Nottingham Forest,Fulham,nottm forest,fulham,0.438,0.288,0.274,0.458,0.514
+england-2027-01-02-bournemouth-aston-villa,england,2027-01-02,Bournemouth,Aston Villa,bournemouth,aston villa,0.424,0.26,0.315,0.582,0.614
 italy-2027-01-03-parma-napoli,italy,2027-01-03,Parma,Napoli,parma,napoli,0.2,0.264,0.536,0.381,0.407
 italy-2027-01-03-bologna-juventus,italy,2027-01-03,Bologna,Juventus,bologna,juventus,0.323,0.27,0.407,0.435,0.488
-france-2027-01-03-le-mans-lyon,france,2027-01-03,Le Mans,Lyon,le mans,lyon,0.314,0.255,0.431,0.527,0.563
-france-2027-01-03-lille-strasbourg,france,2027-01-03,Lille,Strasbourg,lille,strasbourg,0.49,0.255,0.255,0.496,0.525
-france-2027-01-03-paris-le-havre,france,2027-01-03,Paris,Le Havre,paris,le havre,0.583,0.237,0.18,0.487,0.481
+italy-2027-01-03-inter-sassuolo,italy,2027-01-03,Inter Milan,Sassuolo,inter,sassuolo,0.761,0.134,0.105,0.772,0.624
+italy-2027-01-03-como-lecce,italy,2027-01-03,Como 1907,Lecce,como,lecce,0.666,0.211,0.123,0.453,0.396
 england-2027-01-03-man-city-tottenham,england,2027-01-03,Manchester City,Tottenham Hotspur,man city,tottenham,0.582,0.236,0.182,0.567,0.555
+england-2027-01-03-chelsea-newcastle,england,2027-01-03,Chelsea,Newcastle United,chelsea,newcastle,0.376,0.253,0.371,0.621,0.647
+espana-2027-01-03-celta-deportivo-la-coruna,espana,2027-01-03,Celta Vigo,Deportivo A Coruña,celta,deportivo la coruna,0.487,0.27,0.243,0.459,0.498
+espana-2027-01-03-real-racing-santander-athletic,espana,2027-01-03,Racing de Santander,Athletic Club,real racing santander,athletic,0.291,0.24,0.469,0.613,0.628
+italy-2027-01-03-udinese-atalanta,italy,2027-01-03,Udinese,Atalanta,udinese,atalanta,0.264,0.234,0.501,0.553,0.566
+espana-2027-01-03-real-madrid-getafe,espana,2027-01-03,Real Madrid,Getafe,real madrid,getafe,0.731,0.19,0.08,0.481,0.364
+espana-2027-01-03-malaga-elche,espana,2027-01-03,Málaga,Elche,malaga,elche,0.301,0.254,0.446,0.561,0.59
 france-2027-01-03-lens-paris-saint-germain,france,2027-01-03,Lens,Paris Saint-Germain,lens,paris saint-germain,0.289,0.241,0.47,0.581,0.599
+france-2027-01-03-paris-le-havre,france,2027-01-03,Paris,Le Havre,paris,le havre,0.583,0.237,0.18,0.487,0.481
+france-2027-01-03-lille-strasbourg,france,2027-01-03,Lille,Strasbourg,lille,strasbourg,0.49,0.255,0.255,0.496,0.525
+espana-2027-01-03-villarreal-sevilla,espana,2027-01-03,Villarreal,Sevilla,villarreal,sevilla,0.57,0.223,0.207,0.611,0.596
+france-2027-01-03-le-mans-lyon,france,2027-01-03,Le Mans,Lyon,le mans,lyon,0.314,0.255,0.431,0.527,0.563
 espana-2027-01-04-real-betis-alaves,espana,2027-01-04,Real Betis,Deportivo Alavés,real betis,alaves,0.516,0.248,0.235,0.538,0.554
-italy-2027-01-05-venezia-roma,italy,2027-01-05,Venezia,Roma,venezia,roma,0.146,0.211,0.643,0.499,0.455
-england-2027-01-05-sunderland-liverpool,england,2027-01-05,Sunderland,Liverpool,sunderland,liverpool,0.259,0.274,0.466,0.498,0.54
-italy-2027-01-05-genoa-monza,italy,2027-01-05,Genoa,Monza,genoa,monza,0.412,0.254,0.334,0.504,0.543
 england-2027-01-05-arsenal-brentford,england,2027-01-05,Arsenal,Brentford,arsenal,brentford,0.534,0.258,0.207,0.513,0.53
-england-2027-01-05-brighton-bournemouth,england,2027-01-05,Brighton & Hove Albion,Bournemouth,brighton,bournemouth,0.477,0.263,0.26,0.542,0.572
-england-2027-01-05-everton-aston-villa,england,2027-01-05,Everton,Aston Villa,everton,aston villa,0.344,0.276,0.379,0.523,0.572
+italy-2027-01-05-venezia-roma,italy,2027-01-05,Venezia,Roma,venezia,roma,0.146,0.211,0.643,0.499,0.455
+italy-2027-01-05-genoa-monza,italy,2027-01-05,Genoa,Monza,genoa,monza,0.412,0.254,0.334,0.504,0.543
 england-2027-01-05-nottm-forest-hull-city,england,2027-01-05,Nottingham Forest,Hull City,nottm forest,hull city,0.373,0.301,0.325,0.426,0.496
+england-2027-01-05-everton-aston-villa,england,2027-01-05,Everton,Aston Villa,everton,aston villa,0.344,0.276,0.379,0.523,0.572
+england-2027-01-05-brighton-bournemouth,england,2027-01-05,Brighton & Hove Albion,Bournemouth,brighton,bournemouth,0.477,0.263,0.26,0.542,0.572
 italy-2027-01-05-milan-fiorentina,italy,2027-01-05,AC Milan,Fiorentina,milan,fiorentina,0.575,0.222,0.203,0.542,0.531
+england-2027-01-05-sunderland-liverpool,england,2027-01-05,Sunderland,Liverpool,sunderland,liverpool,0.259,0.274,0.466,0.498,0.54
 italy-2027-01-06-juventus-torino,italy,2027-01-06,Juventus,Torino,juventus,torino,0.577,0.231,0.192,0.489,0.484
 italy-2027-01-06-frosinone-bologna,italy,2027-01-06,Frosinone,Bologna,frosinone,bologna,0.398,0.219,0.383,0.681,0.683
 italy-2027-01-06-lecce-parma,italy,2027-01-06,Lecce,Parma,lecce,parma,0.362,0.302,0.337,0.329,0.402
 italy-2027-01-06-atalanta-como,italy,2027-01-06,Atalanta,Como 1907,atalanta,como,0.352,0.255,0.393,0.5,0.541
-england-2027-01-06-crystal-palace-chelsea,england,2027-01-06,Crystal Palace,Chelsea,crystal palace,chelsea,0.397,0.246,0.357,0.649,0.668
 italy-2027-01-06-lazio-inter,italy,2027-01-06,Lazio,Inter Milan,lazio,inter,0.318,0.222,0.46,0.65,0.653
-england-2027-01-06-fulham-tottenham,england,2027-01-06,Fulham,Tottenham Hotspur,fulham,tottenham,0.388,0.293,0.319,0.455,0.518
-england-2027-01-06-ipswich-town-coventry-city,england,2027-01-06,Ipswich Town,Coventry City,ipswich town,coventry city,0.414,0.256,0.329,0.601,0.63
+england-2027-01-06-crystal-palace-chelsea,england,2027-01-06,Crystal Palace,Chelsea,crystal palace,chelsea,0.397,0.246,0.357,0.649,0.668
 england-2027-01-06-leeds-man-city,england,2027-01-06,Leeds United,Manchester City,leeds,man city,0.309,0.274,0.417,0.526,0.571
+england-2027-01-06-ipswich-town-coventry-city,england,2027-01-06,Ipswich Town,Coventry City,ipswich town,coventry city,0.414,0.256,0.329,0.601,0.63
+england-2027-01-06-fulham-tottenham,england,2027-01-06,Fulham,Tottenham Hotspur,fulham,tottenham,0.388,0.293,0.319,0.455,0.518
+italy-2027-01-07-napoli-cagliari,italy,2027-01-07,Napoli,Cagliari,napoli,cagliari,0.583,0.245,0.172,0.413,0.413
 england-2027-01-07-man-united-newcastle,england,2027-01-07,Manchester United,Newcastle United,man united,newcastle,0.36,0.253,0.387,0.62,0.646
 italy-2027-01-07-sassuolo-udinese,italy,2027-01-07,Sassuolo,Udinese,sassuolo,udinese,0.42,0.244,0.335,0.546,0.575
-italy-2027-01-07-napoli-cagliari,italy,2027-01-07,Napoli,Cagliari,napoli,cagliari,0.583,0.245,0.172,0.413,0.413
-espana-2027-01-08-elche-getafe,espana,2027-01-08,Elche,Getafe,elche,getafe,0.43,0.316,0.254,0.322,0.394
 deutschland-2027-01-08-borussia-dortmund-mainz,deutschland,2027-01-08,Borussia Dortmund,Mainz 05,borussia dortmund,mainz,0.633,0.209,0.158,0.613,0.566
-deutschland-2027-01-09-hoffenheim-elversberg,deutschland,2027-01-09,TSG Hoffenheim,SV Elversberg,hoffenheim,elversberg,0.498,0.212,0.29,0.752,0.734
-deutschland-2027-01-09-stuttgart-augsburg,deutschland,2027-01-09,VfB Stuttgart,Augsburg,stuttgart,augsburg,0.559,0.214,0.227,0.689,0.666
-deutschland-2027-01-09-monchengladbach-bayern-munich,deutschland,2027-01-09,Borussia Mönchengladbach,Bayern Munich,monchengladbach,bayern munich,0.137,0.168,0.695,0.749,0.652
-espana-2027-01-09-real-madrid-levante,espana,2027-01-09,Real Madrid,Levante,real madrid,levante,0.784,0.14,0.077,0.69,0.514
-deutschland-2027-01-09-paderborn-leipzig,deutschland,2027-01-09,SC Paderborn 07,RB Leipzig,paderborn,leipzig,0.315,0.238,0.447,0.65,0.662
-espana-2027-01-09-atletico-madrid-real-racing-santander,espana,2027-01-09,Atlético Madrid,Racing de Santander,atletico madrid,real racing santander,0.758,0.142,0.099,0.758,0.613
+espana-2027-01-08-elche-getafe,espana,2027-01-08,Elche,Getafe,elche,getafe,0.43,0.316,0.254,0.322,0.394
 deutschland-2027-01-09-koln-freiburg,deutschland,2027-01-09,1 FC Köln,SC Freiburg,koln,freiburg,0.375,0.261,0.364,0.562,0.599
+deutschland-2027-01-09-frankfurt-schalke,deutschland,2027-01-09,Eintracht Frankfurt,Schalke 04,frankfurt,schalke,0.567,0.234,0.199,0.574,0.566
+deutschland-2027-01-09-hoffenheim-elversberg,deutschland,2027-01-09,TSG Hoffenheim,SV Elversberg,hoffenheim,elversberg,0.498,0.212,0.29,0.752,0.734
+deutschland-2027-01-09-paderborn-leipzig,deutschland,2027-01-09,SC Paderborn 07,RB Leipzig,paderborn,leipzig,0.315,0.238,0.447,0.65,0.662
+deutschland-2027-01-09-monchengladbach-bayern-munich,deutschland,2027-01-09,Borussia Mönchengladbach,Bayern Munich,monchengladbach,bayern munich,0.137,0.168,0.695,0.749,0.652
 italy-2027-01-09-bologna-genoa,italy,2027-01-09,Bologna,Genoa,bologna,genoa,0.509,0.258,0.233,0.429,0.46
+deutschland-2027-01-09-stuttgart-augsburg,deutschland,2027-01-09,VfB Stuttgart,Augsburg,stuttgart,augsburg,0.559,0.214,0.227,0.689,0.666
 italy-2027-01-09-roma-milan,italy,2027-01-09,Roma,AC Milan,roma,milan,0.463,0.247,0.29,0.516,0.545
 italy-2027-01-09-monza-frosinone,italy,2027-01-09,Monza,Frosinone,monza,frosinone,0.343,0.201,0.456,0.771,0.751
+espana-2027-01-09-atletico-madrid-real-racing-santander,espana,2027-01-09,Atlético Madrid,Racing de Santander,atletico madrid,real racing santander,0.758,0.142,0.099,0.758,0.613
+espana-2027-01-09-real-madrid-levante,espana,2027-01-09,Real Madrid,Levante,real madrid,levante,0.784,0.14,0.077,0.69,0.514
 espana-2027-01-09-deportivo-la-coruna-rayo-vallecano,espana,2027-01-09,Deportivo A Coruña,Rayo Vallecano,deportivo la coruna,rayo vallecano,0.415,0.284,0.302,0.442,0.5
-deutschland-2027-01-09-frankfurt-schalke,deutschland,2027-01-09,Eintracht Frankfurt,Schalke 04,frankfurt,schalke,0.567,0.234,0.199,0.574,0.566
 deutschland-2027-01-10-hamburger-leverkusen,deutschland,2027-01-10,Hamburger SV,Bayer Leverkusen,hamburger,leverkusen,0.219,0.232,0.549,0.606,0.6
-deutschland-2027-01-10-werder-bremen-union-berlin,deutschland,2027-01-10,Werder Bremen,Union Berlin,werder bremen,union berlin,0.543,0.243,0.215,0.556,0.561
-espana-2027-01-10-osasuna-barcelona,espana,2027-01-10,Osasuna,Barcelona,osasuna,barcelona,0.121,0.168,0.711,0.699,0.592
-espana-2027-01-10-athletic-villarreal,espana,2027-01-10,Athletic Club,Villarreal,athletic,villarreal,0.385,0.264,0.351,0.533,0.575
-italy-2027-01-10-inter-juventus,italy,2027-01-10,Inter Milan,Juventus,inter,juventus,0.524,0.219,0.257,0.619,0.614
-espana-2027-01-10-valencia-malaga,espana,2027-01-10,Valencia,Málaga,valencia,malaga,0.621,0.217,0.162,0.571,0.535
-espana-2027-01-10-espanyol-real-betis,espana,2027-01-10,Espanyol,Real Betis,espanyol,real betis,0.352,0.281,0.367,0.46,0.519
 espana-2027-01-10-alaves-real-sociedad,espana,2027-01-10,Deportivo Alavés,Real Sociedad,alaves,real sociedad,0.452,0.254,0.294,0.557,0.587
-italy-2027-01-10-como-lazio,italy,2027-01-10,Como 1907,Lazio,como,lazio,0.435,0.262,0.303,0.459,0.504
-italy-2027-01-10-fiorentina-lecce,italy,2027-01-10,Fiorentina,Lecce,fiorentina,lecce,0.519,0.251,0.23,0.453,0.477
-italy-2027-01-10-parma-venezia,italy,2027-01-10,Parma,Venezia,parma,venezia,0.401,0.298,0.301,0.334,0.403
+espana-2027-01-10-espanyol-real-betis,espana,2027-01-10,Espanyol,Real Betis,espanyol,real betis,0.352,0.281,0.367,0.46,0.519
+espana-2027-01-10-valencia-malaga,espana,2027-01-10,Valencia,Málaga,valencia,malaga,0.621,0.217,0.162,0.571,0.535
+espana-2027-01-10-athletic-villarreal,espana,2027-01-10,Athletic Club,Villarreal,athletic,villarreal,0.385,0.264,0.351,0.533,0.575
+espana-2027-01-10-osasuna-barcelona,espana,2027-01-10,Osasuna,Barcelona,osasuna,barcelona,0.121,0.168,0.711,0.699,0.592
+deutschland-2027-01-10-werder-bremen-union-berlin,deutschland,2027-01-10,Werder Bremen,Union Berlin,werder bremen,union berlin,0.543,0.243,0.215,0.556,0.561
+italy-2027-01-10-inter-juventus,italy,2027-01-10,Inter Milan,Juventus,inter,juventus,0.524,0.219,0.257,0.619,0.614
 italy-2027-01-10-torino-atalanta,italy,2027-01-10,Torino,Atalanta,torino,atalanta,0.289,0.24,0.472,0.547,0.568
+italy-2027-01-10-parma-venezia,italy,2027-01-10,Parma,Venezia,parma,venezia,0.401,0.298,0.301,0.334,0.403
+italy-2027-01-10-fiorentina-lecce,italy,2027-01-10,Fiorentina,Lecce,fiorentina,lecce,0.519,0.251,0.23,0.453,0.477
+italy-2027-01-10-como-lazio,italy,2027-01-10,Como 1907,Lazio,como,lazio,0.435,0.262,0.303,0.459,0.504
 espana-2027-01-11-sevilla-celta,espana,2027-01-11,Sevilla,Celta Vigo,sevilla,celta,0.446,0.271,0.283,0.483,0.528
 italy-2027-01-11-udinese-napoli,italy,2027-01-11,Udinese,Napoli,udinese,napoli,0.241,0.254,0.505,0.451,0.48
 italy-2027-01-11-cagliari-sassuolo,italy,2027-01-11,Cagliari,Sassuolo,cagliari,sassuolo,0.381,0.262,0.358,0.473,0.52
+deutschland-2027-01-12-augsburg-monchengladbach,deutschland,2027-01-12,Augsburg,Borussia Mönchengladbach,augsburg,monchengladbach,0.532,0.225,0.242,0.657,0.649
 deutschland-2027-01-12-leipzig-stuttgart,deutschland,2027-01-12,RB Leipzig,VfB Stuttgart,leipzig,stuttgart,0.532,0.215,0.254,0.713,0.695
 deutschland-2027-01-12-koln-borussia-dortmund,deutschland,2027-01-12,1 FC Köln,Borussia Dortmund,koln,borussia dortmund,0.267,0.257,0.476,0.545,0.573
-deutschland-2027-01-12-augsburg-monchengladbach,deutschland,2027-01-12,Augsburg,Borussia Mönchengladbach,augsburg,monchengladbach,0.532,0.225,0.242,0.657,0.649
 deutschland-2027-01-12-mainz-hoffenheim,deutschland,2027-01-12,Mainz 05,TSG Hoffenheim,mainz,hoffenheim,0.44,0.236,0.324,0.664,0.673
+deutschland-2027-01-13-bayern-munich-leverkusen,deutschland,2027-01-13,Bayern Munich,Bayer Leverkusen,bayern munich,leverkusen,0.639,0.183,0.178,0.758,0.694
 deutschland-2027-01-13-union-berlin-paderborn,deutschland,2027-01-13,Union Berlin,SC Paderborn 07,union berlin,paderborn,0.348,0.266,0.385,0.538,0.581
 deutschland-2027-01-13-freiburg-hamburger,deutschland,2027-01-13,SC Freiburg,Hamburger SV,freiburg,hamburger,0.59,0.23,0.179,0.559,0.542
-deutschland-2027-01-13-bayern-munich-leverkusen,deutschland,2027-01-13,Bayern Munich,Bayer Leverkusen,bayern munich,leverkusen,0.639,0.183,0.178,0.758,0.694
 deutschland-2027-01-13-elversberg-frankfurt,deutschland,2027-01-13,SV Elversberg,Eintracht Frankfurt,elversberg,frankfurt,0.49,0.213,0.297,0.752,0.736
 deutschland-2027-01-14-schalke-werder-bremen,deutschland,2027-01-14,Schalke 04,Werder Bremen,schalke,werder bremen,0.36,0.283,0.357,0.471,0.529
 italy-2027-01-15-atalanta-roma,italy,2027-01-15,Atalanta,Roma,atalanta,roma,0.328,0.239,0.433,0.569,0.592
-italy-2027-01-15-parma-inter,italy,2027-01-15,Parma,Inter Milan,parma,inter,0.128,0.175,0.698,0.62,0.526
 deutschland-2027-01-15-stuttgart-mainz,deutschland,2027-01-15,VfB Stuttgart,Mainz 05,stuttgart,mainz,0.555,0.219,0.226,0.668,0.649
 france-2027-01-15-marseille-lille,france,2027-01-15,Marseille,Lille,marseille,lille,0.455,0.258,0.287,0.503,0.54
+italy-2027-01-15-parma-inter,italy,2027-01-15,Parma,Inter Milan,parma,inter,0.128,0.175,0.698,0.62,0.526
+france-2027-01-16-auxerre-troyes,france,2027-01-16,Auxerre,Troyes,auxerre,troyes,0.454,0.264,0.282,0.476,0.518
+france-2027-01-16-nice-le-havre,france,2027-01-16,Nice,Le Havre,nice,le havre,0.542,0.242,0.216,0.513,0.522
+england-2027-01-16-coventry-city-everton,england,2027-01-16,Coventry City,Everton,coventry city,everton,0.318,0.275,0.407,0.525,0.572
+england-2027-01-16-chelsea-sunderland,england,2027-01-16,Chelsea,Sunderland,chelsea,sunderland,0.488,0.261,0.251,0.543,0.57
+england-2027-01-16-hull-city-arsenal,england,2027-01-16,Hull City,Arsenal,hull city,arsenal,0.273,0.304,0.423,0.401,0.469
+england-2027-01-16-liverpool-crystal-palace,england,2027-01-16,Liverpool,Crystal Palace,liverpool,crystal palace,0.595,0.219,0.185,0.639,0.61
+england-2027-01-16-man-city-nottm-forest,england,2027-01-16,Manchester City,Nottingham Forest,man city,nottm forest,0.572,0.24,0.189,0.562,0.555
+france-2027-01-16-angers-paris-saint-germain,france,2027-01-16,Angers,Paris Saint-Germain,angers,paris saint-germain,0.111,0.179,0.71,0.587,0.486
+england-2027-01-16-newcastle-fulham,england,2027-01-16,Newcastle United,Fulham,newcastle,fulham,0.502,0.262,0.236,0.527,0.554
+france-2027-01-16-rennes-lens,france,2027-01-16,Rennes,Lens,rennes,lens,0.395,0.226,0.379,0.678,0.683
+deutschland-2027-01-16-frankfurt-bayern-munich,deutschland,2027-01-16,Eintracht Frankfurt,Bayern Munich,frankfurt,bayern munich,0.185,0.185,0.63,0.764,0.703
+deutschland-2027-01-16-paderborn-koln,deutschland,2027-01-16,SC Paderborn 07,1 FC Köln,paderborn,koln,0.451,0.255,0.294,0.569,0.598
+deutschland-2027-01-16-hoffenheim-leipzig,deutschland,2027-01-16,TSG Hoffenheim,RB Leipzig,hoffenheim,leipzig,0.366,0.227,0.407,0.714,0.715
+deutschland-2027-01-16-hamburger-augsburg,deutschland,2027-01-16,Hamburger SV,Augsburg,hamburger,augsburg,0.365,0.259,0.376,0.57,0.605
+deutschland-2027-01-16-monchengladbach-union-berlin,deutschland,2027-01-16,Borussia Mönchengladbach,Union Berlin,monchengladbach,union berlin,0.515,0.243,0.242,0.58,0.591
+deutschland-2027-01-16-borussia-dortmund-freiburg,deutschland,2027-01-16,Borussia Dortmund,SC Freiburg,borussia dortmund,freiburg,0.566,0.235,0.199,0.567,0.561
+italy-2027-01-16-napoli-fiorentina,italy,2027-01-16,Napoli,Fiorentina,napoli,fiorentina,0.548,0.238,0.213,0.486,0.494
+italy-2027-01-16-lazio-bologna,italy,2027-01-16,Lazio,Bologna,lazio,bologna,0.476,0.252,0.272,0.482,0.515
+italy-2027-01-16-cagliari-como,italy,2027-01-16,Cagliari,Como 1907,cagliari,como,0.2,0.256,0.543,0.407,0.427
+england-2027-01-16-aston-villa-man-united,england,2027-01-16,Aston Villa,Manchester United,aston villa,man united,0.5,0.239,0.261,0.641,0.646
+france-2027-01-16-strasbourg-le-mans,france,2027-01-16,Strasbourg,Le Mans,strasbourg,le mans,0.508,0.233,0.26,0.595,0.602
