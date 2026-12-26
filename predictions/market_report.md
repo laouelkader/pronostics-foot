@@ -1,4 +1,4 @@
-# Le modèle face au marché — backtest du 2024-08-01 au 2026-12-22
+# Le modèle face au marché — backtest du 2024-08-01 au 2026-12-27
 
 Recoupement football-data.co.uk : 12983 scores identiques sur 12986 communs ; matchs avec tirs : 12982, avec cotes : 12986.
 
@@ -6,9 +6,9 @@ Recoupement football-data.co.uk : 12983 scores identiques sur 12986 communs ; ma
 
 | Variante | Matchs | Log-loss 1X2 | Précision | Écart vs buts seuls |
 |---|---|---|---|---|
-| buts seuls | 4222 | 0.9906 | 52.7% | +0.0000 ± 0.0000 |
-| buts + 30 % xG/tirs | 4222 | 0.9898 | 52.7% | -0.0008 ± 0.0008 |
-| buts + 50 % xG/tirs | 4222 | 0.9912 | 52.7% | +0.0006 ± 0.0011 |
+| buts seuls | 4228 | 0.9908 | 52.7% | +0.0000 ± 0.0000 |
+| buts + 30 % xG/tirs | 4228 | 0.9900 | 52.7% | -0.0008 ± 0.0008 |
+| buts + 50 % xG/tirs | 4228 | 0.9913 | 52.6% | +0.0006 ± 0.0011 |
 
 Variante retenue : **buts + 30 % xG/tirs**.
 
