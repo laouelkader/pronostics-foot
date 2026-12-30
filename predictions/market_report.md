@@ -6,9 +6,9 @@ Recoupement football-data.co.uk : 12993 scores identiques sur 12996 communs ; ma
 
 | Variante | Matchs | Log-loss 1X2 | Précision | Écart vs buts seuls |
 |---|---|---|---|---|
-| buts seuls | 4234 | 0.9909 | 52.7% | +0.0000 ± 0.0000 |
-| buts + 30 % xG/tirs | 4234 | 0.9901 | 52.7% | -0.0008 ± 0.0008 |
-| buts + 50 % xG/tirs | 4234 | 0.9914 | 52.6% | +0.0005 ± 0.0011 |
+| buts seuls | 4235 | 0.9909 | 52.7% | +0.0000 ± 0.0000 |
+| buts + 30 % xG/tirs | 4235 | 0.9902 | 52.7% | -0.0008 ± 0.0008 |
+| buts + 50 % xG/tirs | 4235 | 0.9915 | 52.6% | +0.0005 ± 0.0011 |
 
 Variante retenue : **buts + 30 % xG/tirs**.
 
