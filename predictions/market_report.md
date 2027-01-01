@@ -1,4 +1,4 @@
-# Le modèle face au marché — backtest du 2024-08-01 au 2026-12-31
+# Le modèle face au marché — backtest du 2024-08-01 au 2027-01-02
 
 Recoupement football-data.co.uk : 13003 scores identiques sur 13006 communs ; matchs avec tirs : 13002, avec cotes : 13006.
 
@@ -6,9 +6,9 @@ Recoupement football-data.co.uk : 13003 scores identiques sur 13006 communs ; ma
 
 | Variante | Matchs | Log-loss 1X2 | Précision | Écart vs buts seuls |
 |---|---|---|---|---|
-| buts seuls | 4242 | 0.9907 | 52.8% | +0.0000 ± 0.0000 |
-| buts + 30 % xG/tirs | 4242 | 0.9899 | 52.8% | -0.0008 ± 0.0008 |
-| buts + 50 % xG/tirs | 4242 | 0.9912 | 52.7% | +0.0006 ± 0.0011 |
+| buts seuls | 4243 | 0.9906 | 52.8% | +0.0000 ± 0.0000 |
+| buts + 30 % xG/tirs | 4243 | 0.9899 | 52.8% | -0.0008 ± 0.0008 |
+| buts + 50 % xG/tirs | 4243 | 0.9912 | 52.7% | +0.0006 ± 0.0011 |
 
 Variante retenue : **buts + 30 % xG/tirs**.
 
@@ -27,7 +27,7 @@ Variante retenue : **buts + 30 % xG/tirs**.
 
 ## 3. Mélange modèle + marché
 
-Poids du modèle choisi sur la 1re moitié : 0.00. Sur la 2e moitié (2121 matchs) : marché seul 0.9739, mélange 0.9739 (+0.0000 ± 0.0000).
+Poids du modèle choisi sur la 1re moitié : 0.00. Sur la 2e moitié (2121 matchs) : marché seul 0.9743, mélange 0.9743 (+0.0000 ± 0.0000).
 Un poids proche de 0 signifie que le modèle n'apporte rien que les cotes ne savent déjà.
 
 ## 4. Paris « value » simulés (mise fixe, meilleure cote du marché)
