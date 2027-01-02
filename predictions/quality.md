@@ -1,5 +1,5 @@
 # Contrôle qualité
-Date : 2027-01-01
+Date : 2027-01-02
 - recoupement_openfootball_vs_web: matchs_communs=67, identiques=67, divergents=0
 - nouveaux_matchs_ajoutes: 332
 - recoupement_openfoot_vs_base: communs=547, identiques=547, divergents=0
